@@ -480,27 +480,43 @@ DERIVADOS = [
     ("0,5%", "folga da compressão para 11 MPa", "(1 - 10.94 / 11) * 100", ""),
     ("16%", "folga da compressão para 13 MPa", "(1 - 10.94 / 13) * 100", ""),
     ("15 °C", "variação de temperatura", "15", "hipótese: Aula 12"),
-    ("0,69", "deslocamento lento em E1 e P2 (temperatura e retração), cm", "(15e-5 + 15e-5) * 23 * 100", "hipóteses da Aula 12 e do exercício da Aula 13; centro elástico em P1"),
-    ("1,38", "altura mínima de elastômero, cm", "2 * 0.69", "h ≥ 2·aH1 (Aula 12)"),
+    ("0,62", "deslocamento lento em E1 (temperatura e retração), cm", "(15e-5 + 15e-5) * NEO['xce'] * 100", "hipóteses da Aula 12 e do exercício da Aula 13; centro elástico a 20,7 m de E1 (Atividade 3)"),
+    ("20,7", "centro elástico do trecho E1-P2, a partir de E1, m", "NEO['xce']", "Σk·x / Σk"),
+    ("1,24", "altura mínima de elastômero, cm", "2 * 0.62", "h ≥ 2·aH1 (Aula 12)"),
     ("3,6", "altura de elastômero admitida, cm", "3 * 1.2", "hipótese: 3 camadas de 12 mm dentro dos 5 cm do aparelho da folha"),
-    ("62%", "folga da altura de elastômero", "(1 - 1.38 / 3.6) * 100", ""),
+    ("66%", "folga da altura de elastômero", "(1 - 1.24 / 3.6) * 100", ""),
     ("450", "peso do veículo-tipo, kN", "450", "TB-450"),
     ("0,05", "fração da carga distribuída na frenagem", "0.05", "Aula 12"),
     ("14,35", "largura da pista, m", "15.15 - 2 * 0.40", "p. 3"),
     ("165,0", "frenagem no trecho de 46 m, kN", "max(0.3 * 450, 0.05 * 5 * 14.35 * 46)", "Aula 12; q = 5 kN/m²"),
     ("30.600", "módulo de elasticidade dos pilares, MPa", "30600", "hipótese: exercício da Aula 13"),
     ("8,9", "frenagem por aparelho em E1, kN", "NEO['fren_E1']", "distribuição pelas rigidezes (Aula 13)"),
-    ("17,3", "temperatura e retração por aparelho, kN", "NEO['kn'] * 0.69", "kn = G·A/h = 25,0 kN/cm"),
-    ("26,1", "força horizontal por aparelho em E1, kN", "NEO['kn'] * 0.69 + NEO['fren_E1']", "soma"),
-    ("0,29", "distorção total", "(0.69 + NEO['d']) / 3.6", "limite 0,5"),
-    ("42%", "folga da distorção", "(1 - (0.69 + NEO['d']) / 3.6 / 0.5) * 100", ""),
+    ("15,5", "temperatura e retração por aparelho em E1, kN", "NEO['temp']['E1'] / 6", "kn = G·A/h = 25,0 kN/cm"),
+    ("24,4", "força horizontal por aparelho em E1, kN", "(NEO['temp']['E1'] + NEO['fren']['E1']) / 6", "soma"),
+    ("0,27", "distorção total em E1", "(NEO['temp']['E1'] + NEO['fren']['E1']) / 6 / NEO['kn'] / 3.6", "limite 0,5"),
+    ("46%", "folga da distorção", "(1 - (NEO['temp']['E1'] + NEO['fren']['E1']) / 6 / NEO['kn'] / 3.6 / 0.5) * 100", ""),
     ("53,2", "frenagem no apoio E1 (6 aparelhos), kN", "NEO['fren']['E1']", "distribuição pelas rigidezes (Aula 13, Atividade 3)"),
     ("75,1", "frenagem no apoio P1, kN", "NEO['fren']['P1']", "idem"),
     ("36,6", "frenagem no apoio P2, lado de E1, kN", "NEO['fren']['P2']", "idem"),
-    ("103,5", "temperatura e retração em E1, kN", "6 * NEO['kn'] * 0.69", "6 aparelhos × 25,0 kN/cm × 0,69 cm"),
-    ("71,2", "temperatura e retração em P2, kN", "NEO['kP2'] * 0.69", "aparelhos em série com os pilares"),
-    ("156,7", "força horizontal longitudinal em E1, kN", "NEO['fren']['E1'] + 6 * NEO['kn'] * 0.69", "soma"),
-    ("107,8", "força horizontal longitudinal em P2, kN", "NEO['fren']['P2'] + NEO['kP2'] * 0.69", "soma"),
+    ("93,1", "temperatura e retração em E1, kN", "NEO['temp']['E1']", "k·ε·|x − xce|"),
+    ("14,7", "temperatura e retração em P1, kN", "NEO['temp']['P1']", "idem"),
+    ("15.000", "rigidez de E1, kN/m", "NEO['k']['E1'] * 100", "6 × G·A/h"),
+    ("21.200", "rigidez de P1, kN/m", "NEO['k']['P1'] * 100", "12 aparelhos em série com 3 pilares 3EI/L³"),
+    ("10.300", "rigidez de P2 no trecho, kN/m", "NEO['k']['P2'] * 100", "6 aparelhos em série com metade dos 3 pilares"),
+    ("32%", "parcela de E1", "NEO['k']['E1'] / sum(NEO['k'].values()) * 100", ""),
+    ("46%", "parcela de P1", "NEO['k']['P1'] / sum(NEO['k'].values()) * 100", ""),
+    ("22%", "parcela de P2", "NEO['k']['P2'] / sum(NEO['k'].values()) * 100", ""),
+    ("78,4", "temperatura e retração em P2, kN", "NEO['temp']['P2']", "aparelhos em série com os pilares"),
+    ("53", "frenagem em E1, kN (arredondado)", "NEO['fren']['E1']", "Atividade 3"),
+    ("75", "frenagem em P1, kN (arredondado)", "NEO['fren']['P1']", "Atividade 3"),
+    ("37", "frenagem em P2, kN (arredondado)", "NEO['fren']['P2']", "Atividade 3"),
+    ("93", "temperatura em E1, kN (arredondado)", "NEO['temp']['E1']", "Atividade 3"),
+    ("15 kN", "temperatura em P1, kN (arredondado)", "NEO['temp']['P1']", "Atividade 3"),
+    ("78", "temperatura em P2, kN (arredondado)", "NEO['temp']['P2']", "Atividade 3"),
+    ("90", "força longitudinal em P1, kN (arredondado)", "NEO['fren']['P1'] + NEO['temp']['P1']", "Atividade 3"),
+    ("146,3", "força horizontal longitudinal em E1, kN", "NEO['fren']['E1'] + NEO['temp']['E1']", "soma"),
+    ("89,8", "força horizontal longitudinal em P1, kN", "NEO['fren']['P1'] + NEO['temp']['P1']", "soma"),
+    ("115,0", "força horizontal longitudinal em P2, kN", "NEO['fren']['P2'] + NEO['temp']['P2']", "soma"),
     ("4,5", "vento transversal, kN/m", "1.5 * 3.0", "1,5 kN/m² (NBR 7187, como na Atividade 3) em 3,0 m: viga 1,95 + laje 0,25 + barreira, estimativa"),
     ("103,5 kN", "vento por apoio interno, kN", "4.5 * 23", "dois meios-vãos de 11,5 m"),
     # contas só do PERGUNTAS.md, marcadas lá como "conta nossa"
@@ -547,7 +563,11 @@ def _neoprene():
     k_p1 = 1 / (1 / (12 * kn) + 1 / kp1)
     k_p2 = 1 / (1 / (6 * kn) + 1 / (kp2 / 2))
     d = 165.0 / (k_e1 + k_p1 + k_p2)              # cm
-    return dict(kn=kn, d=d, fren_E1=k_e1 * d / 6, kP2=k_p2, fren={'E1': k_e1 * d, 'P1': k_p1 * d, 'P2': k_p2 * d})
+    k = {'E1': k_e1, 'P1': k_p1, 'P2': k_p2}
+    xs = {'E1': 0.0, 'P1': 23.0, 'P2': 46.0}
+    xce = sum(k[a] * xs[a] for a in k) / sum(k.values())
+    temp = {a: k[a] * 3e-4 * abs(xs[a] - xce) * 100 for a in k}
+    return dict(kn=kn, d=d, fren_E1=k_e1 * d / 6, kP2=k_p2, k=k, xce=xce, temp=temp, fren={'E1': k_e1 * d, 'P1': k_p1 * d, 'P2': k_p2 * d})
 
 
 NEO = _neoprene()
@@ -718,7 +738,7 @@ DESENHADOS = {
     "<Superficie": ["1.658", "23,00", "1,95"],
     "<MetodoConstrutivo": ["437", "48", "30", "5", "22", "2", "10"],
     "s-e4-estribos-soltos.png": ["10", "209", "33", "17", "90", "53", "20,4", "59,5", "146", "135", "93", "9", "8", "15", "269", "233", "17,5"],
-    "s-horiz.png": ["165", "157", "75", "108", "53", "104", "37", "71"],
+    "s-horiz.png": ["165", "146", "90", "115", "53", "93", "75", "15", "37", "78", "20,7"],
 }
 
 

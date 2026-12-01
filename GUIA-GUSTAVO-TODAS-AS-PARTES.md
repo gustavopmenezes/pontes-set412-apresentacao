@@ -143,17 +143,17 @@ Para apresentar qualquer slide, se o Fabio ou o João Victor faltar. Para cada s
 
 **Quem fala no plano A:** João Victor · tempo 0:12
 
-**Fala:** Na horizontal, a frenagem de 165 quilonewtons se divide pela rigidez dos apoios; o neoprene fica em 0,29 de distorção, para 0,5.
+**Fala:** Na horizontal, a frenagem de 165 quilonewtons se divide pela rigidez dos apoios; o neoprene fica em 0,27 de distorção, para 0,5.
 
 **De cor:**
 
 - **165 kN**: frenagem do TB-450 no trecho contínuo de 46 m (Aula 12; complemento no Apêndice)
-- **157, 75 e 108 kN**: força longitudinal em E1, P1 e P2 (frenagem + temperatura e retração) (rigidezes da Aula 13 e da Atividade 3)
-- **0,29 de 0,5**: distorção do neoprene; compressão 10,9 de 11 MPa (Aulas 12 e 13)
+- **146, 90 e 115 kN**: força longitudinal em E1, P1 e P2 (frenagem + temperatura e retração); rigidezes 15.000, 21.200 e 10.300 kN/m, parcelas de 32, 46 e 22% (rigidezes da Aula 13 e da Atividade 3)
+- **20,7 m**: centro elástico do trecho E1-P2, a partir de E1; distorção do neoprene 0,27 de 0,5 (Atividade 3; Aulas 12 e 13)
 
 **Perguntas prováveis:**
 
-- *Como a força se divide entre os apoios?* Pela rigidez de cada apoio: o neoprene (G·A/h = 25 kN/cm por aparelho) em série com o pilar. E1 é rígido (só aparelhos), então leva mais; temperatura e retração deslocam o tabuleiro a partir do centro elástico, perto de P1.
+- *Como a força se divide entre os apoios?* Pela rigidez de cada apoio: o neoprene (G·A/h = 25 kN/cm por aparelho) em série com os pilares (3EI/L³). A frenagem de 165 kN se divide em 32, 46 e 22% (53 + 75 + 37). Temperatura e retração deslocam o tabuleiro a partir do centro elástico, a 20,7 m de E1: as forças se equilibram (93 = 15 + 78) e, em cada apoio, somam-se à frenagem no sentido desfavorável.
 - *E o vento?* Estimativa: 1,5 kN/m² em 3,0 m de altura exposta (viga, laje e barreira), 4,5 kN/m, cerca de 104 kN por apoio interno, dividido entre os aparelhos.
 
 ## Slide 9 · A forma da longarina
@@ -218,7 +218,7 @@ Para apresentar qualquer slide, se o Fabio ou o João Victor faltar. Para cada s
 
 **Quem fala no plano A:** Gustavo · tempo 0:26
 
-**Fala:** Uma longarina leva 3.313 quilos de aço com a folga de 15%: 189 quilos por metro cúbico de viga. A espessura média é de 63,4 centímetros, e são 57 quilos de aço por metro quadrado de tabuleiro. Sem a folga, a L1 fica em 174, entre as equipes anteriores e os 315 do Viaduto 1.
+**Fala:** Uma longarina leva 3.313 quilos de aço com a folga de 15%: 189 quilos por metro cúbico. A espessura média é de 63,4 centímetros, e são 57 quilos por metro quadrado. Na mesma base dos outros projetos, sem folga, a L1 fica em 174, abaixo dos 315 do Viaduto 1.
 
 **De cor:**
 

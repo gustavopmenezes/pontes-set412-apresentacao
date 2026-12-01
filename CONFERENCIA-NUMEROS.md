@@ -4,10 +4,10 @@ Gerado por `scripts/confere_numeros.py`. Não editar à mão.
 
 - Memorial conferido: `entrega-4/rev3-desenhos/ENTREGA 4 - PONTES DE CONCRETO - PACOTE.pdf` (revisão 3: arranjo simétrico, estribos abertos e forma da viga), 91 páginas, salvo em 30/11/2026 22:32, sha256 `8500d555ef6d3fda`.
 - Se o pacote for gerado de novo depois dessa data, rode o script outra vez.
-- Valores procurados na página citada do pacote: 320. Valores derivados, com a conta refeita: 163.
-- Números varridos: 595 em slides.md (slides e notas); 703 em PERGUNTAS.md; 152 em BRIEFING.md. Todo número fora das duas tabelas abaixo é acusado como erro.
+- Valores procurados na página citada do pacote: 320. Valores derivados, com a conta refeita: 179.
+- Números varridos: 625 em slides.md (slides e notas); 720 em PERGUNTAS.md; 153 em BRIEFING.md. Todo número fora das duas tabelas abaixo é acusado como erro.
 - Barrinhas dos slides conferidas contra o número ao lado: 30.
-- Regra da fala: todo número citado na nota de um slide está escrito no próprio slide, igual ou arredondado (conferido slide a slide). Nos slides com componente que desenha os números (abertura narrada e superfície de custo), valem os números desenhados: Abertura: 15,15, 30,40, 4,65, 8,87, 82, 0, 92, 100, 23; Superficie: 1.658, 23,00, 1,95; MetodoConstrutivo: 437, 48, 30, 5, 22, 2, 10; -e4-estribos-soltos.png: 10, 209, 33, 17, 90, 53, 20,4, 59,5, 146, 135, 93, 9, 8, 15, 269, 233, 17,5; -horiz.png: 165, 157, 75, 108, 53, 104, 37, 71.
+- Regra da fala: todo número citado na nota de um slide está escrito no próprio slide, igual ou arredondado (conferido slide a slide). Nos slides com componente que desenha os números (abertura narrada e superfície de custo), valem os números desenhados: Abertura: 15,15, 30,40, 4,65, 8,87, 82, 0, 92, 100, 23; Superficie: 1.658, 23,00, 1,95; MetodoConstrutivo: 437, 48, 30, 5, 22, 2, 10; -e4-estribos-soltos.png: 10, 209, 33, 17, 90, 53, 20,4, 59,5, 146, 135, 93, 9, 8, 15, 269, 233, 17,5; -horiz.png: 165, 146, 90, 115, 53, 93, 75, 15, 37, 78, 20,7.
 - Endereços dos pacotes oficiais dos preços: SINAPI 10/2026, https://www.caixa.gov.br/Downloads/sinapi-relatorios-mensais/SINAPI-2026-10-formato-xlsx.zip ; SICRO SP 07/2026, https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/custos-referenciais/sistemas-de-custos/sicro/relatorios/relatorios-sicro/sudeste/sao-paulo/2026/julho/sp-07-2026.7z . O custo do slide é o da Tabela 18 do memorial (p. 85).
 - Preços do slide de custo conferidos em `../custos/PRECOS.md` (SINAPI 10/2026 e SICRO SP 07/2026, sem desoneração; lá estão o código, a descrição, a URL e o sha256 de cada pacote oficial): 8,71 (SINAPI 92766); 7,92 (SINAPI 92764); 10,10 (SINAPI 92762); 11,64 (SINAPI 92761); 605,30 (SINAPI insumo 34479); 60,00 (SINAPI 103673); 665,30 (665,30); 43,15 (SICRO 3106427); 19,60 (rodovias e ferrovias); 20,97 (rodovias e ferrovias); 24,23 (rodovias e ferrovias); 30,04 (Obras de Arte Especiais, médio porte); 84,1 (Custo direto de uma longarina); 15,7 (Custo direto de uma longarina).
 - Valores dos slides que usam o estudo paramétrico (curvas, custo da ponte e aço no limite), feito com o detalhamento da revisão 2 e rotulado assim nos slides, conferidos em `../estudo-parametrico/ESTUDO.md` e `resumo_numeros.md`: 8,1%, 18,40, 1.657,5, 46.711, 39.143, 1,7%, 117.403, 10.140, 174.508, 199.927, 13,8%, 49.542, 363.817, 15,33, 1.090.534, 362.584, 221.139, 196.118, 636.019, 1.870.376, 2.310.277, 173,6, 172,5, 172,0, 166,3, 146,0, 0,5%, 0,8%, 1,0%, 3,2%, 10,6%.
@@ -470,27 +470,43 @@ Não estão impressos no memorial com essa forma. A conta parte de valores do me
 | 0,5% | folga da compressão para 11 MPa | `(1 - 10.94 / 11) * 100` = 0.5455 |  | confere |
 | 16% | folga da compressão para 13 MPa | `(1 - 10.94 / 13) * 100` = 15.85 |  | confere |
 | 15 °C | variação de temperatura | `15` = 15 | hipótese: Aula 12 | confere |
-| 0,69 | deslocamento lento em E1 e P2 (temperatura e retração), cm | `(15e-5 + 15e-5) * 23 * 100` = 0.69 | hipóteses da Aula 12 e do exercício da Aula 13; centro elástico em P1 | confere |
-| 1,38 | altura mínima de elastômero, cm | `2 * 0.69` = 1.38 | h ≥ 2·aH1 (Aula 12) | confere |
+| 0,62 | deslocamento lento em E1 (temperatura e retração), cm | `(15e-5 + 15e-5) * NEO['xce'] * 100` = 0.6205 | hipóteses da Aula 12 e do exercício da Aula 13; centro elástico a 20,7 m de E1 (Atividade 3) | confere |
+| 20,7 | centro elástico do trecho E1-P2, a partir de E1, m | `NEO['xce']` = 20.68 | Σk·x / Σk | confere |
+| 1,24 | altura mínima de elastômero, cm | `2 * 0.62` = 1.24 | h ≥ 2·aH1 (Aula 12) | confere |
 | 3,6 | altura de elastômero admitida, cm | `3 * 1.2` = 3.6 | hipótese: 3 camadas de 12 mm dentro dos 5 cm do aparelho da folha | confere |
-| 62% | folga da altura de elastômero | `(1 - 1.38 / 3.6) * 100` = 61.67 |  | confere |
+| 66% | folga da altura de elastômero | `(1 - 1.24 / 3.6) * 100` = 65.56 |  | confere |
 | 450 | peso do veículo-tipo, kN | `450` = 450 | TB-450 | confere |
 | 0,05 | fração da carga distribuída na frenagem | `0.05` = 0.05 | Aula 12 | confere |
 | 14,35 | largura da pista, m | `15.15 - 2 * 0.40` = 14.35 | p. 3 | confere |
 | 165,0 | frenagem no trecho de 46 m, kN | `max(0.3 * 450, 0.05 * 5 * 14.35 * 46)` = 165 | Aula 12; q = 5 kN/m² | confere |
 | 30.600 | módulo de elasticidade dos pilares, MPa | `30600` = 3.06e+04 | hipótese: exercício da Aula 13 | confere |
 | 8,9 | frenagem por aparelho em E1, kN | `NEO['fren_E1']` = 8.874 | distribuição pelas rigidezes (Aula 13) | confere |
-| 17,3 | temperatura e retração por aparelho, kN | `NEO['kn'] * 0.69` = 17.25 | kn = G·A/h = 25,0 kN/cm | confere |
-| 26,1 | força horizontal por aparelho em E1, kN | `NEO['kn'] * 0.69 + NEO['fren_E1']` = 26.12 | soma | confere |
-| 0,29 | distorção total | `(0.69 + NEO['d']) / 3.6` = 0.2903 | limite 0,5 | confere |
-| 42% | folga da distorção | `(1 - (0.69 + NEO['d']) / 3.6 / 0.5) * 100` = 41.95 |  | confere |
+| 15,5 | temperatura e retração por aparelho em E1, kN | `NEO['temp']['E1'] / 6` = 15.51 | kn = G·A/h = 25,0 kN/cm | confere |
+| 24,4 | força horizontal por aparelho em E1, kN | `(NEO['temp']['E1'] + NEO['fren']['E1']) / 6` = 24.39 | soma | confere |
+| 0,27 | distorção total em E1 | `(NEO['temp']['E1'] + NEO['fren']['E1']) / 6 / NEO['kn'] / 3.6` = 0.271 | limite 0,5 | confere |
+| 46% | folga da distorção | `(1 - (NEO['temp']['E1'] + NEO['fren']['E1']) / 6 / NEO['kn'] / 3.6 / 0.5) * 100` = 45.81 |  | confere |
 | 53,2 | frenagem no apoio E1 (6 aparelhos), kN | `NEO['fren']['E1']` = 53.24 | distribuição pelas rigidezes (Aula 13, Atividade 3) | confere |
 | 75,1 | frenagem no apoio P1, kN | `NEO['fren']['P1']` = 75.12 | idem | confere |
 | 36,6 | frenagem no apoio P2, lado de E1, kN | `NEO['fren']['P2']` = 36.63 | idem | confere |
-| 103,5 | temperatura e retração em E1, kN | `6 * NEO['kn'] * 0.69` = 103.5 | 6 aparelhos × 25,0 kN/cm × 0,69 cm | confere |
-| 71,2 | temperatura e retração em P2, kN | `NEO['kP2'] * 0.69` = 71.21 | aparelhos em série com os pilares | confere |
-| 156,7 | força horizontal longitudinal em E1, kN | `NEO['fren']['E1'] + 6 * NEO['kn'] * 0.69` = 156.7 | soma | confere |
-| 107,8 | força horizontal longitudinal em P2, kN | `NEO['fren']['P2'] + NEO['kP2'] * 0.69` = 107.8 | soma | confere |
+| 93,1 | temperatura e retração em E1, kN | `NEO['temp']['E1']` = 93.08 | k·ε·|x − xce| | confere |
+| 14,7 | temperatura e retração em P1, kN | `NEO['temp']['P1']` = 14.7 | idem | confere |
+| 15.000 | rigidez de E1, kN/m | `NEO['k']['E1'] * 100` = 1.5e+04 | 6 × G·A/h | confere |
+| 21.200 | rigidez de P1, kN/m | `NEO['k']['P1'] * 100` = 2.116e+04 | 12 aparelhos em série com 3 pilares 3EI/L³ | confere |
+| 10.300 | rigidez de P2 no trecho, kN/m | `NEO['k']['P2'] * 100` = 1.032e+04 | 6 aparelhos em série com metade dos 3 pilares | confere |
+| 32% | parcela de E1 | `NEO['k']['E1'] / sum(NEO['k'].values()) * 100` = 32.27 |  | confere |
+| 46% | parcela de P1 | `NEO['k']['P1'] / sum(NEO['k'].values()) * 100` = 45.53 |  | confere |
+| 22% | parcela de P2 | `NEO['k']['P2'] / sum(NEO['k'].values()) * 100` = 22.2 |  | confere |
+| 78,4 | temperatura e retração em P2, kN | `NEO['temp']['P2']` = 78.38 | aparelhos em série com os pilares | confere |
+| 53 | frenagem em E1, kN (arredondado) | `NEO['fren']['E1']` = 53.24 | Atividade 3 | confere |
+| 75 | frenagem em P1, kN (arredondado) | `NEO['fren']['P1']` = 75.12 | Atividade 3 | confere |
+| 37 | frenagem em P2, kN (arredondado) | `NEO['fren']['P2']` = 36.63 | Atividade 3 | confere |
+| 93 | temperatura em E1, kN (arredondado) | `NEO['temp']['E1']` = 93.08 | Atividade 3 | confere |
+| 15 kN | temperatura em P1, kN (arredondado) | `NEO['temp']['P1']` = 14.7 | Atividade 3 | confere |
+| 78 | temperatura em P2, kN (arredondado) | `NEO['temp']['P2']` = 78.38 | Atividade 3 | confere |
+| 90 | força longitudinal em P1, kN (arredondado) | `NEO['fren']['P1'] + NEO['temp']['P1']` = 89.83 | Atividade 3 | confere |
+| 146,3 | força horizontal longitudinal em E1, kN | `NEO['fren']['E1'] + NEO['temp']['E1']` = 146.3 | soma | confere |
+| 89,8 | força horizontal longitudinal em P1, kN | `NEO['fren']['P1'] + NEO['temp']['P1']` = 89.83 | soma | confere |
+| 115,0 | força horizontal longitudinal em P2, kN | `NEO['fren']['P2'] + NEO['temp']['P2']` = 115 | soma | confere |
 | 4,5 | vento transversal, kN/m | `1.5 * 3.0` = 4.5 | 1,5 kN/m² (NBR 7187, como na Atividade 3) em 3,0 m: viga 1,95 + laje 0,25 + barreira, estimativa | confere |
 | 103,5 kN | vento por apoio interno, kN | `4.5 * 23` = 103.5 | dois meios-vãos de 11,5 m | confere |
 | 41,2 | ancoragem reta necessária com 8 barras no apoio, cm | `68.84 * 23.53 / (8 * 4.909)` = 41.25 | ℓb e As,calc (p. 70 e 71); 4,909 cm² por barra (p. 78) | confere |

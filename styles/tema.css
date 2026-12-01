@@ -319,7 +319,7 @@ p.fx { font-size: 19px; }
 .cp.tb .v { color: #c0392b; }
 /* régua de referência das taxas */
 .regua-tit { font-size: 18px; font-weight: 700; color: #1f2a37; }
-.regua-trilho { position: relative; height: 56px; margin: 0 4px 22px; border-bottom: 2px solid #8b96a5; }
+.regua-trilho { position: relative; height: 74px; margin: 0 4px 22px; border-bottom: 2px solid #8b96a5; }
 .regua-trilho .faixa { position: absolute; bottom: 0; height: 12px; background: #d8dee6; }
 .regua-trilho .marca { position: absolute; bottom: -6px; width: 2px; height: 22px; background: #555; transform: translateX(-1px); }
 .regua-trilho .marca.nossa { width: 4px; height: 30px; background: #c0392b; transform: translateX(-2px); }
@@ -349,3 +349,7 @@ p.fx { font-size: 19px; }
 /* lista didática (Apêndice, escalonamento) */
 .didatico { margin: 0; padding-left: 24px; font-size: 19px; line-height: 1.28; display: flex; flex-direction: column; justify-content: space-evenly; height: 100%; }
 .didatico li { margin: 0; }
+.regua-trilho .rot.topo { bottom: 50px; }
+.regua-trilho .rot.topo.dir { transform: none; }
+.regua-trilho .marca.nossa.clara { background: #e08a7d; height: 22px; }
+.regua-trilho .rot.nossa.clara { color: #b4574a; bottom: 26px; }

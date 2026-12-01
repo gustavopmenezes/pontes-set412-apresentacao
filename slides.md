@@ -271,18 +271,20 @@ olho: 5 · Resultados das verificações
 title: Forças horizontais nos apoios
 quem: João Victor
 tempo: 12
-mostrar: "de passagem: a força em cada apoio do trecho E1-P2 e as duas verificações do neoprene"
+mostrar: "de passagem: a rigidez e a parcela de cada apoio, o centro elástico e as duas verificações do neoprene"
 ---
 
-<div class="g" style="grid-template-rows: 250px auto auto; align-content: space-between; gap: 10px;">
-  <div class="fig"><img src="/img/s-horiz.png" alt="Trecho contínuo E1-P1-P2 com a frenagem de 165 kN e a força em cada apoio: E1 157 kN, P1 75 kN, P2 108 kN"></div>
-  <div class="nums" style="grid-template-columns: repeat(4, 1fr);">
-    <div class="n"><div class="v">0,29 <small>de 0,5</small></div><div class="r">distorção do neoprene</div></div>
-    <div class="n"><div class="v">10,9 <small>de 11 MPa</small></div><div class="r">compressão do aparelho</div></div>
-    <div class="n"><div class="v">4,5 <small>kN/m</small></div><div class="r">vento transversal: 1,5 kN/m² em 3,0 m de altura</div></div>
-    <div class="n"><div class="v">104 <small>kN</small></div><div class="r">de vento em P1 e P2, estimativa</div></div>
-  </div>
-  <p class="mini">Método das Aulas 12 e 13 e da Atividade 3: a frenagem se divide pela rigidez de cada apoio (neoprene em série com o pilar); temperatura de 15 °C e retração a partir do centro elástico, junto de P1. Trecho E1-P2; o trecho P2-E2 é simétrico.</p>
+<div class="g" style="grid-template-rows: 236px auto auto; align-content: space-between; gap: 6px;">
+  <div class="fig"><img src="/img/s-horiz.png" alt="Trecho contínuo E1-P1-P2 com a frenagem de 165 kN, o centro elástico a 20,7 m de E1 e a força em cada apoio: E1 146 kN, P1 90 kN, P2 115 kN"></div>
+  <table class="tab fm">
+    <thead><tr><th>Apoio do trecho E1-P2</th><th class="d">Rigidez <K f="k" /></th><th class="d">Parcela</th><th class="d">Frenagem</th><th class="d">Temperatura</th><th class="d">Total</th><th class="d">Neoprene</th></tr></thead>
+    <tbody>
+      <tr><td>E1: 6 aparelhos</td><td class="d">15.000 kN/m</td><td class="d">32%</td><td class="d">53 kN</td><td class="d">93 kN</td><td class="d">146 kN</td><td class="d"><K f="\gamma" /> = 0,27 de 0,5</td></tr>
+      <tr><td>P1: 12 aparelhos + 3 pilares</td><td class="d">21.200 kN/m</td><td class="d">46%</td><td class="d">75 kN</td><td class="d">15 kN</td><td class="d">90 kN</td><td class="d"></td></tr>
+      <tr><td>P2: 6 aparelhos + 3 pilares</td><td class="d">10.300 kN/m</td><td class="d">22%</td><td class="d">37 kN</td><td class="d">78 kN</td><td class="d">115 kN</td><td class="d">σ = 10,9 de 11 MPa</td></tr>
+    </tbody>
+  </table>
+  <p class="mini">Atividade 3: neoprene <K f="G\,A/h" /> em série com os pilares <K f="3EI/L^3" />; a frenagem se divide pela rigidez (53 + 75 + 37 = 165 kN). Temperatura e retração partem do centro elástico e se equilibram (93 = 15 + 78); em cada apoio somam-se à frenagem no sentido desfavorável. Vento, estimativa: 4,5 kN/m.</p>
 </div>
 
 <!--
@@ -290,7 +292,7 @@ mostrar: "de passagem: a força em cada apoio do trecho E1-P2 e as duas verifica
 
 **Quem fala: João Victor** · tempo 0:12 · acumulado 3:28
 
-Na horizontal, a frenagem de 165 quilonewtons se divide pela rigidez dos apoios; o neoprene fica em 0,29 de distorção, para 0,5.
+Na horizontal, a frenagem de 165 quilonewtons se divide pela rigidez dos apoios; o neoprene fica em 0,27 de distorção, para 0,5.
 
 **Deixa:** continua o João Victor. Slide de passagem. Ao dizer "para 0,5", avance para a forma da viga.
 -->
@@ -411,16 +413,17 @@ mostrar: "os três números grandes; embaixo, a régua com a L1 entre os outros 
     </div>
   </div>
   <div class="regua">
-    <div class="regua-tit">É muito ou pouco? Taxa de aço da longarina, sem folga e com traspasses (kg/m³)</div>
+    <div class="regua-tit">É muito ou pouco? Taxa de aço da longarina (kg/m³)</div>
     <div class="regua-trilho">
       <div class="faixa" style="left:7.4%; width:18.5%;"></div>
       <div class="rot faixa-rot" style="left:7.4%;">protendidas de 20 m: 80 a 130 de passiva</div>
       <div class="marca" style="left:25.6%;"></div><div class="rot alto2 dir" style="right:74.4%;">2020, contínua: 129</div>
       <div class="marca" style="left:28.1%;"></div><div class="rot alto2" style="left:28.6%;">2019: 136</div>
-      <div class="marca nossa" style="left:42.2%;"></div><div class="rot alto nossa" style="left:42.2%;">L1: 174</div>
+      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:57.8%;">L1, mesma base: 174</div>
+      <div class="marca nossa clara" style="left:47.8%;"></div><div class="rot alto nossa clara" style="left:48.3%; transform:none;">L1 com 15% de folga (roteiro): 189</div>
       <div class="marca" style="left:94.4%;"></div><div class="rot alto dir" style="right:5.6%;">Viaduto 1: 315</div>
     </div>
-    <p class="mini">Tabela 17 do memorial (equipes anteriores e Viaduto 1). Coelho (2023): passiva de protendidas. DNER (1996): h/L de 1/12 a 1/14; a L1 tem L/h = 10,5 com a laje.</p>
+    <p class="mini">Compara-se o 174 da L1 (sem folga, com traspasses) com os demais, na base da Tabela 17; o 189 é a taxa do roteiro, com a folga de 15%. Coelho (2023): passiva de protendidas. DNER (1996): h/L de 1/12 a 1/14; a L1 tem L/h = 10,5 com a laje.</p>
   </div>
 </div>
 
@@ -429,7 +432,7 @@ mostrar: "os três números grandes; embaixo, a régua com a L1 entre os outros 
 
 **Quem fala: Gustavo** · tempo 0:26 · acumulado 5:00
 
-Uma longarina leva 3.313 quilos de aço com a folga de 15%: 189 quilos por metro cúbico de viga. A espessura média é de 63,4 centímetros, e são 57 quilos de aço por metro quadrado de tabuleiro. Sem a folga, a L1 fica em 174, entre as equipes anteriores e os 315 do Viaduto 1.
+Uma longarina leva 3.313 quilos de aço com a folga de 15%: 189 quilos por metro cúbico. A espessura média é de 63,4 centímetros, e são 57 quilos por metro quadrado. Na mesma base dos outros projetos, sem folga, a L1 fica em 174, abaixo dos 315 do Viaduto 1.
 
 **Deixa:** continua o Gustavo. Ao dizer "315 do Viaduto 1", avance para o custo.
 -->
@@ -809,10 +812,10 @@ quem: Fabio
     <tbody>
       <tr><td>Reação máxima</td><td><K f="N_{\text{máx}} = V_g + \varphi\,V_q" /></td><td class="d">984,8 kN</td><td class="d"></td><td class="d"></td></tr>
       <tr class="gov"><td>Compressão média</td><td><K f="\sigma = N_{\text{máx}}/(a\,b)" /></td><td class="d">10,9 MPa</td><td class="d">11 MPa</td><td class="d">0,5%</td></tr>
-      <tr><td>Deslocamento lento</td><td><K f="a_{H1} = (\alpha\,\Delta T + \varepsilon_{cs})\,x" /></td><td class="d">0,69 cm</td><td class="d"></td><td class="d"></td></tr>
+      <tr><td>Deslocamento lento</td><td><K f="a_{H1} = (\alpha\,\Delta T + \varepsilon_{cs})\,x" /></td><td class="d">0,62 cm</td><td class="d"></td><td class="d"></td></tr>
       <tr><td>Frenagem por aparelho</td><td><K f="R_i = F\,k_i/\textstyle\sum k_i" /></td><td class="d">8,9 kN</td><td class="d"></td><td class="d"></td></tr>
-      <tr><td>Temperatura e retração por aparelho</td><td><K f="R = k_n\,a_{H1}" /></td><td class="d">17,3 kN</td><td class="d"></td><td class="d"></td></tr>
-      <tr><td>Distorção total</td><td><K f="\tan\gamma = (a_{H1} + \delta_{fren})/h" /></td><td class="d">0,29</td><td class="d">0,5</td><td class="d">42%</td></tr>
+      <tr><td>Temperatura e retração por aparelho</td><td><K f="R = k_n\,a_{H1}" /></td><td class="d">15,5 kN</td><td class="d"></td><td class="d"></td></tr>
+      <tr><td>Distorção total</td><td><K f="\tan\gamma = (a_{H1} + \delta_{fren})/h" /></td><td class="d">0,27</td><td class="d">0,5</td><td class="d">46%</td></tr>
     </tbody>
   </table>
 </div>
@@ -822,7 +825,7 @@ quem: Fabio
 
 **Slide do Apêndice** · quem responde: Fabio
 
-As ações horizontais seguem o método da Aula 13. O aparelho de 30 por 30 recebe 985 quilonewtons da viga mais carregada, o que dá 10,9 megapascals, no limite dos 11 do exercício da aula. Na horizontal, temperatura e retração dão 17,3 quilonewtons por aparelho e a frenagem dá 8,9, e a distorção fica em 0,29 para um limite de 0,5. A compressão é a verificação mais justa do aparelho.
+As ações horizontais seguem o método da Aula 13. O aparelho de 30 por 30 recebe 985 quilonewtons da viga mais carregada, o que dá 10,9 megapascals, no limite dos 11 do exercício da aula. Na horizontal, temperatura e retração dão 15,5 quilonewtons por aparelho em E1 e a frenagem dá 8,9, e a distorção fica em 0,27 para um limite de 0,5. A compressão é a verificação mais justa do aparelho.
 -->
 
 ---

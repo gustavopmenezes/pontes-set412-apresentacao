@@ -19,18 +19,18 @@ Este arquivo é gerado por `scripts/gera_roteiro.py` a partir das notas do apres
 | 9 | 6 · Desenhos de detalhamento (1 de 3) | João Victor | 0:30 | 3:58 | 70 | 0:30 |
 | 10 | 6 · Desenhos de detalhamento (2 de 3) | João Victor | 0:09 | 4:07 | 31 | 0:13 |
 | 11 | 6 · Desenhos de detalhamento (3 de 3) | João Victor | 0:27 | 4:34 | 66 | 0:28 |
-| 12 | 7 · Taxas de consumo de aço e espessura média | Gustavo | 0:26 | 5:00 | 78 | 0:33 |
+| 12 | 7 · Taxas de consumo de aço e espessura média | Gustavo | 0:26 | 5:00 | 73 | 0:31 |
 | 13 | 7 · Taxas de consumo e custo (estimativa) | Gustavo | 0:26 | 5:26 | 59 | 0:25 |
 | 14 | 8 · Análise crítica (1 de 2) | Gustavo | 0:30 | 5:56 | 66 | 0:28 |
 | 15 | 8 · Análise crítica (2 de 2) | Gustavo | 0:26 | 6:22 | 54 | 0:23 |
 | 16 | 7 · Custo da obra (estimativa) | Gustavo | 0:22 | 6:44 | 57 | 0:24 |
-| | **Total** | | **6:44** | | | **6:54** |
+| | **Total** | | **6:44** | | | **6:52** |
 
 | Quem | Slides | Tempo previsto | Estimativa pela fala |
 |---|---|---|---|
 | Fabio | 1 a 5 | 2:06 | 2:05 |
 | João Victor | 6 a 11 | 2:28 | 2:35 |
-| Gustavo | 12 a 16 | 2:10 | 2:15 |
+| Gustavo | 12 a 16 | 2:10 | 2:12 |
 
 O limite do professor é de 7:00. A fala foi planejada para ocupar quase todo o tempo, com 0:16 de folga para as duas trocas de quem fala. A estimativa conta 140 palavras por minuto, com cada número contado pelo que se fala em voz alta.
 
@@ -144,11 +144,11 @@ Todas as verificações passam. Na flexão, o cálculo pede 17 barras de 25 e ad
 
 **Na tela:** Forças horizontais nos apoios
 
-**Apontar:** de passagem: a força em cada apoio do trecho E1-P2 e as duas verificações do neoprene
+**Apontar:** de passagem: a rigidez e a parcela de cada apoio, o centro elástico e as duas verificações do neoprene
 
 **Fala:**
 
-Na horizontal, a frenagem de 165 quilonewtons se divide pela rigidez dos apoios; o neoprene fica em 0,29 de distorção, para 0,5.
+Na horizontal, a frenagem de 165 quilonewtons se divide pela rigidez dos apoios; o neoprene fica em 0,27 de distorção, para 0,5.
 
 **Deixa:** continua o João Victor. Slide de passagem. Ao dizer "para 0,5", avance para a forma da viga.
 
@@ -204,7 +204,7 @@ Na armação corrigida, o estribo da alma é aberto: duas barras em J, com as po
 
 **Fala:**
 
-Uma longarina leva 3.313 quilos de aço com a folga de 15%: 189 quilos por metro cúbico de viga. A espessura média é de 63,4 centímetros, e são 57 quilos de aço por metro quadrado de tabuleiro. Sem a folga, a L1 fica em 174, entre as equipes anteriores e os 315 do Viaduto 1.
+Uma longarina leva 3.313 quilos de aço com a folga de 15%: 189 quilos por metro cúbico. A espessura média é de 63,4 centímetros, e são 57 quilos por metro quadrado. Na mesma base dos outros projetos, sem folga, a L1 fica em 174, abaixo dos 315 do Viaduto 1.
 
 **Deixa:** continua o Gustavo. Ao dizer "315 do Viaduto 1", avance para o custo.
 
@@ -344,7 +344,7 @@ A longarina é pré-moldada de concreto armado, não protendida. Pré-moldada po
 
 **O que dizer:**
 
-As ações horizontais seguem o método da Aula 13. O aparelho de 30 por 30 recebe 985 quilonewtons da viga mais carregada, o que dá 10,9 megapascals, no limite dos 11 do exercício da aula. Na horizontal, temperatura e retração dão 17,3 quilonewtons por aparelho e a frenagem dá 8,9, e a distorção fica em 0,29 para um limite de 0,5. A compressão é a verificação mais justa do aparelho.
+As ações horizontais seguem o método da Aula 13. O aparelho de 30 por 30 recebe 985 quilonewtons da viga mais carregada, o que dá 10,9 megapascals, no limite dos 11 do exercício da aula. Na horizontal, temperatura e retração dão 15,5 quilonewtons por aparelho em E1 e a frenagem dá 8,9, e a distorção fica em 0,27 para um limite de 0,5. A compressão é a verificação mais justa do aparelho.
 
 ## Slide 25 · Apêndice · 8 · Aço no limite
 
@@ -390,8 +390,18 @@ O modelo monta a obra na ordem do memorial: fundações, pilares e travessas, at
 
 **Slide do Apêndice** · quem responde: João Victor
 
-**Na tela:** Escalonamento, emendas e estribos
+**Na tela:** Escalonamento e emendas
 
 **O que dizer:**
 
-No escalonamento, dez barras são corridas e quatro pares são cortados. As emendas têm 125 centímetros de traspasse e alternam entre barras vizinhas, com no máximo 36% por seção. Os estribos de 10 milímetros vão de cada 10 centímetros nos apoios a cada 20 no meio. O arranjo é de três camadas de 6, e a ancoragem no apoio é reta, com 33 centímetros necessários para 35 disponíveis.
+Para quem responder sobre este diagrama: a linha vermelha é a armadura necessária deslocada de 1,53 metro para o apoio, e a preta, a que existe. Cada par de barras termina 69 centímetros além do ponto em que as restantes bastam, e a preta nunca cruza a vermelha: a menor folga é de 2,2 centímetros quadrados, em 7,2 metros. As emendas têm 125 centímetros, com até 36% das barras por seção.
+
+## Slide 30 · Apêndice · Documentos
+
+**Slide do Apêndice** · quem responde: João Victor
+
+**Na tela:** Relatório e folhas de desenho
+
+**O que dizer:**
+
+As duas folhas e o relatório, para mostrar detalhes nas perguntas: roda do mouse ou pinça para o zoom, arrastar para mover, setas da barra para trocar de página.
