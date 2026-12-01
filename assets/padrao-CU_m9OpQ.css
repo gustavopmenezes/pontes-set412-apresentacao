@@ -1,0 +1,23 @@
+
+.rodape[data-v-22e70a39] { display: flex; align-items: center; gap: 6px;
+}
+.rodape .bola[data-v-22e70a39] { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid #9a9fa8;
+}
+.rodape .bola.cheia[data-v-22e70a39] { background: #9a9fa8;
+}
+.rodape .trilho-anim[data-v-22e70a39] { position: relative; width: 44px; height: 3px; background: #e3e6ea;
+}
+.rodape .trilho-anim i[data-v-22e70a39] { position: absolute; left: 0; top: 0; bottom: 0; background: #9a9fa8;
+}
+.rodape .tempo-fala[data-v-22e70a39] { font-variant-numeric: tabular-nums;
+}
+.rodape.pronto[data-v-22e70a39] { color: #1f2a37;
+}
+.rodape.pronto .bola[data-v-22e70a39] { border-color: #1f2a37;
+}
+.rodape.pronto .bola.cheia[data-v-22e70a39] { background: #1f2a37;
+}
+.rodape.pronto .trilho-anim i[data-v-22e70a39] { background: #1f2a37;
+}
+.rodape .seta[data-v-22e70a39] { font-weight: 700;
+}
