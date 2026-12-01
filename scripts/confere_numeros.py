@@ -361,6 +361,8 @@ DERIVADOS = [
     ("44", "comprimento da longarina de 2018, m", "8 + 28 + 8", "balanços de 8 m e vão central de 28 m"),
     ("203", "taxa de 2018 lendo um estribo por posição, kg/m³", "(7985 + 3235 / 2) / (1.073 * 44)", "conta nossa"),
     ("238", "taxa da longarina da equipe de 2018, sem folga, com traspasses, kg/m³ (conta nossa)", "11220 / (1.073 * 44)", "folhas 01 e 02 do detalhamento da longarina da equipe de 2018 (drive-civil-pontes/Projetos antigos/2018); 7.985 kg de Ø 40 + 3.235 kg de estribos; seção de 1,073 m² × 44 m"),
+    ("43", "calço mais alto, cm (arredondado)", "43.3", "calços de 15,0 a 43,3 cm, E1 p. 6"),
+    ("135", "gancho do N11, graus", "135", "folha 1/2, nota dos ganchos: N11 a 135°"),
     ("63,4", "espessura média em cm: concreto de um tramo ÷ área do tabuleiro", "220.95 / 348.45 * 100", "220,95 m³ e 348,45 m² (E4, Tabela 16)"),
     ("1,62", "aℓ junto de P1, m", "161.61 / 100", "161,61 cm (E4 9.2, p. 70)"),
     ("34", "giro da dobra do N8 (180° menos o ângulo interno), graus", "180 - math.degrees(math.acos(-49.5 / 59.5))", "ramo inclinado 33 × 49,5 cm (59,5), ponta vertical (E4 9.4)"),
@@ -844,6 +846,10 @@ def main():
 
     soltos = []
     fontes = {"slides.md (slides e notas)": texto_dos_slides(), "PERGUNTAS.md": (RAIZ / "PERGUNTAS.md").read_text(encoding="utf8")}
+    import json as _json
+    _exp = RAIZ / "components" / "explicacoes" / "pt.json"
+    if _exp.exists():
+        fontes["explicacoes/pt.json (painel Notas)"] = "\n\n".join(_json.loads(_exp.read_text(encoding="utf8")).values())
     if (RAIZ / "BRIEFING.md").exists():
         fontes["BRIEFING.md"] = (RAIZ / "BRIEFING.md").read_text(encoding="utf8")
     n_barras = confere_barras(erros)

@@ -10,6 +10,7 @@
 //                               cotas. Duas vistas sincronizadas: à esquerda a face de frente, à direita a perspectiva.
 // O enquadramento é recalculado a cada quadro pela caixa do que está em cena: a viga nunca sai do quadro.
 // No PDF e nas miniaturas entra a imagem estática (viga-armada.png ou viga-forma.png, o último quadro).
+import { DPR_LEVE, LEVE } from './leve'
 import { computed, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
 import { useIsSlideActive, useNav, useSlideContext } from '@slidev/client'
 import * as THREE from 'three'
@@ -441,7 +442,7 @@ function ajusta() {
   const h = caixa.value.clientHeight
   if (!w || !h) return
   const escala = caixa.value.getBoundingClientRect().width / w || 1
-  renderer.setPixelRatio(Math.min(1.75, (window.devicePixelRatio || 1) * escala))
+  renderer.setPixelRatio(LEVE ? DPR_LEVE : Math.min(1.75, (window.devicePixelRatio || 1) * escala))
   renderer.setSize(w, h, false)
   camera.aspect = w / h
   camera.updateProjectionMatrix()

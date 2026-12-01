@@ -14,7 +14,8 @@
     "conferir": "python -B -X utf8 scripts/confere_numeros.py",
     "notas": "python -B -X utf8 scripts/pdf_com_notas.py",
     "briefing": "python -B -X utf8 scripts/gera_briefing.py",
-    "publicos": "node -e \"for (const f of ['BRIEFING.pdf','apresentacao-final.pdf','apresentacao-final-COM-NOTAS.pdf','GUIA-GUSTAVO-TODAS-AS-PARTES.pdf']) require('fs').copyFileSync(f, 'public/' + f)\""
+    "publicos": "node -e \"for (const f of ['BRIEFING.pdf','apresentacao-final.pdf','apresentacao-final-COM-NOTAS.pdf','GUIA-GUSTAVO-TODAS-AS-PARTES.pdf','FALAS-PARA-IMPRIMIR.pdf']) require('fs').copyFileSync(f, 'public/' + f)\"",
+    "falas": "python -B -X utf8 scripts/gera_falas.py"
   },
   "pnpm": {
     "overrides": {

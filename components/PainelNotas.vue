@@ -1,0 +1,64 @@
+<script setup lang="ts">
+// Painel "Notas" para quem abre o site sem a apresentação ao vivo: para o slide atual, o assunto explicado em texto
+// corrido (components/explicacoes/<língua>.json, pela chave do título) e, embaixo, a fala do apresentador (a nota do
+// slide). Acompanha a navegação, fecha com Esc ou clique fora, rola se for longo e lembra se estava aberto.
+import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { useNav } from '@slidev/client'
+import pt from './explicacoes/pt.json'
+
+const props = withDefaults(defineProps<{ textos?: Record<string, string>, rotulos?: { botao: string, assunto: string, fala: string, fechar: string } }>(), {
+  textos: undefined,
+  rotulos: () => ({ botao: 'Notas', assunto: 'O que este slide mostra', fala: 'Fala do apresentador', fechar: 'Fechar' }),
+})
+const { currentSlideRoute, isPrintMode, isPresenter } = useNav()
+const aberto = ref(false)
+try { aberto.value = localStorage.getItem('pontes-notas') === '1' } catch { /* sem armazenamento */ }
+watch(aberto, (v) => { try { localStorage.setItem('pontes-notas', v ? '1' : '0') } catch { /* sem armazenamento */ } })
+
+const info = computed(() => (currentSlideRoute.value?.meta as any)?.slide)
+const titulo = computed(() => {
+  const fm = info.value?.frontmatter ?? {}
+  return String(fm.titulo || fm.title || info.value?.title || '')
+})
+const explicacao = computed(() => {
+  const t = (props.textos ?? (pt as Record<string, string>))[titulo.value] || ''
+  return t.split(/\n\n+/).filter(Boolean)
+})
+const fala = computed(() => String(info.value?.noteHTML || ''))
+const visivel = computed(() => !isPrintMode.value && !isPresenter.value)
+
+function tecla(e: KeyboardEvent) { if (e.key === 'Escape' && aberto.value) { aberto.value = false; e.stopPropagation() } }
+onMounted(() => window.addEventListener('keydown', tecla, true))
+onBeforeUnmount(() => window.removeEventListener('keydown', tecla, true))
+</script>
+
+<template>
+  <template v-if="visivel">
+    <button class="botao-notas" :aria-expanded="aberto" @click.stop="aberto = !aberto">☰ {{ rotulos.botao }}</button>
+    <div v-if="aberto" class="fundo-notas" @click="aberto = false" />
+    <aside v-if="aberto" class="painel-notas" @click.stop @keydown.stop @wheel.stop>
+      <button class="fechar" :aria-label="rotulos.fechar" @click="aberto = false">×</button>
+      <h2>{{ titulo }}</h2>
+      <h3>{{ rotulos.assunto }}</h3>
+      <p v-for="(par, i) in explicacao" :key="i">{{ par }}</p>
+      <hr>
+      <h3>{{ rotulos.fala }}</h3>
+      <div class="fala" v-html="fala" />
+    </aside>
+  </template>
+</template>
+
+<style scoped>
+.botao-notas { position: fixed; right: 10px; top: 8px; z-index: 60; font: 600 15px 'Source Sans 3', sans-serif; padding: 4px 10px;
+  background: rgba(255, 255, 255, 0.85); color: #1f2a37; border: 1px solid #c9ced6; border-radius: 4px; cursor: pointer; opacity: 0.75; }
+.botao-notas:hover { opacity: 1; }
+.fundo-notas { position: fixed; inset: 0; z-index: 61; background: rgba(15, 20, 28, 0.25); }
+.painel-notas { position: fixed; top: 0; right: 0; bottom: 0; z-index: 62; width: min(560px, 92vw); overflow-y: auto; background: #fff;
+  color: #1f2a37; padding: 22px 26px 30px; box-shadow: -4px 0 18px rgba(0, 0, 0, 0.18); font: 17px/1.5 'Source Sans 3', 'Segoe UI', sans-serif; }
+.painel-notas h2 { font-size: 22px; margin: 0 30px 10px 0; line-height: 1.2; }
+.painel-notas h3 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.06em; color: #6b7280; margin: 14px 0 6px; }
+.painel-notas p { margin: 0 0 10px; }
+.painel-notas hr { border: 0; border-top: 2px solid #c9ced6; margin: 18px 0 6px; }
+.painel-notas .fala :deep(p) { margin: 0 0 8px; }
+.painel-notas .fechar { position: absolute; right: 12px; top: 10px; font-size: 26px; line-height: 1; border: 0; background: none; cursor: pointer; color: #6b7280; }
+</style>

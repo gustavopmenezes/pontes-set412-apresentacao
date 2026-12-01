@@ -19,6 +19,7 @@
 // estáticas do mesmo modelo em public/img: capa3d.png, capa3d-etapa-N.png, vista-frontal.png + vista-lateral.png
 // (lado a lado), viga3d.png, destaque.png e explodida.png.
 // O WebGL só existe no slide ativo: ao sair dele o contexto é liberado e volta a imagem estática.
+import { DPR_LEVE, LEVE } from './leve'
 import { computed, onBeforeUnmount, onMounted, ref, shallowRef, useId, watch } from 'vue'
 import { useIsSlideActive, useNav, useSlideContext } from '@slidev/client'
 import * as THREE from 'three'
@@ -592,7 +593,7 @@ function ajusta() {
   const escala = caixa.value.getBoundingClientRect().width / w || 1
   const dpr = Math.min(window.devicePixelRatio || 1, 1.5) * escala
   const teto = Math.sqrt(2.4e6 / (w * h))
-  renderer.setPixelRatio(Math.max(1, Math.min(dpr, teto)))
+  renderer.setPixelRatio(LEVE ? Math.min(DPR_LEVE, dpr) : Math.max(1, Math.min(dpr, teto)))
   renderer.setSize(w, h, false)
   tamanho(w, h)
   desenha()

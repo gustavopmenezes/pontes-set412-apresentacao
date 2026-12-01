@@ -4,8 +4,8 @@ Gerado por `scripts/confere_numeros.py`. Não editar à mão.
 
 - Memorial conferido: `entrega-4/rev3-desenhos/ENTREGA 4 - PONTES DE CONCRETO - PACOTE.pdf` (revisão 3: arranjo simétrico, estribos abertos e forma da viga), 91 páginas, salvo em 30/11/2026 22:32, sha256 `8500d555ef6d3fda`.
 - Se o pacote for gerado de novo depois dessa data, rode o script outra vez.
-- Valores procurados na página citada do pacote: 320. Valores derivados, com a conta refeita: 185.
-- Números varridos: 622 em slides.md (slides e notas); 728 em PERGUNTAS.md; 153 em BRIEFING.md. Todo número fora das duas tabelas abaixo é acusado como erro.
+- Valores procurados na página citada do pacote: 320. Valores derivados, com a conta refeita: 187.
+- Números varridos: 622 em slides.md (slides e notas); 728 em PERGUNTAS.md; 304 em explicacoes/pt.json (painel Notas); 153 em BRIEFING.md. Todo número fora das duas tabelas abaixo é acusado como erro.
 - Barrinhas dos slides conferidas contra o número ao lado: 30.
 - Regra da fala: todo número citado na nota de um slide está escrito no próprio slide, igual ou arredondado (conferido slide a slide). Nos slides com componente que desenha os números (abertura narrada e superfície de custo), valem os números desenhados: Abertura: 15,15, 30,40, 4,65, 8,87, 82, 0, 92, 100, 23; Superficie: 1.658, 23,00, 1,95; MetodoConstrutivo: 437, 48, 30, 5, 22, 2, 10; -e4-estribos-soltos.png: 10, 209, 33, 17, 90, 53, 20,4, 59,5, 146, 135, 93, 9, 8, 15, 269, 233, 17,5; -horiz.png: 165, 146, 90, 115, 53, 93, 75, 15, 37, 78, 20,7.
 - Endereços dos pacotes oficiais dos preços: SINAPI 10/2026, https://www.caixa.gov.br/Downloads/sinapi-relatorios-mensais/SINAPI-2026-10-formato-xlsx.zip ; SICRO SP 07/2026, https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/custos-referenciais/sistemas-de-custos/sicro/relatorios/relatorios-sicro/sudeste/sao-paulo/2026/julho/sp-07-2026.7z . O custo do slide é o da Tabela 18 do memorial (p. 85).
@@ -356,6 +356,8 @@ Não estão impressos no memorial com essa forma. A conta parte de valores do me
 | 44 | comprimento da longarina de 2018, m | `8 + 28 + 8` = 44 | balanços de 8 m e vão central de 28 m | confere |
 | 203 | taxa de 2018 lendo um estribo por posição, kg/m³ | `(7985 + 3235 / 2) / (1.073 * 44)` = 203.4 | conta nossa | confere |
 | 238 | taxa da longarina da equipe de 2018, sem folga, com traspasses, kg/m³ (conta nossa) | `11220 / (1.073 * 44)` = 237.7 | folhas 01 e 02 do detalhamento da longarina da equipe de 2018 (drive-civil-pontes/Projetos antigos/2018); 7.985 kg de Ø 40 + 3.235 kg de estribos; seção de 1,073 m² × 44 m | confere |
+| 43 | calço mais alto, cm (arredondado) | `43.3` = 43.3 | calços de 15,0 a 43,3 cm, E1 p. 6 | confere |
+| 135 | gancho do N11, graus | `135` = 135 | folha 1/2, nota dos ganchos: N11 a 135° | confere |
 | 63,4 | espessura média em cm: concreto de um tramo ÷ área do tabuleiro | `220.95 / 348.45 * 100` = 63.41 | 220,95 m³ e 348,45 m² (E4, Tabela 16) | confere |
 | 1,62 | aℓ junto de P1, m | `161.61 / 100` = 1.616 | 161,61 cm (E4 9.2, p. 70) | confere |
 | 34 | giro da dobra do N8 (180° menos o ângulo interno), graus | `180 - math.degrees(math.acos(-49.5 / 59.5))` = 33.7 | ramo inclinado 33 × 49,5 cm (59,5), ponta vertical (E4 9.4) | confere |

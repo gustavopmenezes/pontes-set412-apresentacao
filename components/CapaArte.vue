@@ -2,6 +2,7 @@
 // Capa artística: a ponte de noite, com tráfego (cena feita pelo Codex em components/capa/cena.js, a partir da
 // mesma geometria do modelo técnico). No PDF e nas miniaturas entra a imagem estática public/img/capa-arte.png,
 // gerada pela própria cena (captura em t = 12 s). O WebGL só existe com o slide ativo.
+import { LEVE } from './leve'
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useIsSlideActive, useNav, useSlideContext } from '@slidev/client'
 // @ts-ignore módulo JS sem tipos
@@ -23,7 +24,7 @@ let capa: any
 function liga() {
   if (capa || estatico.value || !ativo.value || !caixa.value) return
   try {
-    capa = criaCapa(caixa.value, { t: 12, ...props.opcoes })
+    capa = criaCapa(caixa.value, { t: 12, ...props.opcoes, ...(LEVE ? { pixelRatio: 0.5, veiculos: 14 } : {}) })
     capa.iniciar()
     ;(window as any).__capaArte = capa
     pronto.value = true

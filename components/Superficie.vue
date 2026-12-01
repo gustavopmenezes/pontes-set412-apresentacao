@@ -10,6 +10,7 @@
 // Rótulos, legenda e a chamada do ponto adotado são HTML/SVG por cima do canvas, com 18 px lógicos.
 // No PDF e nas miniaturas entra a imagem estática public/img/superficie.png (mesma superfície, mesmos rótulos).
 // O WebGL só existe no slide ativo: ao sair dele o contexto é liberado; ao voltar, religa.
+import { DPR_LEVE, LEVE } from './leve'
 import { computed, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
 import { useIsSlideActive, useNav, useSlideContext } from '@slidev/client'
 import * as THREE from 'three'
@@ -113,7 +114,7 @@ function ajusta() {
   if (!w || !h) return
   const escala = caixa.value.getBoundingClientRect().width / w || 1
   const dpr = Math.min(window.devicePixelRatio || 1, 1.5) * escala
-  renderer.setPixelRatio(Math.max(1, Math.min(dpr, Math.sqrt(2.4e6 / (w * h)))))
+  renderer.setPixelRatio(LEVE ? Math.min(DPR_LEVE, dpr) : Math.max(1, Math.min(dpr, Math.sqrt(2.4e6 / (w * h)))))
   renderer.setSize(w, h, false)
   camera.aspect = w / h
   camera.updateProjectionMatrix()
