@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.slidev/
+*.local
+components.d.ts
+_conferencia/
+_sh.mjs
+_*.mjs
+Pontes-Slidev.zip
+__pycache__/
+figuras-slide/_miniaturas/
+_revisao-final/
+_rev3/

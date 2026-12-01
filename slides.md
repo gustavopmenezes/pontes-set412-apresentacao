@@ -1,0 +1,973 @@
+---
+theme: none
+title: Pontes de Concreto · Perfil 4 / Seção E0
+titleTemplate: "%s"
+info: Apresentação final do trabalho prático de SET 412 Pontes de Concreto (EESC-USP, 2026/2). Grupo Fabio, Gustavo e João Victor.
+author: Fabio Camargo Rodrigues, Gustavo Paixão Menezes e João Victor dos Santos Mendonça
+favicon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2a37'/%3E%3Cpath d='M8 26h48M14 26v22M32 26v22M50 26v22' fill='none' stroke='%23faf9f6' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E"
+lang: pt-BR
+seoMeta:
+  ogTitle: Pontes de Concreto · Perfil 4 / Seção E0
+  ogDescription: "Apresentação final de SET 412 (EESC-USP, 2026/2): ponte de 92 m em 4 vãos de 23 m, vigas pré-moldadas de concreto armado."
+  ogImage: https://gustavopmenezes.github.io/pontes-set412-apresentacao/og.jpg
+  ogUrl: https://gustavopmenezes.github.io/pontes-set412-apresentacao/
+  twitterCard: summary_large_image
+  twitterImage: https://gustavopmenezes.github.io/pontes-set412-apresentacao/og.jpg
+htmlAttrs:
+  lang: pt-BR
+canvasWidth: 980
+aspectRatio: 16/9
+colorSchema: light
+routerMode: hash
+transition: fade
+selectable: true
+drawings:
+  enabled: false
+record: false
+download: false
+fonts:
+  provider: none
+  sans: Source Sans 3
+  mono: Consolas
+defaults:
+  layout: padrao
+layout: capa
+olho: SET 412 Pontes de Concreto · EESC-USP · 2026/2 · Perfil 4, Seção E0
+titulo: Ponte rodoviária em vigas pré-moldadas de concreto armado
+quem: Fabio
+tempo: 12
+---
+
+<div class="capa-linha">
+  <div class="capa-nums"><b>92 m</b> em 4 vãos de 23 m · 6 longarinas I por tabuleiro · concreto armado</div>
+  <div class="capa-nomes">Fabio Camargo Rodrigues · Gustavo Paixão Menezes · João Victor dos Santos Mendonça</div>
+</div>
+
+<!--
+[Fabio · 0:12 · acumulado 0:12]
+
+**Quem fala: Fabio** · tempo 0:12 · acumulado 0:12
+
+Boa tarde. Somos o Fabio, o Gustavo e o João Victor. Nosso projeto é uma ponte de 92 metros em concreto armado, sobre o Perfil 4.
+
+**Deixa:** continua o Fabio. Ao dizer "sobre o Perfil 4", avance para a abertura.
+-->
+
+---
+olho: 1 · Dados do problema
+title: Da rodovia à ponte
+titulos: ["Seção E0", "Seção E0", "Perfil 4"]
+quem: Fabio
+tempo: 46
+clicks: 6
+mostrar: "seção, tabuleiros, perfil, cheia, encontros e vãos; no último clique, a câmera gira e o tráfego entra"
+---
+
+<div class="g" style="grid-template-rows: minmax(0,1fr); align-items: center;">
+  <div style="width:920px; height:400px;"><Abertura /></div>
+</div>
+
+<!--
+[Fabio · 0:46 · acumulado 0:58]
+
+**Quem fala: Fabio** · tempo 0:46 · acumulado 0:58
+
+Recebemos a seção E0: três faixas e dois acostamentos, com 15,15 metros por tabuleiro. [clique] São dois tabuleiros gêmeos, um por sentido: 30,40 metros. [clique] Com o Perfil 4, vimos onde a rodovia cruza o vale. [clique] Na cheia, a água sobe de 4,65 para 8,87 e cobre 82 metros. [clique] Os encontros ficam nas estacas 0 e 92, no seco. [clique] Quatro vãos iguais de 23 metros: um só comprimento de viga e os pilares no seco. [clique] A câmera gira e entra o tráfego nos dois sentidos.
+
+**Deixa:** continua o Fabio. São seis cliques, um a cada marca. No último passo, deixe a câmera terminar o giro e mostre os carros antes de passar para a vista explodida.
+-->
+
+---
+olho: 2 · Concepção
+title: Como vencemos o vale
+quem: Fabio
+tempo: 8
+mostrar: "de passagem: o corte de lado e a seção, com os quatro números da concepção"
+---
+
+<div class="g s3" style="grid-template-columns: 590px minmax(0,1fr); grid-template-rows: minmax(0,1fr) minmax(0,1fr); gap: 6px 18px;">
+  <div class="fig"><img src="/img/s3-longitudinal.png" alt="Vista de lado da ponte sobre o Perfil 4, com os vãos e as juntas"></div>
+  <div class="nums" style="grid-row: 1 / span 2; grid-column: 2; grid-template-columns: 1fr; align-content: space-between; gap: 7px;">
+    <div class="n"><div class="v">4 × 23 = 92 m</div><div class="r">pilares em terreno seco no nível normal; um só comprimento de viga</div></div>
+    <div class="n"><div class="v">1,95 m de altura</div><div class="r">L/h = 11,8, na faixa de 10 a 15 da Aula 1 para concreto armado</div></div>
+    <div class="n"><div class="v">6 a cada 2,83 m</div><div class="r">vigas I pré-moldadas sob a laje de 25 cm</div></div>
+    <div class="n"><div class="v">3 transversinas</div><div class="r">por tramo: nos apoios e no meio do vão</div></div>
+    <div class="n"><div class="v">juntas em E1, P2, E2</div><div class="r">laje contínua sobre P1 e P3; vigas biapoiadas</div></div>
+  </div>
+  <div class="fig"><img src="/img/s3-secao.png" alt="Corte transversal de um tabuleiro no meio do vão"></div>
+</div>
+
+<!--
+[Fabio · 0:08 · acumulado 1:06]
+
+**Quem fala: Fabio** · tempo 0:08 · acumulado 1:06
+
+Slide de passagem. Em resumo: quatro vãos de 23 metros, vigas de 1,95 metro, seis por tabuleiro.
+
+**Deixa:** continua o Fabio. Slide de passagem: mostre e siga. Ao dizer "seis por tabuleiro", avance para as peças.
+-->
+
+---
+olho: 2 · Seção e sistema estrutural
+title: As peças de um tramo
+quem: Fabio
+tempo: 28
+clicks: 1
+anim: 12
+mostrar: "os cartões das peças e o TB-450 passando; no clique, as peças se separando, com as chaves de superestrutura e infraestrutura"
+---
+
+<div class="g s3" style="grid-template-columns: 350px 34px minmax(0,1fr); gap: 8px;">
+  <div class="cartoes-pecas">
+    <div class="grupo">
+      <div class="cp"><div class="v">25 cm</div><div class="r">laje: pré-laje 6 + capa de concreto 19</div></div>
+      <div class="cp"><div class="v">6 × I</div><div class="r">L1 a L6 a cada 2,83 m; h 1,95 m</div></div>
+      <div class="cp"><div class="v">3 × 40 × 170</div><div class="r">transversinas por tramo (cm)</div></div>
+      <div class="cp"><div class="v">4 cm</div><div class="r">juntas em E1, P2 e E2</div></div>
+    </div>
+    <div class="grupo">
+      <div class="cp"><div class="v">30 × 30 cm</div><div class="r">aparelhos de neoprene</div></div>
+      <div class="cp"><div class="v">100 × 160</div><div class="r">travessas (cm)</div></div>
+      <div class="cp"><div class="v">Ø 100 / Ø 80</div><div class="r">pilares e estacas (cm)</div></div>
+      <div class="cp tb"><div class="v">TB-450</div><div class="r">6 rodas de 75 kN em 6,0 × 3,0 m, + 5 kN/m²</div></div>
+    </div>
+  </div>
+  <div class="chaves" v-click="1">
+    <div class="chave" style="flex: 0 0 41%;"><span>superestrutura</span></div>
+    <div class="chave" style="flex: 0 0 52%;"><span>apoios e infraestrutura</span></div>
+  </div>
+  <div style="width:100%; height:100%; min-height:0;"><Ponte3D explodida /></div>
+</div>
+
+<!--
+[Fabio · 0:28 · acumulado 1:34]
+
+**Quem fala: Fabio** · tempo 0:28 · acumulado 1:34
+
+Num tramo, a laje de 25 centímetros fica sobre seis longarinas I a cada 2,83 metros, com 1,95 de altura. Por cima passa o TB-450. [clique] Acima dos aparelhos, a superestrutura; abaixo, travessas, pilares, blocos e estacas. A laje é contínua sobre P1 e P3, com juntas só nos encontros e em P2.
+
+**Deixa:** continua o Fabio. Há um clique, que separa as peças. Ao dizer "nos encontros e em P2", avance para o método construtivo.
+-->
+
+---
+olho: 3 · Etapas da obra
+title: Método construtivo
+quem: Fabio
+tempo: 32
+anim: 33
+mostrar: "a montagem em laço; os cartões acompanham a etapa; em tom quente o pré-moldado, em tom frio o moldado no local"
+---
+
+<MetodoConstrutivo />
+
+<!--
+[Fabio · 0:32 · acumulado 2:06]
+
+**Quem fala: Fabio** · tempo 0:32 · acumulado 2:06
+
+Em tom quente, o pré-moldado: as longarinas, de 437 quilonewtons, chegam prontas e a treliça de 48 metros as lança tramo a tramo. Em tom frio, o moldado no local, que cresce na fôrma. As vigas apoiam em neoprene de 30 por 30 por 5 centímetros, sobre calços. Estimamos 22 semanas, fechando com a prova de carga. O João Victor mostra as cargas.
+
+**Deixa:** passa para o João Victor. Ao ouvir "mostra as cargas", o João Victor avança o slide e começa.
+-->
+
+---
+olho: 4 · Trem-tipo e envoltórias
+title: Cargas e esforços na L1
+quem: João Victor
+tempo: 40
+clicks: 2
+anim: 3
+mostrar: "as contas da carga permanente; no 1º clique, o TB-450 na pista (planta e vista) e o trem-tipo; no 2º, as envoltórias se desenhando"
+---
+
+<div class="s5">
+  <div v-click-hide="1" class="s5-a col" style="justify-content: space-evenly; align-items: center;">
+    <div class="tit2">Carga permanente por longarina (o tabuleiro dividido pelas 6 vigas)</div>
+    <table class="tab cargas grande">
+      <tbody>
+        <tr><td>viga</td><td><K f="0{,}762 \times 25" /></td><td class="d">19,1 kN/m</td></tr>
+        <tr><td>laje de 25 cm</td><td><K f="0{,}25 \times 15{,}15 \times 25 \div 6" /></td><td class="d">15,8 kN/m</td></tr>
+        <tr><td>barreiras, capa asfáltica e recapeamento</td><td><K f="(10{,}72 + 10{,}33 + 28{,}70) \div 6" /></td><td class="d">8,3 kN/m</td></tr>
+        <tr class="gov"><td>g, carga distribuída</td><td><K f="258{,}74 \div 6" /></td><td class="d">43,1 kN/m</td></tr>
+        <tr><td>transversina do meio, concentrada</td><td><K f="2{,}63 \times 1{,}70 \times 0{,}40 \times 25 \div 2" /></td><td class="d">22,4 kN</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div v-click="[1, 2]" class="s5-b g" style="grid-template-columns: 509px 380px; justify-content: space-between;">
+    <div class="col" style="justify-content: center;"><img src="/img/s-tb450-planta.png" style="width: 509px;" alt="Planta do tabuleiro com as 3 faixas, os acostamentos e o TB-450 junto da barreira do lado da L1, com as cotas do veículo"></div>
+    <div class="col" style="justify-content: space-between;">
+      <img src="/img/s-tb450-vista.png" style="width: 380px;" alt="Vista lateral do TB-450 com os 3 eixos a 1,5 m e a multidão">
+      <img src="/img/s-e2-trem-tipo.png" style="width: 380px;" alt="Trem-tipo completo e simplificado da longarina L1">
+      <div class="mini">1ª roda a 0,50 m da barreira: <K f="Q = 75\,(0{,}504 + 0{,}403)\,\varphi = 68{,}0\,\varphi" /> kN por eixo</div>
+    </div>
+  </div>
+  <div v-click="2" class="s5-env">
+    <div class="g" style="grid-template-columns: 450px 450px; justify-content: space-between; align-items: center;">
+      <div class="env"><img src="/img/s-e3-envM-base.png" alt="Envoltória de momento fletor da L1"><img class="linhas" src="/img/s-e3-envM-linhas.png" alt=""></div>
+      <div class="env"><img src="/img/s-e3-envV-base.png" alt="Envoltória de força cortante da L1"><img class="linhas" src="/img/s-e3-envV-linhas.png" alt=""></div>
+    </div>
+    <div class="nums" style="grid-template-columns: repeat(4, 1fr);">
+      <div class="n"><div class="v">1,23</div><div class="r">impacto <K f="\varphi" /> no vão</div></div>
+      <div class="n"><div class="v">1,53</div><div class="r">com CIA, junto de P2</div></div>
+      <div class="n"><div class="v">7.282 <small>kN·m</small></div><div class="r">de cálculo, no vão</div></div>
+      <div class="n"><div class="v">1.401 <small>kN</small></div><div class="r">de cálculo, em P2</div></div>
+    </div>
+    <p class="mini">Faixa cinza: nos 5 m junto da junta de P2 entra o CIA de 1,25; em x = 18 m o <K f="\varphi" /> passa de 1,23 para 1,53 e o <K f="M_d" /> salta de 4.917 para 5.473 kN·m. Gráficos: envoltórias características, <K f="g + \varphi\,q" />.</p>
+  </div>
+</div>
+
+<!--
+[João Victor · 0:40 · acumulado 2:46]
+
+**Quem fala: João Victor** · tempo 0:40 · acumulado 2:46
+
+A carga permanente de uma longarina soma 43,1 quilonewtons por metro, mais 22,4 da transversina. [clique] O TB-450 encostado na barreira é o que mais carrega a L1: 68 φ por eixo. [clique] O salto em 18 metros é o CIA, de 1,23 para 1,53. No vão, o momento de cálculo é de 7.282 quilonewtons-metro; em P2, a cortante é de 1.401.
+
+**Deixa:** continua o João Victor. Há dois cliques. Ao dizer "1.401", avance para a tabela das verificações.
+-->
+
+---
+olho: 5 · Resultados das verificações
+title: A fadiga dos estribos tem a menor folga
+quem: João Victor
+tempo: 30
+mostrar: "a coluna das fórmulas e a da folga; as duas linhas da fadiga das barras; por último a linha em negrito dos estribos"
+---
+
+<div class="g" style="grid-template-rows: auto auto; align-content: center; gap: 10px;">
+  <table class="tab fm">
+    <thead><tr><th>Verificação da longarina L1</th><th>Fórmula usada</th><th class="d">Valor</th><th class="d">Limite</th><th class="d">Folga</th><th style="width:64px;">Uso</th></tr></thead>
+    <tbody>
+      <tr><td>Flexão no ELU</td><td><K f="A_s = M_d/(f_{yd}\,z)" /></td><td class="d">81,3 cm²</td><td class="d">88,4 cm²</td><td class="d">8%</td><td><div class="barra"><i style="width:92%"></i></div></td></tr>
+      <tr><td>Biela comprimida</td><td><K f="V_{Rd2} = 0{,}27\,\alpha_{v2}\,f_{cd}\,b_w\,d" /></td><td class="d">1.401 kN</td><td class="d">2.718 kN</td><td class="d">48%</td><td><div class="barra"><i style="width:52%"></i></div></td></tr>
+      <tr><td>Estribos no ELU, em P2</td><td><K f="A_{sw}/s = (V_d - V_{c0})/(0{,}9\,d\,f_{ywd})" /></td><td class="d">11,7 cm²/m</td><td class="d">15,7 cm²/m</td><td class="d">26%</td><td><div class="barra"><i style="width:74%"></i></div></td></tr>
+      <tr><td>Fadiga das barras, simplificada</td><td><K f="\Delta\sigma_s = \Delta M/(z\,A_s)" /></td><td class="d">67,8 MPa</td><td class="d">175 MPa</td><td class="d">61%</td><td><div class="barra"><i style="width:39%"></i></div></td></tr>
+      <tr><td>Fadiga das barras, estádio II</td><td><K f="\Delta\sigma_s = \alpha_e\,\Delta M\,(d - x_2)/I_2" /></td><td class="d">67,4 MPa</td><td class="d">175 MPa</td><td class="d">61%</td><td><div class="barra"><i style="width:39%"></i></div></td></tr>
+      <tr><td>Fadiga do concreto</td><td><K f="\eta_c\,\gamma_f\,\sigma_{c2} \le 0{,}45\,f_{cd}" /></td><td class="d">4,14 MPa</td><td class="d">12,9 MPa</td><td class="d">68%</td><td><div class="barra"><i style="width:32%"></i></div></td></tr>
+      <tr class="gov"><td>Fadiga dos estribos, a 19,55 m</td><td><K f="\Delta\sigma_{sw} = \Delta V/(0{,}9\,d\,A_{sw}/s)" /></td><td class="d">84,2 MPa</td><td class="d">85 MPa</td><td class="d">1%</td><td><div class="barra"><i style="width:99%"></i></div></td></tr>
+      <tr><td>Abertura de fissuras</td><td><K f="w_k = \min(w_1;\,w_2)" /></td><td class="d">0,146 mm</td><td class="d">0,3 mm</td><td class="d">51%</td><td><div class="barra"><i style="width:49%"></i></div></td></tr>
+      <tr><td>Ancoragem no apoio</td><td><K f="\ell_{b,nec} = \alpha\,\ell_b\,A_{s,calc}/A_{s,ef}" /></td><td class="d">33,0 cm</td><td class="d">35,0 cm</td><td class="d">6%</td><td><div class="barra"><i style="width:94%"></i></div></td></tr>
+    </tbody>
+  </table>
+  <div class="nums" style="grid-template-columns: 1fr 1fr 1.25fr;">
+    <div class="n"><div class="v">18 Ø 25</div><div class="r">no meio do vão; o cálculo pede 17</div></div>
+    <div class="n"><div class="v">0,71%</div><div class="r">de taxa de armadura longitudinal</div></div>
+    <div class="n"><div class="v">Ø 10 c/10 a c/20</div><div class="r">estribos; a fadiga governa junto de P2</div></div>
+  </div>
+</div>
+
+<!--
+[João Victor · 0:30 · acumulado 3:16]
+
+**Quem fala: João Victor** · tempo 0:30 · acumulado 3:16
+
+Todas as verificações passam. Na flexão, o cálculo pede 17 barras de 25 e adotamos 18. A fadiga das barras dá 67 megapascals pelos dois caminhos da Aula 8, com 61% de folga. O ponto mais apertado é o estribo junto de P2, a 19,55 metros: 84 megapascals para um limite de 85.
+
+**Deixa:** continua o João Victor. Ao dizer "um limite de 85", avance para as forças horizontais.
+-->
+
+---
+olho: 5 · Resultados das verificações
+title: Forças horizontais nos apoios
+quem: João Victor
+tempo: 12
+mostrar: "de passagem: a força em cada apoio do trecho E1-P2 e as duas verificações do neoprene"
+---
+
+<div class="g" style="grid-template-rows: 250px auto auto; align-content: space-between; gap: 10px;">
+  <div class="fig"><img src="/img/s-horiz.png" alt="Trecho contínuo E1-P1-P2 com a frenagem de 165 kN e a força em cada apoio: E1 157 kN, P1 75 kN, P2 108 kN"></div>
+  <div class="nums" style="grid-template-columns: repeat(4, 1fr);">
+    <div class="n"><div class="v">0,29 <small>de 0,5</small></div><div class="r">distorção do neoprene</div></div>
+    <div class="n"><div class="v">10,9 <small>de 11 MPa</small></div><div class="r">compressão do aparelho</div></div>
+    <div class="n"><div class="v">4,5 <small>kN/m</small></div><div class="r">vento transversal: 1,5 kN/m² em 3,0 m de altura</div></div>
+    <div class="n"><div class="v">104 <small>kN</small></div><div class="r">de vento em P1 e P2, estimativa</div></div>
+  </div>
+  <p class="mini">Método das Aulas 12 e 13 e da Atividade 3: a frenagem se divide pela rigidez de cada apoio (neoprene em série com o pilar); temperatura de 15 °C e retração a partir do centro elástico, junto de P1. Trecho E1-P2; o trecho P2-E2 é simétrico.</p>
+</div>
+
+<!--
+[João Victor · 0:12 · acumulado 3:28]
+
+**Quem fala: João Victor** · tempo 0:12 · acumulado 3:28
+
+Na horizontal, a frenagem de 165 quilonewtons se divide pela rigidez dos apoios; o neoprene fica em 0,29 de distorção, para 0,5.
+
+**Deixa:** continua o João Victor. Slide de passagem. Ao dizer "para 0,5", avance para a forma da viga.
+-->
+
+---
+olho: 6 · Desenhos de detalhamento (1 de 3)
+title: A forma da longarina
+anim: 3
+quem: João Victor
+tempo: 30
+clicks: 4
+mostrar: "o corte A-A e a elevação; embaixo, a face e a perspectiva juntas: a armadura colocada; a cada clique, fôrma, concretagem, desforma e a viga inteira"
+---
+
+<div class="g" style="grid-template-columns: 300px minmax(0,1fr); gap: 20px;">
+  <div class="fig"><img src="/img/s-e4-forma-corte.png" alt="Corte A-A da longarina, cotado em centímetros"></div>
+  <div class="col">
+    <div class="fig" style="flex: 0 0 154px;"><img src="/img/s-e4-forma-elev.png" alt="Elevação da longarina, com aparelhos de apoio, transversinas e laje tracejadas"></div>
+    <div style="flex: 1 1 0; min-height: 215px;"><VigaArmada forma /></div>
+    <p class="leg">viga de <b>23 m</b> × <b>195 cm</b>; mesa 100 × 16, alma 20, talão 60 × 25, mísulas 30 e 21, neoprene 30 × 30 a 23 da ponta (cm). <b>Fôrma metálica única</b>, reaproveitada nas 48 longarinas; no custo, 20 utilizações (SICRO) e 119 m² por viga.</p>
+  </div>
+</div>
+
+<!--
+[João Victor · 0:30 · acumulado 3:58]
+
+**Quem fala: João Victor** · tempo 0:30 · acumulado 3:58
+
+A forma da viga: mesa de 100 por 16, alma de 20 e talão de 60 por 25. Primeiro a armadura: barras de 25 no talão, estribos, pele e mesa. [clique] A fôrma é metálica, uma só, para as 48 longarinas: 119 metros quadrados por viga. [clique] Concretagem, [clique] desforma, [clique] e a viga de 23 metros e 195 centímetros.
+
+**Deixa:** continua o João Victor. São quatro cliques, um por etapa. Ao dizer "195 centímetros", avance para os estribos.
+-->
+
+---
+olho: 6 · Desenhos de detalhamento (2 de 3)
+title: Os estribos, um a um
+quem: João Victor
+tempo: 9
+mostrar: "de passagem: N7, N8 e N11 desenhados soltos, com os trechos e os ângulos; o detalhe da ponta do N8"
+---
+
+<div class="g" style="grid-template-rows: 330px auto; align-content: space-evenly; gap: 10px;">
+  <div class="fig"><img src="/img/s-e4-estribos-soltos.png" alt="Estribos N7, N8 e N11 desenhados soltos, com os trechos cotados em centímetros e os ângulos dos ganchos"></div>
+  <p class="leg">Medidas pelos eixos, em cm. No N8, 146° é o ângulo interno da dobra, entre o ramo inclinado e a ponta: a barra gira 34°. Na referência da Aula 12 são 136°, porque o ângulo acompanha a inclinação da mísula. Pontas de 10 cm, pino de 3 Ø.</p>
+</div>
+
+<!--
+[João Victor · 0:09 · acumulado 4:07]
+
+**Quem fala: João Victor** · tempo 0:09 · acumulado 4:07
+
+Os estribos, um a um: o N7 em J, o N8 pela mísula, com a dobra de 146 graus, e o N11 da mesa.
+
+**Deixa:** continua o João Victor. Slide de passagem. Ao dizer "o N11 da mesa", avance para os cortes.
+-->
+
+---
+olho: 6 · Desenhos de detalhamento (3 de 3)
+title: Armação corrigida da longarina
+quem: João Victor
+tempo: 27
+mostrar: "nos cortes, as barras do apoio ao meio do vão; no detalhe, o N7 em J e o N8 pela mísula"
+---
+
+<div class="g" style="grid-template-columns: 470px minmax(0,1fr); gap: 16px;">
+  <div class="fig">
+    <img src="/img/s-e4-secoes.png" alt="Cortes A-A, B-B e C-C da longarina, com os estribos corrigidos">
+    <p class="leg">18 Ø 25 no meio do vão · 16 em B-B · 10 no apoio</p>
+  </div>
+  <div class="fig">
+    <img src="/img/s-e4-estribo.png" alt="Estribos corrigidos: N7 em J, duas barras por posição, e N8 acompanhando a mísula">
+    <p class="leg">N7: 269 cm, ponta de 17,5 cm na laje · N8: 233 cm, ganchos de 146°</p>
+  </div>
+</div>
+
+<!--
+[João Victor · 0:27 · acumulado 4:34]
+
+**Quem fala: João Victor** · tempo 0:27 · acumulado 4:34
+
+Na armação corrigida, o estribo da alma é aberto: duas barras em J, com as pontas entrando 17,5 centímetros na laje. O do talão acompanha a mísula, com ganchos de 146 graus. Nos cortes, são 18 barras de 25 no meio do vão, 16 em B-B e 10 no apoio. O Gustavo mostra as taxas e o custo.
+
+**Deixa:** passa para o Gustavo. Ao ouvir "as taxas e o custo", o Gustavo avança o slide e começa.
+-->
+
+---
+olho: 7 · Taxas de consumo de aço e espessura média
+title: Quanto aço e concreto usamos
+quem: Gustavo
+tempo: 26
+mostrar: "os três números grandes; embaixo, a régua com a L1 entre os outros projetos"
+---
+
+<div class="g s9" style="grid-template-rows: auto minmax(0,1fr) auto; gap: 12px;">
+  <div class="nums" style="grid-template-columns: repeat(3, 1fr); gap: 8px 22px;">
+    <div class="n g3"><div class="v">189 <small>kg/m³</small></div><div class="r">3.313 kg ÷ 17,5 m³ de viga, com 15% de folga</div></div>
+    <div class="n g3"><div class="v">63,4 <small>cm</small></div><div class="r">espessura média: concreto de um tramo ÷ área do tabuleiro, uma laje maciça equivalente</div></div>
+    <div class="n g3"><div class="v">57 <small>kg/m²</small></div><div class="r">aço das 6 longarinas ÷ área de tabuleiro</div></div>
+  </div>
+  <div class="g" style="grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); gap: 26px; align-content: center;">
+    <div>
+      <div class="tit2">Aço de uma longarina: 2.881 kg sem folga</div>
+      <div class="comp">
+        <div>Barras Ø 25 de flexão</div><div class="barra"><i style="width:100%"></i></div><div class="q">1.343 kg · 47%</div>
+        <div>Estribos Ø 10, N7 e N8</div><div class="barra"><i style="width:59.1%"></i></div><div class="q">794 kg · 28%</div>
+        <div>Peças de detalhamento</div><div class="barra"><i style="width:23.5%"></i></div><div class="q">316 kg · 11%</div>
+        <div>Armadura de pele Ø 10</div><div class="barra"><i style="width:21.0%"></i></div><div class="q">283 kg · 10%</div>
+        <div>Armadura superior 4 Ø 16</div><div class="barra"><i style="width:10.8%"></i></div><div class="q">145 kg · 5%</div>
+      </div>
+    </div>
+    <div>
+      <div class="tit2">Concreto de um tramo: 221 m³</div>
+      <div class="comp">
+        <div>6 longarinas</div><div class="barra"><i style="width:100%"></i></div><div class="q">105 m³</div>
+        <div>Laje de 25 cm</div><div class="barra"><i style="width:83%"></i></div><div class="q">87,1 m³</div>
+        <div>3 transversinas</div><div class="barra"><i style="width:27.5%"></i></div><div class="q">28,9 m³</div>
+      </div>
+    </div>
+  </div>
+  <div class="regua">
+    <div class="regua-tit">É muito ou pouco? Taxa de aço da longarina, sem folga e com traspasses (kg/m³)</div>
+    <div class="regua-trilho">
+      <div class="faixa" style="left:7.4%; width:18.5%;"></div>
+      <div class="rot faixa-rot" style="left:7.4%;">protendidas de 20 m: 80 a 130 de passiva</div>
+      <div class="marca" style="left:25.6%;"></div><div class="rot alto2 dir" style="right:74.4%;">2020, contínua: 129</div>
+      <div class="marca" style="left:28.1%;"></div><div class="rot alto2" style="left:28.6%;">2019: 136</div>
+      <div class="marca nossa" style="left:42.2%;"></div><div class="rot alto nossa" style="left:42.2%;">L1: 174</div>
+      <div class="marca" style="left:94.4%;"></div><div class="rot alto dir" style="right:5.6%;">Viaduto 1: 315</div>
+    </div>
+    <p class="mini">Tabela 17 do memorial (equipes anteriores e Viaduto 1). Coelho (2023): passiva de protendidas. DNER (1996): h/L de 1/12 a 1/14; a L1 tem L/h = 10,5 com a laje.</p>
+  </div>
+</div>
+
+<!--
+[Gustavo · 0:26 · acumulado 5:00]
+
+**Quem fala: Gustavo** · tempo 0:26 · acumulado 5:00
+
+Uma longarina leva 3.313 quilos de aço com a folga de 15%: 189 quilos por metro cúbico de viga. A espessura média é de 63,4 centímetros, e são 57 quilos de aço por metro quadrado de tabuleiro. Sem a folga, a L1 fica em 174, entre as equipes anteriores e os 315 do Viaduto 1.
+
+**Deixa:** continua o Gustavo. Ao dizer "315 do Viaduto 1", avance para o custo.
+-->
+
+---
+olho: 7 · Taxas de consumo e custo (estimativa)
+title: Quanto custa uma longarina
+anim: 12
+quem: Gustavo
+tempo: 26
+mostrar: "a linha do total; depois a longarina e os números da direita"
+---
+
+<div class="g s11" style="grid-template-columns: minmax(0,1fr) 300px; gap: 20px;">
+  <div>
+    <table class="tab custo">
+      <thead><tr><th>Item, por longarina</th><th class="d">Quantidade</th><th class="d">Preço unit.</th><th class="d">Total</th></tr></thead>
+      <tbody>
+        <tr><td>Armação CA-50 Ø 25</td><td class="d">1.545 kg</td><td class="d">R$ 8,71</td><td class="d">R$ 13,5 mil</td></tr>
+        <tr><td>Armação CA-50 Ø 16</td><td class="d">166 kg</td><td class="d">R$ 7,92</td><td class="d">R$ 1,3 mil</td></tr>
+        <tr><td>Armação CA-50 Ø 10</td><td class="d">1.435 kg</td><td class="d">R$ 10,1</td><td class="d">R$ 14,5 mil</td></tr>
+        <tr><td>Armação CA-50 Ø 8</td><td class="d">168 kg</td><td class="d">R$ 11,6</td><td class="d">R$ 2,0 mil</td></tr>
+        <tr><td>Concreto C40, com lançamento</td><td class="d">17,5 m³</td><td class="d">R$ 665</td><td class="d">R$ 11,6 mil</td></tr>
+        <tr><td>Fôrma metálica</td><td class="d">119 m²</td><td class="d">R$ 43,2</td><td class="d">R$ 5,1 mil</td></tr>
+        <tr class="gov"><td>Custo direto de uma longarina</td><td class="d"></td><td class="d"></td><td class="d">R$ 48,0 mil</td></tr>
+      </tbody>
+    </table>
+    <div class="aviso"><b>Custo direto estimado da longarina pronta no canteiro.</b> Aço: 65% do custo. Preços de São Paulo, sem desoneração: SINAPI de 10/2026 e, na fôrma, SICRO de 07/2026. Material: 84%. Mão de obra: 16%. <b>BDI:</b> de 21% (TCU, Acórdão 2622/2013, média) a 30% (DNIT, obras de arte especiais), ou de R$ 58 mil a R$ 62 mil por longarina.</div>
+  </div>
+  <div class="col">
+    <div class="fig3d" style="flex: 1 1 0;"><VigaArmada /></div>
+    <div class="nums" style="grid-template-columns: 1fr; gap: 6px;">
+      <div class="n"><div class="v">R$ 826 <small>por m²</small></div><div class="r">de tabuleiro; R$ 1.074 com BDI de 30%</div></div>
+      <div class="n" v-click><div class="v">R$ 62 mil</div><div class="r">com BDI de 30% (DNIT)</div></div>
+    </div>
+  </div>
+</div>
+
+<!--
+[Gustavo · 0:26 · acumulado 5:26]
+
+**Quem fala: Gustavo** · tempo 0:26 · acumulado 5:26
+
+Pelo SINAPI de outubro, uma longarina custa cerca de 48 mil reais de custo direto, e 65% disso é aço. São 826 reais por metro quadrado. [clique] Com o BDI do DNIT, de 30%, chega a 62 mil; com o do TCU, 58 mil.
+
+**Deixa:** continua o Gustavo. Há um clique neste slide, que mostra o preço com BDI. Fontes: DNIT, BDI de referência do SICRO para obras de arte especiais, médio porte, 30%; TCU, Acórdão 2622/2013, rodovias e ferrovias, média de 21% (endereços no PRECOS.md). Ao dizer "com o do TCU, 58 mil", avance para a análise crítica.
+-->
+
+---
+olho: 8 · Análise crítica (1 de 2)
+title: O que muda com outro vão ou outra altura
+anim: 4
+quem: Gustavo
+tempo: 30
+clicks: 1
+titulos: ["Custo por m² × vão: são curvas", "O que muda com outro vão ou outra altura"]
+mostrar: "em 2D, as curvas por altura se formando ponto a ponto; no clique, a superfície em 3D"
+---
+
+<div class="g" style="grid-template-columns: 600px minmax(0,1fr); gap: 20px;">
+  <div style="position: relative; width:600px; height:400px;">
+    <div v-click-hide="1" style="position:absolute; inset:0;"><CurvasCusto /></div>
+    <div v-click="1" style="position:absolute; inset:0;"><Superficie /></div>
+  </div>
+  <div class="col" style="justify-content: center; gap: 14px;">
+    <div class="frase">Vão maior: viga mais cara, mas menos pilares. O mínimo viável fica em 23&nbsp;m e 1,95&nbsp;m: R$&nbsp;1.658 por m².</div>
+    <div class="mini">Custo direto da ponte por m² de tabuleiro, sem BDI, com a infraestrutura estimada. Vãos: divisões inteiras dos 92 m. Em bege, o gabarito não fecha; em hachura, não passa. Com 5 vãos, dois pilares caem na água. Curvas: alturas de 1,50 a 1,95 m, de 0,15 em 0,15; cinza tracejado, o gabarito não fecha. Estudo paramétrico.</div>
+  </div>
+</div>
+
+<!--
+[Gustavo · 0:30 · acumulado 5:56]
+
+**Quem fala: Gustavo** · tempo 0:30 · acumulado 5:56
+
+A solução poderia ser melhor? Na concepção, não. Cada altura de viga dá uma curva: vão maior deixa a viga mais cara, mas tira pilares, blocos e estacas, e o custo por metro quadrado cai até 23 metros. [clique] Na superfície, acima disso a viga não passa. O ponto viável mais baixo é o nosso, 1.658 reais por metro quadrado.
+
+**Deixa:** continua o Gustavo. Ao dizer "por metro quadrado", avance para o aço.
+-->
+
+---
+olho: 8 · Análise crítica (2 de 2)
+title: Quanto dá para economizar em aço
+quem: Gustavo
+tempo: 26
+mostrar: "a cascata em R$ mil por longarina; depois as duas conclusões embaixo"
+---
+
+<div class="g" style="grid-template-rows: 290px auto auto; align-content: space-between; gap: 8px;">
+  <div class="fig grafico-entrada"><img src="/img/s-estudo-cascata.png" alt="Custo direto de uma longarina, em R$ mil, reduzindo o aço em degraus, do adotado ao teto teórico"></div>
+  <div class="nums" style="grid-template-columns: 1.3fr 1fr 1fr;">
+    <div class="n"><div class="v">1,0%</div><div class="r">sem a 18ª barra, com 45 cm de ancoragem e estribos ajustados</div></div>
+    <div class="n"><div class="v">3,2%</div><div class="r">se o CIA da viga fosse 1,0; a junta de P2 mantém o CIA</div></div>
+    <div class="n"><div class="v">10,6%</div><div class="r">teto teórico: armadura igual à necessária, sem barras comerciais</div></div>
+  </div>
+  <div class="g" style="grid-template-columns: 1fr 1fr; gap: 20px;">
+    <div class="frase"><b>Concepção</b> (vão, altura, nº de vigas): o adotado é o ponto viável mais barato do estudo.</div>
+    <div class="frase"><b>Detalhamento</b>, mesma geometria: cerca de 1% do aço; L1 com 174 kg/m³ contra 315 do Viaduto 1.</div>
+  </div>
+</div>
+
+<!--
+[Gustavo · 0:26 · acumulado 6:22]
+
+**Quem fala: Gustavo** · tempo 0:26 · acumulado 6:22
+
+São duas conclusões. Na concepção, o adotado é o ponto viável mais barato. No detalhamento, com a mesma geometria, tiramos 1% do aço; 3,2% se o CIA da viga fosse 1,0. O teto teórico, de 10,6%, usa a armadura igual à necessária.
+
+**Deixa:** continua o Gustavo. Ao dizer "igual à necessária", avance para o custo da ponte.
+-->
+
+---
+olho: 7 · Custo da obra (estimativa)
+title: Quanto custa a ponte
+quem: Gustavo
+tempo: 22
+mostrar: "a tabela calculado e estimado; à direita, o total com BDI e por m²; embaixo, a frase"
+---
+
+<div class="g" style="grid-template-columns: minmax(0,1fr) 300px; gap: 22px; align-content: space-between;">
+  <table class="tab">
+    <thead><tr><th>Parcela, dois tabuleiros de 92 m</th><th>Origem</th><th class="d">Custo direto</th></tr></thead>
+    <tbody>
+      <tr class="gov"><td>48 longarinas de R$ 48 mil</td><td>calculado</td><td class="d">R$ 2,30 milhões</td></tr>
+      <tr><td>Laje e transversinas</td><td>estimado</td><td class="d">R$ 0,73 milhão</td></tr>
+      <tr><td>Montagem: lançamento e aparelhos</td><td>estimado</td><td class="d">R$ 0,44 milhão</td></tr>
+      <tr><td>Infraestrutura</td><td>estimado</td><td class="d">R$ 0,39 a 1,27 milhão</td></tr>
+      <tr class="gov"><td>Ponte, custo direto</td><td></td><td class="d">R$ 3,9 a 4,7 milhões</td></tr>
+    </tbody>
+  </table>
+  <div class="nums" style="grid-template-columns: 1fr; gap: 10px; align-content: space-between;">
+    <div class="n"><div class="v">R$ 5,0 a 6,2 <small>milhões</small></div><div class="r">com BDI de 30% (DNIT); com 21% (TCU), R$ 4,7 a 5,7 milhões</div></div>
+    <div class="n"><div class="v">R$ 1,8 a 2,2 mil</div><div class="r">por m² de tabuleiro, com BDI</div></div>
+  </div>
+  <div class="frase grande" style="grid-column: 1 / span 2;">R$ 5 a 6 milhões é o capital para 2 a 3 famílias de 4 pessoas viverem de renda no padrão do DIEESE.</div>
+  <p class="mini" style="grid-column: 1 / span 2;">Salário mínimo necessário (DIEESE, maio de 2026): R$ 8,0 mil por mês, R$ 96 mil por ano; com retirada real de 4% ao ano, cerca de R$ 2,4 milhões por família. Estimados: volumes da Entrega 1 e preços SINAPI e SICRO, como no estudo paramétrico.</p>
+</div>
+
+<!--
+[Gustavo · 0:22 · acumulado 6:44]
+
+**Quem fala: Gustavo** · tempo 0:22 · acumulado 6:44
+
+Somando as longarinas calculadas e o resto estimado, a ponte custa de 5,0 a 6,2 milhões com o BDI do DNIT, entre 1,8 e 2,2 mil reais por metro quadrado. Para dar escala: é o capital para duas a três famílias viverem de renda no padrão do DIEESE. Obrigado.
+
+**Deixa:** fim da apresentação. Depois do "obrigado", avance uma vez: o slide de encerramento fica aberto durante os 3 minutos de perguntas. Os slides seguintes são o Apêndice, e quem responde é quem apresentou o assunto.
+-->
+
+---
+layout: obrigado
+title: Obrigado!
+apoio: true
+quem: Gustavo
+---
+
+<div class="obr-titulo">Obrigado!</div>
+<div class="obr-nomes">Fabio Camargo Rodrigues · Gustavo Paixão Menezes · João Victor dos Santos Mendonça</div>
+
+<!--
+[Apêndice · Gustavo]
+
+**Slide do Apêndice** · quem responde: Gustavo
+
+Encerramento. Fica aberto durante as perguntas: a ponte em uso, vista da margem, com o dia e a noite passando e o tráfego nos dois sentidos. Para responder, vá direto ao slide de apoio do assunto.
+-->
+
+---
+olho: Apêndice
+title: Material da apresentação
+apoio: true
+quem: Gustavo
+---
+
+<div class="links">
+  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/BRIEFING.pdf" target="_blank" rel="noopener"><span class="ic">📋</span><b>Briefing</b><em>uma folha: quem fala o quê e as perguntas prováveis</em></a>
+  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/apresentacao-final-COM-NOTAS.pdf" target="_blank" rel="noopener"><span class="ic">🗣️</span><b>Falas</b><em>os slides com as notas de cada um</em></a>
+  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/entrega4-rev3-pacote.pdf" target="_blank" rel="noopener"><span class="ic">📘</span><b>Relatório final</b><em>pacote da Entrega 4 corrigida, com as Entregas 1 a 3</em></a>
+  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Detalhamento.pdf" target="_blank" rel="noopener"><span class="ic">📐</span><b>Folha de detalhamento (A1)</b><em>armação da longarina</em></a>
+  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Forma.pdf" target="_blank" rel="noopener"><span class="ic">📏</span><b>Folha de forma (A2)</b><em>forma da longarina</em></a>
+  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/apresentacao-final.pdf" target="_blank" rel="noopener"><span class="ic">🖨️</span><b>Slides em PDF</b><em>esta apresentação</em></a>
+  <a href="https://github.com/gustavopmenezes/pontes-set412-apresentacao" target="_blank" rel="noopener"><span class="ic">💻</span><b>Repositório</b><em>o código dos slides, das figuras e do conferidor de números</em></a>
+</div>
+
+<!--
+[Apêndice · Gustavo]
+
+**Slide do Apêndice** · quem responde: Gustavo
+
+Links para o material: briefing, falas, relatório final, as duas folhas de desenho, os slides em PDF e o repositório. Abrem em nova aba.
+-->
+
+---
+olho: Apêndice · 8 · Análise crítica
+title: Por que o custo por m² tem um mínimo em 23 m
+apoio: true
+quem: Gustavo
+---
+
+<div class="g" style="grid-template-rows: auto 360px auto; gap: 8px;">
+  <div class="frase">Vão maior: viga mais cara, mas menos pilares; mínimo viável em 23 m, R$&nbsp;1.658 por m².</div>
+  <div class="fig"><img src="/img/s-estudo-parcelas.png" alt="Custo direto por metro quadrado em parcelas pelo vão, e pela altura da viga em três vãos"></div>
+  <div class="mini">À esquerda, em cada vão, o caso mais barato que passa entre as seções do estudo; infraestrutura estimada. À direita, cheio: viável; vazio: o gabarito não fecha. Vãos: divisões dos 92 m; com 46 m nada passa. Estudo paramétrico.</div>
+</div>
+
+<!--
+[Apêndice · Gustavo]
+
+**Slide do Apêndice** · quem responde: Gustavo
+
+O custo por metro quadrado soma três parcelas. A superestrutura fica mais cara quando o vão cresce, porque a viga vence mais. A montagem e a infraestrutura ficam mais baratas, porque há menos pilares, blocos e estacas. A soma tem um mínimo, e o menor viável é o nosso, 23 metros, com 1.658 reais por metro quadrado. À direita, em cada um dos três vãos, viga mais alta custa mais.
+-->
+
+---
+olho: Apêndice · Para as perguntas
+title: O que tem no Apêndice
+apoio: true
+quem: Gustavo
+---
+
+<div class="g" style="grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 30px; align-content: center;">
+  <div class="col">
+    <div class="tit2">O que vem a seguir</div>
+    <ol style="font-size:19px;">
+      <li>Tabela completa das 13 verificações</li>
+      <li>Fadiga das barras: os dois caminhos da Aula 8</li>
+      <li>Por que pré-moldada, armada e em seção I</li>
+      <li>Aparelho de neoprene e força horizontal</li>
+      <li>Aço no limite, degrau a degrau</li>
+      <li>Há alternativa mais barata?</li>
+      <li>E se mudasse a altura? (mapa vão × altura)</li>
+      <li>Etapas da obra no modelo 3D</li>
+      <li>Escalonamento e emendas, passo a passo</li>
+      <li>Relatório e folhas de desenho, com zoom</li>
+    </ol>
+  </div>
+  <div class="col">
+    <div class="tit2">Como usar</div>
+    <p style="font-size:20px;">O Apêndice fica fora dos 7 minutos e serve aos 3 minutos de perguntas: quem apresentou o assunto vai direto ao slide.</p>
+  </div>
+</div>
+
+<!--
+[Apêndice · Gustavo]
+
+**Slide do Apêndice** · quem responde: Gustavo
+
+Índice do Apêndice. Só avance para cá se a pergunta pedir.
+-->
+
+---
+olho: Apêndice · 5 · Resultados das verificações
+title: Verificações da L1 · Tabela 19 do memorial
+apoio: true
+quem: João Victor
+---
+
+<div class="g">
+  <div>
+    <table class="tab gr">
+      <thead><tr><th>Verificação</th><th>Seção</th><th class="d">Solicitante</th><th class="d">Limite</th><th class="d">Razão</th><th style="width:110px;"></th></tr></thead>
+      <tbody>
+        <tr><td>Flexão no ELU</td><td>meio do vão</td><td class="d">81,3 cm²</td><td class="d">88,4 cm²</td><td class="d">0,92</td><td><div class="barra"><i style="width:92%"></i></div></td></tr>
+        <tr><td>Cobertura do diagrama decalado</td><td>a 7,2 m do apoio</td><td class="d">76,4 cm²</td><td class="d">78,5 cm²</td><td class="d">0,97</td><td><div class="barra"><i style="width:97%"></i></div></td></tr>
+        <tr><td>Biela comprimida</td><td>P2</td><td class="d">1.401 kN</td><td class="d">2.718 kN</td><td class="d">0,52</td><td><div class="barra"><i style="width:52%"></i></div></td></tr>
+        <tr class="gov"><td>Estribos (ELU e fadiga)</td><td>19,55 m</td><td class="d">12,4 cm²/m</td><td class="d">12,6 cm²/m</td><td class="d">0,99</td><td><div class="barra"><i style="width:99%"></i></div></td></tr>
+        <tr class="gov"><td>Fadiga dos estribos</td><td>19,55 m</td><td class="d">84,2 MPa</td><td class="d">85 MPa</td><td class="d">0,99</td><td><div class="barra"><i style="width:99%"></i></div></td></tr>
+        <tr><td>Fadiga das barras longitudinais</td><td>18 m</td><td class="d">67,4 MPa</td><td class="d">175 MPa</td><td class="d">0,39</td><td><div class="barra"><i style="width:39%"></i></div></td></tr>
+        <tr><td>Fadiga do concreto</td><td>meio do vão</td><td class="d">4,14 MPa</td><td class="d">12,9 MPa</td><td class="d">0,32</td><td><div class="barra"><i style="width:32%"></i></div></td></tr>
+        <tr><td>Abertura de fissuras</td><td>18 m</td><td class="d">0,146 mm</td><td class="d">0,3 mm</td><td class="d">0,49</td><td><div class="barra"><i style="width:49%"></i></div></td></tr>
+        <tr><td>Abertura de fissuras na pele</td><td>meio do vão</td><td class="d">0,057 mm</td><td class="d">0,3 mm</td><td class="d">0,19</td><td><div class="barra"><i style="width:19%"></i></div></td></tr>
+        <tr><td>Ligação mesa-alma (biela)</td><td>P2</td><td class="d">1,87 MPa</td><td class="d">6,48 MPa</td><td class="d">0,29</td><td><div class="barra"><i style="width:29%"></i></div></td></tr>
+        <tr><td>Ancoragem no apoio</td><td>P2</td><td class="d">33,0 cm</td><td class="d">35,0 cm</td><td class="d">0,94</td><td><div class="barra"><i style="width:94%"></i></div></td></tr>
+        <tr><td>Emendas na mesma seção</td><td>4,6 a 5,9 m</td><td class="d">36%</td><td class="d">50%</td><td class="d">0,71</td><td><div class="barra"><i style="width:71%"></i></div></td></tr>
+        <tr><td>Armadura transversal da mesa</td><td>balanço</td><td class="d">2,9 cm²/m</td><td class="d">3,35 cm²/m</td><td class="d">0,87</td><td><div class="barra"><i style="width:87%"></i></div></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!--
+[Apêndice · João Victor]
+
+**Slide do Apêndice** · quem responde: João Victor
+
+Se pedirem uma verificação que não está no slide 6, ela está aqui, com a seção e a razão entre o solicitante e o limite. As duas linhas em negrito são as mais apertadas: os estribos junto de P2, com razão 0,99.
+-->
+
+---
+olho: Apêndice · 5 · Fadiga das barras de flexão
+title: Fadiga das barras pelos dois métodos da Aula 8
+apoio: true
+quem: João Victor
+---
+
+<div class="g" style="grid-template-rows: auto auto; align-content: center; gap: 12px;">
+  <div class="g" style="grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 28px;">
+    <div class="col">
+      <div class="tit2">1 · Simplificado (Aula 8, slides 20 a 22)</div>
+      <p class="fx"><K f="\Delta\sigma_s = \dfrac{\Delta M}{z\,A_s} \qquad z \approx d - \dfrac{h_f}{2}" /></p>
+      <p class="fx"><K f="\dfrac{925{,}8 \cdot 100}{198{,}7 \cdot 68{,}7} \cdot 10 = 67{,}8\ \text{MPa}" /></p>
+      <div class="nums" style="grid-template-columns: 1fr 1fr;">
+        <div class="n"><div class="v">67,8 <small>MPa</small></div><div class="r">na seção de 18,00 m</div></div>
+        <div class="n"><div class="v">61%</div><div class="r">de folga para 175 MPa</div></div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="tit2">2 · Estádio II (exercício da aula e memorial)</div>
+      <p class="fx"><K f="\Delta\sigma_s = \alpha_e\,\dfrac{\Delta M\,(d - x_2)}{I_2} \qquad \alpha_e = 10" /></p>
+      <p class="fx"><K f="212{,}7 - 145{,}3 = 67{,}4\ \text{MPa} \qquad x_2 = 36{,}3\ \text{cm}" /></p>
+      <div class="nums" style="grid-template-columns: 1fr 1fr;">
+        <div class="n"><div class="v">67,4 <small>MPa</small></div><div class="r">na seção de 18,00 m</div></div>
+        <div class="n"><div class="v">61%</div><div class="r">de folga para 175 MPa</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="mini">Mesmos dados nos dois: <K f="\Delta M" /> de 925,8 kN·m, 14 Ø 25 ancoradas (68,7 cm²) e altura útil de 211 cm. Nas barras desviadas das emendas o limite é 95 MPa, e a folga é de 29%. No meio do vão os dois dão 62,3 MPa.</div>
+</div>
+
+<!--
+[Apêndice · João Victor]
+
+**Slide do Apêndice** · quem responde: João Victor
+
+A Aula 8 mostra dois caminhos para a tensão nas barras. O simplificado usa o braço de alavanca aproximado, a altura útil menos metade da laje, e dá 67,8 megapascals. O completo calcula a linha neutra e a inércia no estádio 2 e dá 67,4. A diferença é pequena, e os dois passam com 61% de folga para o limite de 175. Nas barras desviadas das emendas o limite é 95, e ainda sobram 29%.
+-->
+
+---
+olho: Apêndice · 2 · Seção e sistema estrutural
+title: Por que adotamos longarinas I pré-moldadas
+apoio: true
+quem: Fabio
+---
+
+<div class="g" style="grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 28px; align-content: center;">
+  <div class="col">
+    <div class="tit2">O que as entregas dizem</div>
+    <ul>
+      <li><b>Pré-moldada:</b> o vale alaga na cheia; a viga é lançada por treliça, sem escoramento nem guindaste sob o vão, e todas têm o mesmo comprimento.</li>
+      <li><b>Concreto armado:</b> é o que o trabalho pede. Com 23 m de vão, L/h = 11,8, na faixa de 10 a 15 da Aula 1.</li>
+      <li><b>Seção I:</b> economiza concreto numa viga alta e aloja as barras no talão; a mesa de 100 cm recebe a pré-laje.</li>
+    </ul>
+  </div>
+  <div class="col">
+    <div class="tit2">Outras soluções, pela literatura</div>
+    <ul>
+      <li><b>Protendida:</b> a tabela de esbeltez da concepção dá 15 a 20 para ponte rodoviária protendida, ou seja, viga mais baixa para o mesmo vão.</li>
+      <li>Para longarinas protendidas de 20 m, o memorial cita taxas de armadura passiva de 80 a 130 kg/m³; a L1 armada tem 173,6 kg/m³, sem a folga de 15%.</li>
+    </ul>
+  </div>
+</div>
+
+<!--
+[Apêndice · Fabio]
+
+**Slide do Apêndice** · quem responde: Fabio
+
+A longarina é pré-moldada de concreto armado, não protendida. Pré-moldada porque o vale alaga e a viga é lançada por treliça, sem escoramento. Armada porque é o que o trabalho pede, e o vão de 23 metros cabe na faixa de esbeltez do concreto armado. Seção I para economizar concreto e alojar as barras no talão. Pela literatura, a viga protendida seria mais baixa e levaria menos armadura passiva.
+-->
+
+---
+olho: Apêndice · Aparelho de apoio
+title: Aparelho de apoio de 30 × 30 cm
+apoio: true
+quem: Fabio
+---
+
+<div class="g" style="grid-template-rows: 216px auto; align-content: center; gap: 10px;">
+  <div class="g" style="grid-template-columns: 360px minmax(0,1fr); gap: 20px;">
+    <div class="fig"><img src="/img/s-e4-apoio.png" alt="Ponta da longarina sobre o aparelho de apoio de P2"></div>
+    <div class="col">
+      <div class="aviso" style="margin-top:0;"><b>Ações horizontais</b> pelo método das Aulas 12 e 13.</div>
+      <div class="mini"><b>Hipóteses adotadas, como na aula:</b> 3,6 cm de elastômero nos 5 cm do aparelho; módulo de 1 MPa; tensão admissível de 11 MPa; 15 °C de variação de temperatura. Limite de 0,5 aplicado à distorção total, a favor da segurança.</div>
+    </div>
+  </div>
+  <table class="tab fm">
+    <thead><tr><th>Grandeza</th><th>Fórmula</th><th class="d">Valor</th><th class="d">Limite</th><th class="d">Folga</th></tr></thead>
+    <tbody>
+      <tr><td>Reação máxima</td><td><K f="N_{\text{máx}} = V_g + \varphi\,V_q" /></td><td class="d">984,8 kN</td><td class="d"></td><td class="d"></td></tr>
+      <tr class="gov"><td>Compressão média</td><td><K f="\sigma = N_{\text{máx}}/(a\,b)" /></td><td class="d">10,9 MPa</td><td class="d">11 MPa</td><td class="d">0,5%</td></tr>
+      <tr><td>Deslocamento lento</td><td><K f="a_{H1} = (\alpha\,\Delta T + \varepsilon_{cs})\,x" /></td><td class="d">0,69 cm</td><td class="d"></td><td class="d"></td></tr>
+      <tr><td>Frenagem por aparelho</td><td><K f="R_i = F\,k_i/\textstyle\sum k_i" /></td><td class="d">8,9 kN</td><td class="d"></td><td class="d"></td></tr>
+      <tr><td>Temperatura e retração por aparelho</td><td><K f="R = k_n\,a_{H1}" /></td><td class="d">17,3 kN</td><td class="d"></td><td class="d"></td></tr>
+      <tr><td>Distorção total</td><td><K f="\tan\gamma = (a_{H1} + \delta_{fren})/h" /></td><td class="d">0,29</td><td class="d">0,5</td><td class="d">42%</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!--
+[Apêndice · Fabio]
+
+**Slide do Apêndice** · quem responde: Fabio
+
+As ações horizontais seguem o método da Aula 13. O aparelho de 30 por 30 recebe 985 quilonewtons da viga mais carregada, o que dá 10,9 megapascals, no limite dos 11 do exercício da aula. Na horizontal, temperatura e retração dão 17,3 quilonewtons por aparelho e a frenagem dá 8,9, e a distorção fica em 0,29 para um limite de 0,5. A compressão é a verificação mais justa do aparelho.
+-->
+
+---
+olho: Apêndice · 8 · Aço no limite
+title: Consumo e custo com menos aço
+apoio: true
+quem: Gustavo
+---
+
+<div class="g" style="grid-template-rows: auto auto; align-content: center; gap: 10px;">
+  <table class="tab deg">
+    <thead><tr><th>Degrau, acumulado</th><th class="d">kg/m³</th><th class="d">Custo direto</th><th class="d">Com BDI</th><th class="d">Ganho</th><th>O que custa em troca</th></tr></thead>
+    <tbody>
+      <tr class="gov"><td>Partida do estudo</td><td class="d">175,0</td><td class="d">R$ 45,4 mil</td><td class="d">R$ 59,1 mil</td><td class="d"></td><td></td></tr>
+      <tr><td>Sem a 18ª barra (R$ 220 a menos)</td><td class="d">173,6</td><td class="d">R$ 45,2 mil</td><td class="d">R$ 58,8 mil</td><td class="d">0,5%</td><td>camada com barra de um lado só</td></tr>
+      <tr><td>e com 45 cm de ancoragem</td><td class="d">172,5</td><td class="d">R$ 45,1 mil</td><td class="d">R$ 58,6 mil</td><td class="d">0,8%</td><td>aparelho mais longe da ponta</td></tr>
+      <tr><td>e estribos mais ajustados</td><td class="d">172,0</td><td class="d">R$ 45,0 mil</td><td class="d">R$ 58,5 mil</td><td class="d">1,0%</td><td>mais trechos de estribo</td></tr>
+      <tr><td>e CIA de 1,0 na viga</td><td class="d">166,3</td><td class="d">R$ 44,0 mil</td><td class="d">R$ 57,2 mil</td><td class="d">3,2%</td><td>refazer o plano de emendas</td></tr>
+      <tr><td>Teto teórico</td><td class="d">146,0</td><td class="d">R$ 40,6 mil</td><td class="d">R$ 52,8 mil</td><td class="d">10,6%</td><td>sem bitolas nem espaçamentos comerciais</td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li>Custo direto por longarina; BDI de 30% (DNIT, obras de arte especiais). Mínimos de norma e folga de 15% mantidos em todos os degraus.</li>
+    <li>O teto teórico usa a armadura igual à necessária em cada seção, sem barras nem espaçamentos comerciais.</li>
+    <li>Valores do estudo paramétrico. O projeto final tem 189 kg/m³ e custa R$ 48 mil, ou R$ 62 mil com BDI.</li>
+  </ul>
+</div>
+
+<!--
+[Apêndice · Gustavo]
+
+**Slide do Apêndice** · quem responde: Gustavo
+
+Esta é a conta da cascata, feita no estudo paramétrico. Sem a barra da simetria o custo cai 0,5%; com 45 centímetros de ancoragem, 0,8%; com estribos mais ajustados, 1,0%. Com CIA de 1,0 na viga chega a 3,2%, refazendo o plano de emendas; no projeto, a junta de P2 mantém o CIA. O teto teórico, de 10,6%, usa a armadura exatamente igual à necessária.
+-->
+
+---
+olho: Apêndice · 8 · Análise crítica
+title: Custo da superestrutura e da ponte inteira
+apoio: true
+quem: Gustavo
+---
+
+<div class="g" style="grid-template-rows: auto auto; align-content: center; gap: 10px;">
+  <table class="tab">
+    <thead><tr><th>Alternativa do estudo</th><th class="d">Superestrutura</th><th class="d">Ponte inteira</th><th>O que se perde</th></tr></thead>
+    <tbody>
+      <tr><td>Mesmo vão, viga de 1,50 m e talão maior</td><td class="d">−R$ 47 mil (−3,2%)</td><td class="d">−R$ 39 mil (−1,7%)</td><td>pede estribo Ø 12,5 mm, fora da regra adotada</td></tr>
+      <tr><td>Cinco vãos de 18,4 m</td><td class="d">−R$ 117 mil (−8,1%)</td><td class="d">+R$ 10 mil a +R$ 175 mil</td><td>um eixo de pilar a mais, e 2 dentro d'água</td></tr>
+      <tr><td>Seis vãos de 15,3 m</td><td class="d">−R$ 200 mil (−13,8%)</td><td class="d">+R$ 50 mil a +R$ 364 mil</td><td>dois eixos de pilar a mais, e 1 dentro d'água</td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li>Diferenças em custo direto, para um tabuleiro, em relação ao projeto adotado, no estudo paramétrico.</li>
+    <li>Na ponte inteira, a faixa vai da infraestrutura só com concreto à infraestrutura com fôrma e aço, estimada pelos volumes da concepção.</li>
+    <li>Quatro vãos de 23 m é a única divisão com todos os pilares no seco. Acima de 1,95 m de viga, o gabarito de 3,0 m na cheia não fecha.</li>
+  </ul>
+</div>
+
+<!--
+[Apêndice · Gustavo]
+
+**Slide do Apêndice** · quem responde: Gustavo
+
+O estudo repete as verificações da Entrega 4 para outros vãos, alturas e seções. Só a superestrutura fica mais barata com vãos menores, mas a ponte inteira não, porque cada vão a mais traz um eixo de pilar, e alguns caem dentro da água. No mesmo vão, uma viga de 1,5 metro com talão maior economizaria 1,7% na ponte, mas pede estribo de 12,5, fora da regra que adotamos. A infraestrutura é estimada pelos volumes da concepção.
+-->
+
+---
+olho: Apêndice · 8 · Estudo paramétrico
+title: Como a altura da viga afeta o custo
+apoio: true
+quem: Gustavo
+---
+
+<div class="g" style="grid-template-rows: 400px auto; align-content: center; gap: 6px;">
+  <div class="fig grafico-entrada"><img src="/img/s-estudo-mapa.png" alt="Mapa do custo da ponte por metro quadrado, por vão e altura da longarina"></div>
+  <div>R$ por m² de ponte. <b>Branco:</b> passa. <b>Cinza:</b> o gabarito de 3,0 m não fecha. <b>Hachurado:</b> não passa. <b>Borda grossa:</b> o adotado, com vão de 23 m. Estudo paramétrico.</div>
+</div>
+
+<!--
+[Apêndice · Gustavo]
+
+**Slide do Apêndice** · quem responde: Gustavo
+
+Cada casa do mapa é uma combinação de vão e altura, com seis longarinas e a seção da entrega. Em branco, as que passam nas verificações e respeitam o gabarito de 3 metros na cheia. No vão de 23 metros só a altura adotada fica em branco: abaixo dela as barras não cabem ou o estribo não basta, e acima o gabarito não fecha.
+-->
+
+---
+olho: Apêndice · 3 · Método construtivo
+title: Etapas da obra em 3D
+apoio: true
+quem: Fabio
+---
+
+<div class="g">
+  <div class="fig3d"><Ponte3D etapas /></div>
+</div>
+
+<!--
+[Apêndice · Fabio]
+
+**Slide do Apêndice** · quem responde: Fabio
+
+O modelo monta a obra na ordem do memorial: fundações, pilares e travessas, aterro de E1, lançamento das longarinas tramo a tramo, transversinas, pré-lajes e capa de concreto, aterro de E2 e capa asfáltica. No PDF aparece só a obra pronta. As vigas são lançadas pela treliça a partir de E1.
+-->
+
+---
+olho: Apêndice · 6 · Desenhos de detalhamento
+title: Escalonamento e emendas
+apoio: true
+quem: João Victor
+---
+
+<div class="g" style="grid-template-columns: 430px minmax(0,1fr); gap: 18px;">
+  <div class="fig"><img src="/img/s-e4-escalonamento.png" alt="Diagrama decalado da meia-viga governante com as barras de 25 mm"></div>
+  <ol class="didatico">
+    <li><b>Necessária</b> (tracejada): a armadura que o momento pede em cada seção. <b>Decalada</b> (vermelha): a mesma curva deslocada para o apoio de <i>a</i>ℓ = 1,53 m junto de P2 e 1,62 m junto de P1; vale a envoltória das duas metades. <b>Disponível</b> (preta): os degraus das barras que existem.</li>
+    <li>Cada <b>faixa embaixo</b> é um grupo de Ø 25, medido do eixo do apoio: 10 corridas de ponta a ponta e pares de 19,9, 17,9, 13,4 e 8,6 m, que começam em 1,55, 2,55, 4,80 e 7,20 m.</li>
+    <li><b>Por que ali:</b> a ponta de cada par fica ℓb = 69 cm além do ponto B, onde as barras restantes bastam, arredondada em 5 cm para o lado do apoio.</li>
+    <li><b>A verificação:</b> o degrau da disponível fica sempre acima da decalada; a menor folga é de 2,2 cm², em 7,2 m.</li>
+    <li><b>Emendas por traspasse:</b> ℓ0t = 125 cm, alternadas entre barras vizinhas, até 36% das barras por seção (limite 50%).</li>
+  </ol>
+</div>
+
+<!--
+[Apêndice · João Victor]
+
+**Slide do Apêndice** · quem responde: João Victor
+
+Para quem responder sobre este diagrama: a linha vermelha é a armadura necessária deslocada de 1,53 metro para o apoio, e a preta, a que existe. Cada par de barras termina 69 centímetros além do ponto em que as restantes bastam, e a preta nunca cruza a vermelha: a menor folga é de 2,2 centímetros quadrados, em 7,2 metros. As emendas têm 125 centímetros, com até 36% das barras por seção.
+-->
+
+---
+olho: Apêndice · Documentos
+title: Relatório e folhas de desenho
+apoio: true
+quem: João Victor
+---
+
+<VisorPdf :docs="[{ nome: 'Folha de detalhamento (A1)', arquivo: 'Entrega4-Folha-Detalhamento.pdf' }, { nome: 'Folha de forma (A2)', arquivo: 'Entrega4-Folha-Forma.pdf' }, { nome: 'Relatório (pacote)', arquivo: 'entrega4-rev3-pacote.pdf' }]" />
+
+<!--
+[Apêndice · João Victor]
+
+**Slide do Apêndice** · quem responde: João Victor
+
+As duas folhas e o relatório, para mostrar detalhes nas perguntas: roda do mouse ou pinça para o zoom, arrastar para mover, setas da barra para trocar de página.
+-->

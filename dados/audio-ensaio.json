@@ -1,0 +1,99 @@
+[
+  {
+    "slide": 1,
+    "quem": "Fabio",
+    "segundos": 12,
+    "audio": "ensaio/slide-01.mp3",
+    "cliques": []
+  },
+  {
+    "slide": 2,
+    "quem": "Fabio",
+    "segundos": 56,
+    "audio": "ensaio/slide-02.mp3",
+    "cliques": [
+      6.785,
+      15.177,
+      20.972,
+      29.665,
+      36.151,
+      46.944
+    ]
+  },
+  {
+    "slide": 3,
+    "quem": "Fabio",
+    "segundos": 55,
+    "audio": "ensaio/slide-03.mp3",
+    "cliques": [
+      23.379
+    ]
+  },
+  {
+    "slide": 4,
+    "quem": "Fabio",
+    "segundos": 30,
+    "audio": "ensaio/slide-04.mp3",
+    "cliques": []
+  },
+  {
+    "slide": 5,
+    "quem": "João Victor",
+    "segundos": 30,
+    "audio": "ensaio/slide-05.mp3",
+    "cliques": []
+  },
+  {
+    "slide": 6,
+    "quem": "João Victor",
+    "segundos": 41,
+    "audio": "ensaio/slide-06.mp3",
+    "cliques": []
+  },
+  {
+    "slide": 7,
+    "quem": "João Victor",
+    "segundos": 33,
+    "audio": "ensaio/slide-07.mp3",
+    "cliques": [
+      15.948
+    ]
+  },
+  {
+    "slide": 8,
+    "quem": "João Victor",
+    "segundos": 27,
+    "audio": "ensaio/slide-08.mp3",
+    "cliques": []
+  },
+  {
+    "slide": 9,
+    "quem": "Gustavo",
+    "segundos": 27,
+    "audio": "ensaio/slide-09.mp3",
+    "cliques": []
+  },
+  {
+    "slide": 10,
+    "quem": "Gustavo",
+    "segundos": 26,
+    "audio": "ensaio/slide-10.mp3",
+    "cliques": [
+      13.17
+    ]
+  },
+  {
+    "slide": 11,
+    "quem": "Gustavo",
+    "segundos": 28,
+    "audio": "ensaio/slide-11.mp3",
+    "cliques": []
+  },
+  {
+    "slide": 12,
+    "quem": "Gustavo",
+    "segundos": 43,
+    "audio": "ensaio/slide-12.mp3",
+    "cliques": []
+  }
+]

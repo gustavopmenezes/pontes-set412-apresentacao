@@ -1,0 +1,351 @@
+/* Tema do deck: fundo branco, tinta escura, cinzas. A cor fica nas figuras originais dos memoriais. */
+:root {
+  --tinta: #16181d;
+  --tinta2: #4b5563;
+  --linha: #cfcfca;
+  --cinza: #ecece8;
+  --forte: #1f2a37;
+}
+
+.slidev-layout.padrao {
+  font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
+  color: var(--tinta);
+  background: #fff;
+  padding: 18px 30px 22px;
+  font-size: 15px;
+  line-height: 1.28;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.padrao .cabeca { flex: none; }
+.padrao .olho {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tinta2);
+  margin-bottom: 2px;
+}
+.padrao h1 {
+  font-size: 25px;
+  line-height: 1.14;
+  font-weight: 700;
+  margin: 0;
+  color: var(--tinta);
+}
+.padrao .corpo {
+  flex: 1 1 0;
+  min-height: 0;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+}
+.padrao .rodape {
+  position: absolute;
+  right: 30px;
+  bottom: 5px;
+  font-size: 11px;
+  color: #8a8f98;
+}
+.padrao p { margin: 0; }
+.padrao ul { margin: 0; padding-left: 17px; list-style: disc; }
+.padrao ol { margin: 0; padding-left: 20px; list-style: decimal; }
+.padrao li { margin: 0 0 3px; }
+.padrao b, .padrao strong { font-weight: 700; }
+
+/* grade e figuras */
+.g { display: grid; gap: 12px; flex: 1 1 0; min-height: 0; }
+.fig { min-width: 0; min-height: 0; display: flex; flex-direction: column; }
+.fig img { flex: 1 1 0; min-height: 0; width: 100%; object-fit: contain; object-position: center; }
+.fig .leg { flex: none; font-size: 13px; color: var(--tinta2); margin-top: 2px; }
+.col { min-width: 0; min-height: 0; display: flex; flex-direction: column; justify-content: safe center; gap: 8px; }
+
+/* números grandes */
+.nums { display: grid; gap: 8px 14px; }
+.n { border-top: 2px solid var(--forte); padding-top: 3px; min-width: 0; }
+.n .v { font-size: 27px; font-weight: 700; line-height: 1.05; white-space: nowrap; }
+.n .v small { font-size: 16px; font-weight: 600; }
+.n .r { font-size: 13.5px; color: var(--tinta2); line-height: 1.2; }
+.n.g2 .v { font-size: 40px; }
+.n.g3 .v { font-size: 52px; }
+
+.caixa { border: 1.5px solid var(--forte); padding: 6px 9px; font-size: 14px; }
+.caixa .t { font-weight: 700; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; }
+.mini { font-size: 13.5px; color: var(--tinta2); }
+.tit2 { flex: none; font-weight: 700; font-size: 16.5px; border-bottom: 2px solid var(--forte); padding-bottom: 2px; margin-bottom: 5px; }
+
+/* tabelas */
+.tab { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+.tab th { text-align: left; font-size: 13px; color: var(--tinta2); font-weight: 600; border-bottom: 2px solid var(--forte); padding: 2px 6px 3px 0; }
+.tab td { border-bottom: 1px solid var(--linha); padding: 3.2px 6px 3.2px 0; vertical-align: middle; }
+.tab td.d, .tab th.d { text-align: right; white-space: nowrap; }
+.tab tr.gov td { font-weight: 700; }
+.barra { position: relative; height: 13px; width: 100%; background: var(--cinza); }
+.barra i { position: absolute; left: 0; top: 0; bottom: 0; background: #8d939c; }
+.tab tr.gov .barra i { background: var(--forte); }
+
+/* faixa da seção transversal (slide 2) */
+.faixa { display: flex; width: 100%; border: 1.5px solid var(--forte); font-size: 13.5px; text-align: center; line-height: 1.15; }
+.faixa div { padding: 4px 0; border-right: 1px solid var(--forte); min-width: 0; overflow: hidden; }
+.faixa div:last-child { border-right: 0; }
+.faixa div b { display: block; font-size: 16px; }
+.faixa .esc { background: var(--cinza); }
+
+/* barras de composição (slide 9) */
+.comp { display: grid; grid-template-columns: auto 1fr auto; gap: 4px 8px; align-items: center; font-size: 14px; }
+.comp .barra { height: 15px; }
+.comp .q { text-align: right; white-space: nowrap; font-weight: 600; }
+
+/* capa */
+.capa-nomes { font-size: 16px; font-weight: 600; }
+.capa-sub { font-size: 16px; color: var(--tinta2); }
+
+/* tabela grande (slide 6) */
+.tab.gr { font-size: 15.5px; }
+.tab.gr th { font-size: 13.5px; white-space: nowrap; }
+.tab.gr td { padding: 4.3px 8px 4.3px 0; white-space: nowrap; }
+.tab.gr .barra { height: 15px; }
+
+/* slide 9: taxas */
+.s9 .n.g3 .v { font-size: 64px; }
+.s9 .n.g3 .v small { font-size: 22px; }
+.s9 .n.g3 .r { font-size: 15px; }
+.s9 .tit2 { font-size: 18px; margin-bottom: 9px; }
+.s9 .comp { font-size: 16.5px; gap: 9px 10px; }
+.s9 .comp .barra { height: 22px; }
+.s9 .mini { font-size: 15px; margin-top: 10px !important; }
+
+/* slide 10: análise crítica */
+.s10 { font-size: 16.5px; }
+.s10 .tit2 { font-size: 18px; }
+.s10 .tab { font-size: 16.5px; }
+.s10 .tab td { padding: 4px 6px 4px 0; }
+.s10 .n .v { font-size: 30px; }
+.s10 .n .r { font-size: 15.5px; line-height: 1.25; }
+.s10 .nums { gap: 11px !important; }
+.s10 .mini { font-size: 14.5px; }
+.s10 li { margin-bottom: 6px; }
+
+/* sem linha dupla entre o subtítulo e o primeiro número */
+.tit2 + .nums .n:first-child { border-top: 0; padding-top: 0; }
+
+/* fórmulas (componente K): mesmo corpo do texto em volta */
+.k { white-space: nowrap; }
+.k .katex { font-size: 1.06em; }
+.n .r .k .katex, .mini .k .katex, .tab .k .katex { font-size: 1.08em; }
+
+/* transição entre slides: curta e igual do começo ao fim */
+:root { --slidev-transition-duration: 0.22s; }
+.slidev-vclick-target { transition: opacity 0.2s ease, transform 0.2s ease; }
+.slidev-vclick-hidden { opacity: 0 !important; transform: translateY(6px); pointer-events: none; }
+
+/* capa e apoio: modelo 3D */
+.fig3d { min-width: 0; min-height: 0; position: relative; }
+/* slide 2 no PDF: as duas vistas com a mesma largura, para a letra da vista de frente não encolher */
+.modo-vistas .estatica .img-0, .modo-vistas .estatica .img-1 { flex: 1 1 0 !important; }
+
+/* slide 3: por quês */
+.s3 .n .v { font-size: 24px; }
+.s3 .n .r { font-size: 13.2px; line-height: 1.18; }
+.s3 .n { padding-top: 2px; }
+
+/* slide 4: as nove etapas */
+ol.etapas { font-size: 14px; line-height: 1.2; }
+ol.etapas li { margin-bottom: 2px; }
+
+/* tabelas de fórmula e margem (slide 6 e apoio) e de custo */
+.tab.fm { font-size: 14.5px; }
+.tab.fm th { font-size: 13px; white-space: nowrap; }
+.tab.fm td { padding: 5.2px 8px 5.2px 0; white-space: nowrap; }
+.tab.fm .barra { height: 14px; }
+.tab.fm .k .katex { font-size: 1.02em; }
+.tab.custo { font-size: 14.5px; }
+.tab.custo th { white-space: nowrap; }
+.tab.custo td { padding: 6px 6px 6px 0; white-space: nowrap; }
+.s11 .n .v { font-size: 31px; }
+.s11 .n .r { font-size: 14.5px; }
+.s11 .mini { font-size: 14px; }
+.aviso { border-left: 4px solid var(--forte); background: var(--cinza); padding: 6px 10px; font-size: 14.5px; margin-top: 9px; }
+p.fx { margin: 6px 0 !important; font-size: 17px; }
+
+/* realce ao passar o mouse (bônus de quem navega; nada depende dele) */
+.tab tbody tr { transition: background-color 0.12s ease; }
+.tab tbody tr:hover { background: #f1f0ea; }
+.n { transition: border-color 0.12s ease; }
+.n:hover { border-top-color: #6b7280; }
+
+/* ===== Rodada 3: nada abaixo de 18 px (18 pt num slide 16:9 de 980 px de largura lógica) ===== */
+.slidev-layout.padrao { font-size: 18px; line-height: 1.24; padding: 16px 30px 26px; }
+.padrao .olho { font-size: 18px; letter-spacing: 0.04em; margin-bottom: 0; }
+.padrao h1 { font-size: 26px; }
+.padrao .corpo { margin-top: 8px; }
+.padrao .rodape { font-size: 18px; bottom: 3px; color: #9a9fa8; }
+.fig .leg { font-size: 18px; }
+.n .v { font-size: 30px; }
+.n .v small { font-size: 19px; }
+.n .r { font-size: 18px; line-height: 1.2; }
+.n.g3 .v, .s9 .n.g3 .v { font-size: 58px; }
+.s9 .n.g3 .v small { font-size: 24px; }
+.s9 .n.g3 .r, .s9 .comp, .s9 .mini, .s9 .tit2 { font-size: 18px; }
+.s9 .tit2 { font-size: 19px; margin-bottom: 6px; }
+.s9 .comp { gap: 6px 10px; }
+.s9 .comp .barra { height: 20px; }
+.caixa { font-size: 18px; padding: 6px 10px; }
+.caixa .t { font-size: 18px; letter-spacing: 0.03em; }
+.mini { font-size: 18px; }
+.tit2 { font-size: 19px; }
+.tab, .tab.gr, .tab.fm, .tab.custo, .s10 .tab { font-size: 18px; }
+.tab th, .tab.gr th, .tab.fm th, .tab.custo th { font-size: 18px; padding: 1px 8px 2px 0; }
+.tab td, .tab.gr td, .tab.fm td, .tab.custo td, .s10 .tab td { padding: 3.6px 8px 3.6px 0; }
+.tab.gr td { padding: 2.2px 8px 2.2px 0; }
+.tab.fm .k .katex, .k .katex, .n .r .k .katex, .mini .k .katex, .tab .k .katex { font-size: 1.0em; }
+.faixa { font-size: 18px; }
+.faixa div b { font-size: 20px; }
+.comp { font-size: 18px; }
+.capa-nomes, .capa-sub { font-size: 18px; }
+.s3 .n .v { font-size: 28px; }
+.s3 .n .r { font-size: 18px; line-height: 1.2; }
+ol.etapas { font-size: 18px; line-height: 1.22; padding-left: 26px; }
+ol.etapas li { margin-bottom: 1px; }
+.s10, .s10 .n .r, .s10 .mini, .s10 .tit2 { font-size: 18px; }
+.s10 .tit2 { font-size: 19px; }
+.s10 .n .v { font-size: 29px; }
+.s10 li { margin-bottom: 4px; }
+.s11 .n .v { font-size: 30px; }
+.s11 .n .r, .s11 .mini { font-size: 18px; }
+.aviso { font-size: 18px; padding: 5px 10px; margin-top: 7px; }
+p.fx { font-size: 19px; }
+.padrao ul, .padrao ol { font-size: 18px; }
+.total { font-weight: 700; font-size: 20px; }
+.tab.deg { font-size: 18px; }
+.tab.deg td { padding: 3.4px 8px 3.4px 0; white-space: nowrap; }
+.tab.deg th { white-space: nowrap; }
+
+/* rodada 5: capa escura e frase de conclusão grande */
+.capa-linha { display: flex; flex-direction: column; gap: 4px; }
+.capa-nums { font-size: 20px; color: #dfe6ee; }
+.capa-nums b { font-size: 24px; color: #ffffff; }
+.capa-nomes { font-size: 18px; font-weight: 600; color: #ffffff; }
+.frase { font-size: 24px; line-height: 1.25; font-weight: 700; color: var(--tinta); }
+
+/* Revela os gráficos nas páginas ao vivo; no PDF os dados ficam visíveis por inteiro. */
+@media (prefers-reduced-motion: no-preference) {
+  .padrao.anima .barra i {
+    animation: cresce-barra 0.7s ease-out both;
+    transform-origin: left;
+  }
+
+  .padrao.anima .grafico-entrada img {
+    animation: mostra-grafico 0.55s ease-out both;
+  }
+
+  .padrao.anima .grafico-entrada + .grafico-entrada img {
+    animation-delay: 0.2s;
+  }
+
+  @keyframes cresce-barra {
+    from { transform: scaleX(0); }
+  }
+
+  @keyframes mostra-grafico {
+    from { clip-path: inset(0 100% 0 0); }
+    to { clip-path: inset(0); }
+  }
+}
+
+/* slide 4: cargas por etapa */
+.tab.cargas { font-size: 18px; }
+.tab.cargas td { padding: 5px 10px 5px 0; vertical-align: middle; }
+.tab.cargas td:first-child { width: 420px; }
+.tab.cargas td { padding: 2px 10px 2px 0; }
+.s4c .mini { font-size: 18px; }
+.tab.cargas { align-self: center; }
+.s4c .caixa { font-size: 18px; }
+
+/* encerramento */
+.obr-titulo { font-size: 64px; line-height: 1; font-weight: 700; color: #fff; margin-bottom: 10px; }
+.obr-nomes { font-size: 24px; color: #e6ebf1; }
+
+/* slide 3: chaves de superestrutura e infraestrutura, só enquanto as peças estão separadas */
+.chaves { display: flex; flex-direction: column; justify-content: flex-start; gap: 3%; padding-top: 7%; height: 100%; }
+.chave { position: relative; border: 2px solid var(--forte); border-right: 0; border-radius: 12px 0 0 12px; width: 12px; margin-left: 20px; }
+.chave span { position: absolute; right: 16px; top: 50%; transform: translate(0, -50%) rotate(180deg); writing-mode: vertical-rl;
+  font-size: 18px; font-weight: 700; white-space: nowrap; color: var(--forte); }
+@keyframes chaves { 0%, 50% { opacity: 0; } 54%, 88% { opacity: 1; } 92%, 100% { opacity: 0; } }
+.tab.cargas3 { font-size: 18px; }
+.tab.cargas3 td { padding: 1px 6px 1px 0; }
+
+/* slide 3: cargas antes do clique; as peças depois */
+.s3-textos { position: relative; justify-content: flex-start; }
+.s3-cargas, .s3-pecas { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 6px; }
+.s3-pecas ul { font-size: 19px; line-height: 1.3; padding-left: 20px; margin: 0; }
+.s3-pecas li { margin-bottom: 8px; }
+/* slide 4: o detalhe do aparelho só no fim da sequência do 3D (laço de 27,9 s) */
+.anima .s4m .neo { animation: neoFim 27.9s linear infinite; }
+@keyframes neoFim { 0%, 76% { opacity: 0; } 79%, 98% { opacity: 1; } 100% { opacity: 0; } }
+
+/* slide 3: lista das peças distribuída na altura */
+.s3-lista { list-style: disc; font-size: 20px; line-height: 1.3; padding-left: 22px; margin: 0; height: 100%;
+  display: flex; flex-direction: column; justify-content: space-evenly; }
+/* slide 5: cargas e trem-tipo; no 2º clique, as envoltórias no lugar */
+.s5 { position: relative; flex: 1 1 0; min-height: 0; }
+.s5-a, .s5-b, .s5-env { position: absolute; inset: 0; }
+.s5-a, .s5-b { transition: opacity 0.35s ease, transform 0.45s ease; }
+.s5-a.slidev-vclick-hidden, .s5-b.slidev-vclick-hidden { transform: translateX(-40px); }
+.tab.cargas.grande { font-size: 22px; }
+.tab.cargas.grande td { padding: 8px 14px; }
+.s5-env { display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
+.env { position: relative; }
+.env img { display: block; width: 450px; }
+.env img.linhas { position: absolute; left: 0; top: 0; }
+.anima .s5-env:not(.slidev-vclick-hidden) .env img.linhas { animation: traca 2.6s ease-out both; }
+@keyframes traca { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+
+/* peças do tramo em cartões (número grande, legenda embaixo, filete em cima), agrupados pelas chaves */
+.cartoes-pecas { display: flex; flex-direction: column; gap: 3%; padding-top: 7%; height: 100%; }
+.cartoes-pecas .grupo { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; align-content: space-evenly; }
+.cartoes-pecas .grupo:first-child { flex: 0 0 41%; }
+.cartoes-pecas .grupo:last-child { flex: 0 0 52%; }
+.cp { border-top: 3px solid var(--forte); padding-top: 3px; }
+.cp .v { font-size: 22px; font-weight: 700; line-height: 1.1; color: var(--forte); }
+.cp .r { font-size: 18px; line-height: 1.15; color: #3b4452; }
+.cp.tb { border-top-color: #c0392b; }
+.cp.tb .v { color: #c0392b; }
+/* régua de referência das taxas */
+.regua-tit { font-size: 18px; font-weight: 700; color: #1f2a37; }
+.regua-trilho { position: relative; height: 56px; margin: 0 4px 22px; border-bottom: 2px solid #8b96a5; }
+.regua-trilho .faixa { position: absolute; bottom: 0; height: 12px; background: #d8dee6; }
+.regua-trilho .marca { position: absolute; bottom: -6px; width: 2px; height: 22px; background: #555; transform: translateX(-1px); }
+.regua-trilho .marca.nossa { width: 4px; height: 30px; background: #c0392b; transform: translateX(-2px); }
+.regua-trilho .rot { position: absolute; font-size: 18px; line-height: 1; white-space: nowrap; color: #3b4452; }
+.regua-trilho .rot.alto { bottom: 26px; transform: translateX(-50%); }
+.regua-trilho .rot.alto.dir { transform: none; }
+.regua-trilho .rot.alto2 { bottom: 26px; }
+.regua-trilho .rot.nossa { font-weight: 700; color: #c0392b; bottom: 34px; }
+.regua-trilho .faixa-rot { bottom: -24px; color: #6b7280; }
+.regua { margin-bottom: 0; }
+.regua .mini { margin-top: 30px; }
+.regua-trilho + .mini { margin-top: 26px !important; }
+.regua-trilho { margin-bottom: 0; }
+.s9 .comp { row-gap: 2px; }
+.s9 .tit2 { margin-bottom: 4px; }
+/* frase grande no custo da ponte */
+.frase.grande { font-size: 24px; }
+/* página de links do Apêndice */
+.links { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 22px; align-content: space-evenly; height: 100%; }
+.links a { display: grid; grid-template-columns: 44px 1fr; grid-template-rows: auto auto; column-gap: 10px; padding: 10px 12px;
+  border: 1.5px solid #c9ced6; border-left: 5px solid var(--forte); text-decoration: none; color: #1f2a37; background: #fafbfc; }
+.links a:hover { background: #eef2f6; }
+.links .ic { grid-row: 1 / span 2; font-size: 30px; line-height: 44px; text-align: center; }
+.links b { font-size: 22px; }
+.links em { font-style: normal; font-size: 18px; color: #5a6472; }
+
+/* lista didática (Apêndice, escalonamento) */
+.didatico { margin: 0; padding-left: 24px; font-size: 19px; line-height: 1.28; display: flex; flex-direction: column; justify-content: space-evenly; height: 100%; }
+.didatico li { margin: 0; }

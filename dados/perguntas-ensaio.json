@@ -1,0 +1,102 @@
+[
+  {
+    "slide": 2,
+    "apoio": 19,
+    "quem": "Fabio",
+    "pergunta": "No slide 2, como vocês chegaram aos quatro vãos de 23 metros? Por que não fizeram vãos menores?",
+    "resposta": "Dividimos os 92 metros entre encontros em quatro vãos iguais. Assim, os três pilares ficam em terreno seco no nível normal e podemos repetir o comprimento da longarina. Vãos menores podem baratear a superestrutura, mas acrescentam pilares e fundações.",
+    "referencia": "Entrega 1, item 2.1, p. 4. Parcelas do custo por vão no slide 14."
+  },
+  {
+    "slide": 5,
+    "quem": "João Victor",
+    "pergunta": "Por que as envoltórias dão um salto aos 18 metros no slide 5? Qual foi o efeito sobre a cortante de cálculo?",
+    "resposta": "Ali começa a faixa de 5 metros junto da junta de P2. Mantivemos o CIA de 1,25 usado nas entregas anteriores, a favor da segurança. O fator de impacto passa de 1,23 para 1,53. A cortante de cálculo chega a 1.401,2 kN em P2 e fica em 1.257,8 kN em P1, sem o adicional.",
+    "referencia": "Entrega 4, item 2.1 e Tabela 2."
+  },
+  {
+    "slide": 11,
+    "apoio": 14,
+    "quem": "Gustavo",
+    "pergunta": "Como vocês acharam o menor custo no gráfico do slide 11? O que teria que passar para uma viga mais baixa entrar?",
+    "resposta": "Comparamos combinações de vão e altura, repetimos as verificações da Entrega 4 e aplicamos o gabarito de 3 metros na cheia. Abaixo da altura adotada, com a seção e as regras do estudo, as barras deixam de caber ou os estribos deixam de atender. A infraestrutura entrou por estimativa.",
+    "referencia": "Estudo paramétrico; parcelas do custo no slide de apoio 14 e mapa vão × altura no slide 22."
+  },
+  {
+    "slide": 3,
+    "apoio": 19,
+    "quem": "Fabio",
+    "pergunta": "Vocês falaram em laje contínua e longarinas biapoiadas no slide 3. Como essas duas coisas funcionam juntas?",
+    "resposta": "A laje conecta tramos vizinhos sobre P1 e P3, formando dois trechos de 46 metros. As extremidades das vigas continuam separadas por uma fresta, cada uma sobre seus apoios. As juntas da pista ficam nos encontros e em P2.",
+    "referencia": "Entrega 1, item 3.4, p. 9 e 10, e Figura 7."
+  },
+  {
+    "slide": 6,
+    "apoio": 16,
+    "quem": "João Victor",
+    "pergunta": "No slide 6, mostre o passo a passo da verificação que ficou mais perto do limite. Quanto o estribo precisava atender?",
+    "resposta": "Na fadiga, a contribuição do concreto à resistência à cortante cai à metade. Com a armadura do ELU, a variação de tensão em P2 seria de 108,2 MPa, acima do limite de 85 MPa. A área necessária de aço sobe de 11,69 para 14,89 cm² por metro. Com Ø 10 a cada 10 cm, a variação crítica cai para 84,2 MPa.",
+    "referencia": "Entrega 4, item 6.3, p. 12, e Tabela 6."
+  },
+  {
+    "slide": 9,
+    "quem": "Gustavo",
+    "pergunta": "No slide 9, como vocês calcularam a taxa de 189,4 kg por metro cúbico? Quanto daria sem a folga?",
+    "resposta": "Dividimos a massa de aço de uma longarina pelo volume de concreto da própria viga. Foram 164,7 kg/m³ antes da folga. Aplicando os 15% pedidos no roteiro para emendas e ancoragem, o resultado fica em 189,4 kg/m³. Na revisão 2 eram 175,0; a diferença vem dos estribos corrigidos, que ficaram mais longos.",
+    "referencia": "Entrega 4, revisão 3, item 10 e Tabela 16."
+  },
+  {
+    "slide": 4,
+    "apoio": 25,
+    "quem": "Fabio",
+    "pergunta": "No slide 4, como vocês montariam um tramo depois de prontas as travessas? Onde a pré-laje entrou no cálculo?",
+    "resposta": "Lançamos as longarinas com treliça, concretamos as transversinas, apoiamos as pré-lajes na mesa das vigas e moldamos a capa de concreto. Os 25 cm entram nas cargas e na seção composta. Na fase de obra, verificamos o balanço da mesa sob a pré-laje e o concreto fresco.",
+    "referencia": "Entrega 1, item 4.7. Entrega 4, itens 3.1 e 9.6."
+  },
+  {
+    "slide": 8,
+    "quem": "João Victor",
+    "pergunta": "Por que usar 18 barras se 17 atendiam à flexão? E por que chegam 10 ao apoio?",
+    "resposta": "O cálculo pede 81,32 cm². Com 18 barras, detalhamos três camadas de seis, com passagem para o vibrador e cortes aos pares. No apoio, dez barras reduzem a ancoragem reta necessária para 33 cm, dentro dos 35 cm disponíveis.",
+    "referencia": "Entrega 4, itens 4.1, 4.2 e 9.3."
+  },
+  {
+    "slide": 10,
+    "apoio": 24,
+    "quem": "Gustavo",
+    "pergunta": "Os R$ 62 mil do slide 10 cobrem o quê? Como o custo direto virou esse número?",
+    "resposta": "É a estimativa para fabricar uma longarina, com armação, concreto e fôrma. O custo direto de cerca de R$ 48,0 mil recebe BDI de referência de 30,04% para chegar a R$ 62,4 mil. Montagem e os demais elementos entram em outra conta.",
+    "referencia": "Entrega 4, revisão 3, item 10.2 e Tabela 18. Composições e BDI em custos/PRECOS.md."
+  },
+  {
+    "slide": 8,
+    "quem": "João Victor",
+    "pergunta": "No slide 8, vocês cortam as barras aos pares. Por que a seção de 17,25 metros mostra traspasse de um lado só?",
+    "resposta": "Os cortes são simétricos. Desencontramos as emendas das barras corridas para respeitar o limite de 50% de barras emendadas na mesma seção. A mais carregada teve 36%. O corte de 17,25 metros cai num trecho com emenda.",
+    "referencia": "Entrega 4, item 9.7, Figura 10 e Tabela 14. Escalonamento no último slide de apoio.",
+    "apoio": 26
+  },
+  {
+    "slide": 6,
+    "apoio": 17,
+    "quem": "João Victor",
+    "pergunta": "Qual é a diferença entre os dois métodos de fadiga das barras do slide 6? Qual foi usado no memorial?",
+    "resposta": "O simplificado aproxima o braço de alavanca e dá 67,8 MPa. O completo calcula a linha neutra e a inércia da seção fissurada no estádio II e dá 67,4 MPa. O memorial usa o completo. Os dois ficam abaixo de 175 MPa para barras retas.",
+    "referencia": "Aula 8 e Entrega 4, verificação da fadiga das barras de flexão."
+  },
+  {
+    "slide": 12,
+    "apoio": 21,
+    "quem": "Gustavo",
+    "pergunta": "No slide 12, o que vocês mudariam primeiro para economizar aço? Os 3,2% já valem para a viga apresentada?",
+    "resposta": "No estudo, melhorar a ancoragem e ajustar os estribos, junto com a retirada da barra da simetria, reduziria o custo em cerca de 1%. Os 3,2% exigem recalcular com CIA de 1,0 na longarina e refazer o plano de emendas.",
+    "referencia": "Entrega 4, item 11, e análise de alternativas no slide 20."
+  },
+  {
+    "slide": 8,
+    "quem": "João Victor",
+    "pergunta": "No slide 8, o que estava errado no estribo da Entrega 4 e como ficou?",
+    "resposta": "O estribo da alma era fechado, com o ramo de cima dentro da laje, e as barras da laje teriam de passar por dentro de estribos já concretados. Agora são duas barras em J por posição, com os pés envolvendo o talão e as pontas entrando 17,5 cm na laje. O estribo do talão acompanha a mísula. A armadura de cálculo não mudou, e nenhuma verificação mudou de resultado.",
+    "referencia": "Entrega 4, revisão 3, nota de revisão e item 9.4, Figura 9."
+  }
+]
