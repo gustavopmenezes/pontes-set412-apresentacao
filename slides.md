@@ -1074,3 +1074,23 @@ quem: João Victor
 
 As duas folhas e o relatório, para mostrar detalhes nas perguntas: roda do mouse ou pinça para o zoom, arrastar para mover, setas da barra para trocar de página.
 -->
+
+---
+olho: Apêndice · Concepção
+title: A ponte em planta
+apoio: true
+quem: Fabio
+---
+
+<div class="fig">
+  <img src="/img/fig05_planta.png" alt="Planta da ponte: eixos E1, P1, P2, P3 e E2, quatro vãos de 23 m, dois tabuleiros de 15,15 m, juntas Jeene em E1, P2 e E2 e laje contínua sobre P1 e P3">
+  <p class="leg">4 vãos de 23 m · dois tabuleiros, 30,40 m · 3 pilares Ø 100 por tabuleiro · juntas Jeene em E1, P2 e E2 · laje contínua sobre P1 e P3 · transversinas nos apoios e no meio do vão (E1, planta)</p>
+</div>
+
+<!--
+[Apêndice · Fabio]
+
+**Slide do Apêndice** · quem responde: Fabio
+
+A ponte em planta: quatro vãos de 23 metros entre E1 e E2, dois tabuleiros gêmeos com a junta longitudinal no meio, três pilares de 1 metro por tabuleiro em cada eixo. As juntas Jeene ficam em E1, P2 e E2; sobre P1 e P3 a laje é contínua. As linhas transversais são as transversinas, nos apoios e no meio de cada vão.
+-->
