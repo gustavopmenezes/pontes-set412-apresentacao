@@ -498,10 +498,11 @@ titulos: ["Custo por m² × vão: são curvas", "O que muda com outro vão ou ou
 mostrar: "em 2D, as curvas por altura se formando ponto a ponto; no clique, a superfície em 3D"
 ---
 
-<div class="g" style="grid-template-columns: 560px minmax(0,1fr); gap: 24px; align-items: center;">
-  <div style="position: relative; width:560px; height:373px;">
-    <div v-click-hide="1" style="position:absolute; inset:0;"><CurvasCusto /></div>
-    <div v-click="1" style="position:absolute; inset:0;"><Superficie /></div>
+<div class="g" style="grid-template-rows: minmax(0,1fr) auto; gap: 10px;">
+<div class="g" style="grid-template-columns: 520px minmax(0,1fr); gap: 24px; align-items: center;">
+  <div style="position: relative; width:520px; height:347px;">
+    <div v-click-hide="1" class="troca-14 de2d" style="position:absolute; inset:0;"><CurvasCusto /></div>
+    <div v-click="1" class="troca-14 para3d" style="position:absolute; inset:0;"><Superficie /></div>
   </div>
   <div class="col" style="justify-content: center; gap: 14px;">
     <div class="frase f14">Vão maior: viga mais cara, mas menos pilares. Acima de 23&nbsp;m a viga passaria de 1,95&nbsp;m e o gabarito não fecha. Mínimo viável: <b>23&nbsp;m, R$&nbsp;1.658 por m²</b>.</div>
@@ -510,6 +511,15 @@ mostrar: "em 2D, as curvas por altura se formando ponto a ponto; no clique, a su
       <li><b>Acima de 1,95&nbsp;m</b> (cinza no 2D, bege no 3D): o gabarito de 3,00&nbsp;m na cheia não fecha. <b>Abaixo de 1,80&nbsp;m</b>, as barras não cabem no talão; com 1,80, o estribo Ø&nbsp;10 c/10 não basta.</li>
       <li><b>Por que vãos iguais:</b> com h&nbsp;≤&nbsp;1,95&nbsp;m o maior vão que passa é 23&nbsp;m, e 4&nbsp;×&nbsp;23 = 92. Com 4 vãos desiguais, um passaria de 23&nbsp;m; com 5, entra mais um pilar.</li>
     </ul>
+  </div>
+</div>
+  <div class="fluxo-14">
+    <div><b>Entrada</b>vão, altura, seção, nº de vigas</div><i>→</i>
+    <div><b>Esforços</b>envoltórias da E3</div><i>→</i>
+    <div><b>Dimensiona</b>flexão, cortante, fadiga e ancoragem da E4</div><i>→</i>
+    <div><b>Longarina</b>aço, concreto e fôrma × SINAPI</div><i>→</i>
+    <div><b>Ponte</b>+ laje, transversinas, montagem e infraestrutura estimadas</div><i>→</i>
+    <div class="fim"><b>R$/m²</b>custo direto</div>
   </div>
 </div>
 
