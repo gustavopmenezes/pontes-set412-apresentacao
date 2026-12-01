@@ -624,6 +624,7 @@ quem: Gustavo
     <li>EL DEBS, M. K. <b>Introdução às pontes de concreto</b>. São Carlos: EESC/USP, 2007.</li>
     <li>EL DEBS, M. K.; TAKEYA, T. <b>Introdução às pontes de concreto</b>: texto provisório de apoio à disciplina SET 412. São Carlos: EESC/USP, 2010.</li>
     <li>LEONHARDT, F. <b>Construções de concreto</b>: princípios básicos da construção de pontes de concreto. Rio de Janeiro: Interciência, 1979. v. 6. (apud EL DEBS; TAKEYA, 2010).</li>
+    <li>LEONHARDT, F. <b>Brücken: Ästhetik und Gestaltung = Bridges: aesthetics and design</b>. Cambridge, MA: MIT Press, 1984.</li>
     <li>MARTINELLI, D. A. O. <i>et al.</i> <b>Introdução às pontes de concreto</b>. São Carlos: EESC/USP, 1971.</li>
     <li>RÜSCH, H. <b>Berechnungstafeln für rechtwinklige Fahrbahnplatten von Straßenbrücken</b>. 6. ed. Berlin: Wilhelm Ernst & Sohn, 1965. (DAfStb, Heft 106).</li>
     <li>TRIBUNAL DE CONTAS DA UNIÃO. <b>Acórdão nº 2622/2013</b> – Plenário. Brasília, DF: TCU, 2013.</li>
@@ -755,6 +756,29 @@ quem: Gustavo
 **Slide do Apêndice** · quem responde: Gustavo
 
 Índice do Apêndice. Só avance para cá se a pergunta pedir.
+-->
+
+---
+olho: Apêndice · 2 · Concepção
+title: Esbeltez L/h segundo Leonhardt
+apoio: true
+quem: Gustavo
+---
+
+<div class="g" style="grid-template-columns: 1fr 1fr; gap: 28px; align-content: center;">
+  <div>
+    <div class="frase">"O critério mais importante para a aparência da ponte é a esbeltez da viga, ℓ/h = vão / altura."</div>
+    <p class="mini">Leonhardt (1984, p. 43, item 4.2.1, tradução nossa). A esbeltez vai de 5 a 30, e até 45 em vigas contínuas; 5 cabe em passagem curta com encontros grandes.</p>
+  </div>
+  <div class="nums" style="grid-template-columns: 1fr; gap: 8px;">
+    <div class="n"><div class="v">L/h = 11,8</div><div class="r">a L1 só com a viga (23 ÷ 1,95); 10,5 com a laje</div></div>
+    <div class="n"><div class="v">10 a 15</div><div class="r">faixa de pré-dimensionamento para concreto armado (Aula 1, slide 81; El Debs e Takeya)</div></div>
+    <div class="n"><div class="v">5 a 30</div><div class="r">faixa estética de Leonhardt para vigas biapoiadas e contínuas; até 45 nas contínuas</div></div>
+  </div>
+</div>
+
+<!--
+Leonhardt trata a esbeltez como critério estético; a faixa de 10 a 15 da apostila é de pré-dimensionamento. Quem limita a L1 são o talão (18 de 18 barras), o estribo e o gabarito.
 -->
 
 ---

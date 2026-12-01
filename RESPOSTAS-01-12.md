@@ -12,6 +12,8 @@
 
 **Faixa L/h de 10 a 15** (Aula 1, slide 81; El Debs e Takeya, Tab. 4.2) para ponte de concreto armado. Com h = 1,95 m: L de 19,5 a 29 m. A L1 tem L/h = 11,8 só com a viga e 10,5 com a laje.
 
+**Leonhardt e a esbeltez.** Em *Bridges: aesthetics and design* (1984, p. 43), Leonhardt diz que o critério mais importante para a aparência é a esbeltez ℓ/h (vão sobre altura), de 5 a 30, e até 45 em vigas contínuas. É critério estético; a faixa de 10 a 15 da apostila é de pré-dimensionamento. A L1 tem 11,8.
+
 **Viga mais baixa ou vão maior: qual é o problema de verdade?** A faixa L/h de 10 a 15 é recomendação de pré-dimensionamento da apostila, não exigência de norma. Quem barra são as verificações e o gabarito: abaixo de 1,80 m as barras de flexão não cabem no talão (com 1,65 m seriam 20 Ø 25 e com 1,50 m, 22, para 18 que cabem); com 1,80 m as 18 cabem, mas o estribo Ø 10 c/10 não basta (no adotado, a fadiga do estribo já está em 84,2 de 85 MPa); acima de 1,95 m o gabarito não fecha. O próximo vão estudado acima de 23 m é 30,7 m (3 vãos): com 1,95 m pediria 30 Ø 25 para 18 que cabem no talão. No slide 14, em 3D, as duas linhas tracejadas vermelhas no chão são L/h = 10 e 15.
 
 **Por que vãos iguais.** Com h ≤ 1,95 m o maior vão que passa é 23 m, e 4 × 23 = 92 m exatos: com 4 vãos desiguais, um passaria de 23 m e não passa; com 5, entra mais um pilar. Além disso, vão igual dá uma fôrma e um só tipo de viga biapoiada. Vão de ponta menor é recurso de viga contínua, para equilibrar momentos; na biapoiada não há esse ganho. E quem decide entre 4 e 5 vãos é o pilar no seco: pelo custo, quase empatam na hipótese de infraestrutura mais leve.
