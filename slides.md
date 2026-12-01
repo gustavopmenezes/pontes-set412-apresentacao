@@ -241,18 +241,20 @@ mostrar: "a coluna das fórmulas e a da folga; as duas linhas da fadiga das barr
       <tr><td>Flexão no ELU</td><td><K f="A_s = M_d/(f_{yd}\,z)" /></td><td class="d">81,3 cm²</td><td class="d">88,4 cm²</td><td class="d">8%</td><td><div class="barra"><i style="width:92%"></i></div></td></tr>
       <tr><td>Biela comprimida</td><td><K f="V_{Rd2} = 0{,}27\,\alpha_{v2}\,f_{cd}\,b_w\,d" /></td><td class="d">1.401 kN</td><td class="d">2.718 kN</td><td class="d">48%</td><td><div class="barra"><i style="width:52%"></i></div></td></tr>
       <tr><td>Estribos no ELU, em P2</td><td><K f="A_{sw}/s = (V_d - V_{c0})/(0{,}9\,d\,f_{ywd})" /></td><td class="d">11,7 cm²/m</td><td class="d">15,7 cm²/m</td><td class="d">26%</td><td><div class="barra"><i style="width:74%"></i></div></td></tr>
-      <tr><td>Fadiga das barras, simplificada</td><td><K f="\Delta\sigma_s = \Delta M/(z\,A_s)" /></td><td class="d">67,8 MPa</td><td class="d">175 MPa</td><td class="d">61%</td><td><div class="barra"><i style="width:39%"></i></div></td></tr>
-      <tr><td>Fadiga das barras, estádio II</td><td><K f="\Delta\sigma_s = \alpha_e\,\Delta M\,(d - x_2)/I_2" /></td><td class="d">67,4 MPa</td><td class="d">175 MPa</td><td class="d">61%</td><td><div class="barra"><i style="width:39%"></i></div></td></tr>
+      <tr><td>Fadiga das barras, Aula 8</td><td><K f="\Delta\sigma_s = \Delta M/(z\,A_s)" /> e estádio II</td><td class="d">67,8 e 67,4 MPa</td><td class="d">175 MPa</td><td class="d">61%</td><td><div class="barra"><i style="width:39%"></i></div></td></tr>
       <tr><td>Fadiga do concreto</td><td><K f="\eta_c\,\gamma_f\,\sigma_{c2} \le 0{,}45\,f_{cd}" /></td><td class="d">4,14 MPa</td><td class="d">12,9 MPa</td><td class="d">68%</td><td><div class="barra"><i style="width:32%"></i></div></td></tr>
       <tr class="gov"><td>Fadiga dos estribos, a 19,55 m</td><td><K f="\Delta\sigma_{sw} = \Delta V/(0{,}9\,d\,A_{sw}/s)" /></td><td class="d">84,2 MPa</td><td class="d">85 MPa</td><td class="d">1%</td><td><div class="barra"><i style="width:99%"></i></div></td></tr>
       <tr><td>Abertura de fissuras</td><td><K f="w_k = \min(w_1;\,w_2)" /></td><td class="d">0,146 mm</td><td class="d">0,3 mm</td><td class="d">51%</td><td><div class="barra"><i style="width:49%"></i></div></td></tr>
       <tr><td>Ancoragem no apoio</td><td><K f="\ell_{b,nec} = \alpha\,\ell_b\,A_{s,calc}/A_{s,ef}" /></td><td class="d">33,0 cm</td><td class="d">35,0 cm</td><td class="d">6%</td><td><div class="barra"><i style="width:94%"></i></div></td></tr>
     </tbody>
   </table>
-  <div class="nums" style="grid-template-columns: 1fr 1fr 1.25fr;">
-    <div class="n"><div class="v">18 Ø 25</div><div class="r">no meio do vão; o cálculo pede 17</div></div>
-    <div class="n"><div class="v">0,71%</div><div class="r">de taxa de armadura longitudinal</div></div>
-    <div class="n"><div class="v">Ø 10 c/10 a c/20</div><div class="r">estribos; a fadiga governa junto de P2</div></div>
+  <div class="evita">
+    <div class="evita-tit">O que os critérios mais justos evitam</div>
+    <ul>
+      <li><b>Fadiga dos estribos, 84 de 85 MPa:</b> fissuras inclinadas junto de P2 crescendo a cada caminhão até romper o estribo na dobra (NBR 6118, item 23.5).</li>
+      <li><b>Ancoragem, 33 de 35 cm:</b> barras escorregando na ponta da viga, sobre o aparelho (NBR 6118, item 9.4).</li>
+      <li><b>Flexão, 18 Ø 25 (o cálculo pede 17):</b> fissuras de flexão abertas e flecha maior no meio do vão.</li>
+    </ul>
   </div>
 </div>
 
@@ -284,7 +286,7 @@ mostrar: "de passagem: a rigidez e a parcela de cada apoio, o centro elástico e
       <tr><td>P2: 6 aparelhos + 3 pilares</td><td class="d">10.300 kN/m</td><td class="d">22%</td><td class="d">37 kN</td><td class="d">78 kN</td><td class="d">115 kN</td><td class="d">σ = 10,9 de 11 MPa</td></tr>
     </tbody>
   </table>
-  <p class="mini">Atividade 3: neoprene <K f="G\,A/h" /> em série com os pilares <K f="3EI/L^3" />; a frenagem se divide pela rigidez (53 + 75 + 37 = 165 kN). Temperatura e retração partem do centro elástico e se equilibram (93 = 15 + 78); em cada apoio somam-se à frenagem no sentido desfavorável. Vento, estimativa: 4,5 kN/m.</p>
+  <p class="mini">Atividade 3: neoprene <K f="G\,A/h" /> em série com os pilares <K f="3EI/L^3" />; a frenagem se divide pela rigidez (53 + 75 + 37 = 165 kN). Temperatura e retração partem do centro elástico e se equilibram (93 = 15 + 78); em cada apoio somam-se à frenagem no sentido desfavorável. Acima de 11 MPa o neoprene esmagaria e abaularia, deslizaria e travaria o giro da viga (Aulas 12 e 13).</p>
 </div>
 
 <!--

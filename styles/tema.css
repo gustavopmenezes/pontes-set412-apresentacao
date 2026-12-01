@@ -386,3 +386,9 @@ p.fx { font-size: 19px; }
 .total-ponte .centro .r { font-size: 18px; color: #d6dbe2; }
 .total-ponte .lado { display: flex; flex-direction: column; font-size: 18px; color: #d6dbe2; }
 .total-ponte .lado b { font-size: 21px; color: #fff; white-space: nowrap; }
+
+/* o que os critérios mais justos evitam (slide das verificações) */
+.evita { border-left: 4px solid #c0392b; padding: 2px 0 2px 12px; }
+.evita-tit { font-size: 18px; font-weight: 700; color: #c0392b; }
+.evita ul { margin: 2px 0 0; padding-left: 18px; font-size: 18px; line-height: 1.22; }
+.evita li { margin: 0 0 2px; }
