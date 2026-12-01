@@ -353,3 +353,27 @@ p.fx { font-size: 19px; }
 .regua-trilho .rot.topo.dir { transform: none; }
 .regua-trilho .marca.nossa.clara { background: #e08a7d; height: 22px; }
 .regua-trilho .rot.nossa.clara { color: #b4574a; bottom: 26px; }
+
+/* régua v2 */
+.regua-trilho { height: 78px !important; margin-bottom: 26px !important; }
+.regua-trilho .rot.ano { transform: translateX(-50%); color: #3b4452; }
+.regua-trilho .rot.ano.dir { transform: none; }
+.regua-trilho .rot.ano.n0 { bottom: 24px; }
+.regua-trilho .rot.ano.n1 { bottom: 46px; }
+.regua-trilho .marca.nossa { width: 5px; height: 34px; background: #c0392b; transform: translateX(-2px); }
+.regua-trilho .rot.topo.nossa { bottom: 52px; font-weight: 700; color: #c0392b; }
+.regua-trilho .tick { position: absolute; bottom: -24px; transform: translateX(-50%); font-size: 18px; color: #6b7280; }
+.faixa-leg { font-size: 18px; color: #6b7280; margin-top: 2px; }
+.regua .mini { margin-top: 4px !important; }
+
+/* régua v3 */
+.regua-trilho { height: 62px !important; margin-bottom: 24px !important; }
+.regua-trilho .rot.ano { transform: translateX(-50%); color: #3b4452; }
+.regua-trilho .rot.ano.dir { transform: none; }
+.regua-trilho .rot.ano.n0 { bottom: 18px; }
+.regua-trilho .rot.ano.n1 { bottom: 46px; }
+.regua-trilho .marca.nossa { width: 5px; height: 34px; background: #c0392b; transform: translateX(-2px); }
+.regua-trilho .rot.topo.nossa { bottom: 40px; font-weight: 700; color: #c0392b; }
+.regua-trilho .tick { position: absolute; bottom: -24px; transform: translateX(-50%); font-size: 18px; color: #6b7280; }
+.faixa-leg { font-size: 18px; color: #6b7280; margin-top: 2px; }
+.regua .mini { margin-top: 4px !important; }

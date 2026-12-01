@@ -59,7 +59,7 @@ GUIA = {
          ("De onde vêm os prazos?",
           "São estimativas do grupo: uma fôrma metálica com desforma diária dá as 48 vigas em cerca de 10 semanas; a treliça lança 2 a 4 vigas por dia; as etapas se sobrepõem."),
          ("Como é a prova de carga?",
-          "Caminhões carregados param no meio do vão e junto aos apoios, relógios comparadores medem a flecha; depois os caminhões atravessam a ponte (prova dinâmica).")]),
+          "Treminhões canavieiros carregados param nos dois tabuleiros, do meio do vão até junto dos apoios, e relógios comparadores medem a flecha; depois atravessam a ponte nos dois sentidos (prova dinâmica).")]),
     6: ([("43,1 kN/m", "permanente por longarina: viga 19,1 + laje 15,8 + barreiras, capa e recapeamento 8,3", "E2 Tabela 1, p. 22"),
          ("68,0 φ kN", "por eixo do TB-450 na L1: 75 × (0,504 + 0,403) × φ", "E2, p. 22 a 25"),
          ("7.282 kN·m e 1.401 kN", "momento de cálculo no vão e cortante em P2", "E4 Tabelas 1 e 2, p. 58")],

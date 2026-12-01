@@ -79,7 +79,7 @@ Recebemos a seção E0: três faixas e dois acostamentos, com 15,15 metros por t
 
 ---
 olho: 2 · Concepção
-title: Como vencemos o vale
+title: Vencendo o vão
 quem: Fabio
 tempo: 8
 mostrar: "de passagem: o corte de lado e a seção, com os quatro números da concepção"
@@ -328,7 +328,7 @@ A forma da viga: mesa de 100 por 16, alma de 20 e talão de 60 por 25. Primeiro 
 
 ---
 olho: 6 · Desenhos de detalhamento (2 de 3)
-title: Os estribos, um a um
+title: "Detalhamento: estribos"
 quem: João Victor
 tempo: 9
 mostrar: "de passagem: N7, N8 e N11 desenhados soltos, com os trechos e os ângulos; o detalhe da ponta do N8"
@@ -344,14 +344,14 @@ mostrar: "de passagem: N7, N8 e N11 desenhados soltos, com os trechos e os ângu
 
 **Quem fala: João Victor** · tempo 0:09 · acumulado 4:07
 
-Os estribos, um a um: o N7 em J, o N8 pela mísula, com a dobra de 146 graus, e o N11 da mesa.
+Os estribos: o N7 em J, o N8 pela mísula, com a dobra de 146 graus, e o N11 da mesa.
 
 **Deixa:** continua o João Victor. Slide de passagem. Ao dizer "o N11 da mesa", avance para os cortes.
 -->
 
 ---
 olho: 6 · Desenhos de detalhamento (3 de 3)
-title: Armação corrigida da longarina
+title: "Detalhamento: armadura"
 quem: João Victor
 tempo: 27
 mostrar: "nos cortes, as barras do apoio ao meio do vão; no detalhe, o N7 em J e o N8 pela mísula"
@@ -416,14 +416,19 @@ mostrar: "os três números grandes; embaixo, a régua com a L1 entre os outros 
     <div class="regua-tit">É muito ou pouco? Taxa de aço da longarina (kg/m³)</div>
     <div class="regua-trilho">
       <div class="faixa" style="left:7.4%; width:18.5%;"></div>
-      <div class="rot faixa-rot" style="left:7.4%;">protendidas de 20 m: 80 a 130 de passiva</div>
-      <div class="marca" style="left:25.6%;"></div><div class="rot alto2 dir" style="right:74.4%;">2020, contínua: 129</div>
-      <div class="marca" style="left:28.1%;"></div><div class="rot alto2" style="left:28.6%;">2019: 136</div>
-      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:57.8%;">L1, mesma base: 174</div>
-      <div class="marca nossa clara" style="left:47.8%;"></div><div class="rot alto nossa clara" style="left:48.3%; transform:none;">L1 com 15% de folga (roteiro): 189</div>
-      <div class="marca" style="left:94.4%;"></div><div class="rot alto dir" style="right:5.6%;">Viaduto 1: 315</div>
+      <div class="marca" style="left:25.6%;"></div><div class="rot ano n0 dir" style="right:74.8%;">2020</div>
+      <div class="marca" style="left:28.1%;"></div><div class="rot ano n0 dir" style="left:28.5%;">2019</div>
+      <div class="marca" style="left:65.9%;"></div><div class="rot ano n0" style="left:65.9%;">2018</div>
+      <div class="marca" style="left:94.4%;"></div><div class="rot ano n0 dir" style="right:5.6%;">Viaduto 1: 315</div>
+      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:58.4%;">L1: 174, mesma base</div>
+      <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">L1: 189, com 15% de folga</div>
+      <div class="tick" style="left:14.8%;">100</div>
+      <div class="tick" style="left:33.3%;">150</div>
+      <div class="tick" style="left:51.9%;">200</div>
+      <div class="tick" style="left:70.4%;">250</div>
+      <div class="tick" style="left:88.9%;">300</div>
     </div>
-    <p class="mini">Compara-se o 174 da L1 (sem folga, com traspasses) com os demais, na base da Tabela 17; o 189 é a taxa do roteiro, com a folga de 15%. Coelho (2023): passiva de protendidas. DNER (1996): h/L de 1/12 a 1/14; a L1 tem L/h = 10,5 com a laje.</p>
+    <p class="mini">Anos: equipes anteriores; eles e o Viaduto 1 da disciplina estão sem folga e com traspasses, como o 174 da L1; o 189 é a taxa do roteiro, com 15% de folga. Faixa cinza: protendidas de 20 m, 80 a 130 de armadura passiva (Coelho, 2023).</p>
   </div>
 </div>
 

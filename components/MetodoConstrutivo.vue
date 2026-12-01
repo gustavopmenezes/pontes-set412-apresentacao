@@ -55,7 +55,7 @@ const hex = (c: number) => `#${c.toString(16).padStart(6, '0')}`
           </Transition>
           <Transition name="neo">
             <div v-if="fase" :key="fase" class="prova">
-              {{ fase === 'estatica' ? 'Prova estática: caminhões carregados no meio do vão; relógios comparadores medem a flecha.' : 'Prova dinâmica: os caminhões atravessam a ponte.' }}
+              {{ fase === 'estatica' ? 'Prova estática: treminhões de cana carregados nos dois tabuleiros, do meio do vão aos apoios; relógios comparadores medem a flecha.' : 'Prova dinâmica: os treminhões atravessam a ponte nos dois sentidos.' }}
             </div>
           </Transition>
         </template>

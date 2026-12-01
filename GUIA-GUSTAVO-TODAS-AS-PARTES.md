@@ -41,7 +41,7 @@ Para apresentar qualquer slide, se o Fabio ou o João Victor faltar. Para cada s
 - *Por que quatro vãos de 23 m e não vãos menores?* É a divisão com os três pilares no seco no nível normal e um só comprimento de viga. Vãos menores barateiam a viga, mas acrescentam pilares, e alguns caem na água.
 - *O que é o terreno prolongado?* O perfil tem 100 m levantados; fora dessa janela, o terreno segue a inclinação das bordas.
 
-## Slide 3 · Como vencemos o vale
+## Slide 3 · Vencendo o vão
 
 <img class="mini" src="_conferencia/slide-03.png" alt="slide 3">
 
@@ -97,7 +97,7 @@ Para apresentar qualquer slide, se o Fabio ou o João Victor faltar. Para cada s
 
 - *Como a viga chega ao vão?* Pela treliça lançadeira de 48 m, apoiada no aterro de E1 e nas travessas: a viga chega de carreta pelo aterro, é içada pelos dois carros, levada ao tramo e arriada sobre os aparelhos (E1 4.2, p. 12).
 - *De onde vêm os prazos?* São estimativas do grupo: uma fôrma metálica com desforma diária dá as 48 vigas em cerca de 10 semanas; a treliça lança 2 a 4 vigas por dia; as etapas se sobrepõem.
-- *Como é a prova de carga?* Caminhões carregados param no meio do vão e junto aos apoios, relógios comparadores medem a flecha; depois os caminhões atravessam a ponte (prova dinâmica).
+- *Como é a prova de carga?* Treminhões canavieiros carregados param nos dois tabuleiros, do meio do vão até junto dos apoios, e relógios comparadores medem a flecha; depois atravessam a ponte nos dois sentidos (prova dinâmica).
 
 ## Slide 6 · Cargas e esforços na L1
 
@@ -175,13 +175,13 @@ Para apresentar qualquer slide, se o Fabio ou o João Victor faltar. Para cada s
 - *Por que 23 m se a viga tem 22,96?* A peça pré-moldada tem 22,96 m (E4 9.8); o vão de cálculo é de 23,00 m entre eixos dos apoios. Na fala arredondamos para 23 m.
 - *Por que as transversinas estão tracejadas?* São moldadas no local, como a laje; não fazem parte da peça pré-moldada.
 
-## Slide 10 · Os estribos, um a um
+## Slide 10 · Detalhamento: estribos
 
 <img class="mini" src="_conferencia/slide-10.png" alt="slide 10">
 
 **Quem fala no plano A:** João Victor · tempo 0:09
 
-**Fala:** Os estribos, um a um: o N7 em J, o N8 pela mísula, com a dobra de 146 graus, e o N11 da mesa.
+**Fala:** Os estribos: o N7 em J, o N8 pela mísula, com a dobra de 146 graus, e o N11 da mesa.
 
 **De cor:**
 
@@ -193,7 +193,7 @@ Para apresentar qualquer slide, se o Fabio ou o João Victor faltar. Para cada s
 
 - *Por que 146° e não 135° ou 136°?* O ângulo acompanha a inclinação da mísula: a ponta sobe na vertical, junto do ramo do N7, e o ramo inclinado é paralelo à mísula (33 × 49,5 cm). Na referência da Aula 12, com outra mísula, dá 136°.
 
-## Slide 11 · Armação corrigida da longarina
+## Slide 11 · Detalhamento: armadura
 
 <img class="mini" src="_conferencia/slide-11.png" alt="slide 11">
 

@@ -355,6 +355,12 @@ MEMORIAL = [
 
 # (valor como aparece, o que é, conta em Python, de onde vêm as parcelas)
 DERIVADOS = [
+    ("7.985", "Ø 40 da longarina da equipe de 2018, kg (conta nossa)", "809.5 * 9.865", "809,5 m × 9,865 kg/m, folhas do detalhamento de 2018"),
+    ("3.235", "estribos da longarina da equipe de 2018, kg (conta nossa)", "292 * 2 * 5.75 * 0.963", "292 posições × 2 peças × 5,75 m × 0,963 kg/m"),
+    ("1,073", "área da seção da longarina de 2018, m²", "1.073", "relatório da equipe de 2018, p. 11"),
+    ("44", "comprimento da longarina de 2018, m", "8 + 28 + 8", "balanços de 8 m e vão central de 28 m"),
+    ("203", "taxa de 2018 lendo um estribo por posição, kg/m³", "(7985 + 3235 / 2) / (1.073 * 44)", "conta nossa"),
+    ("238", "taxa da longarina da equipe de 2018, sem folga, com traspasses, kg/m³ (conta nossa)", "11220 / (1.073 * 44)", "folhas 01 e 02 do detalhamento da longarina da equipe de 2018 (drive-civil-pontes/Projetos antigos/2018); 7.985 kg de Ø 40 + 3.235 kg de estribos; seção de 1,073 m² × 44 m"),
     ("63,4", "espessura média em cm: concreto de um tramo ÷ área do tabuleiro", "220.95 / 348.45 * 100", "220,95 m³ e 348,45 m² (E4, Tabela 16)"),
     ("1,62", "aℓ junto de P1, m", "161.61 / 100", "161,61 cm (E4 9.2, p. 70)"),
     ("34", "giro da dobra do N8 (180° menos o ângulo interno), graus", "180 - math.degrees(math.acos(-49.5 / 59.5))", "ramo inclinado 33 × 49,5 cm (59,5), ponta vertical (E4 9.4)"),
@@ -660,6 +666,7 @@ REFERENCIAS = [
     r"\b(?:19[89]\d|20[0-3]\d)\b",
     r"\bh/L de 1/1[0-9] a 1/1[0-9]",
     r"\b[2-3] a [2-3] famílias",
+    r"\b100\s+150\s+200\s+250\s+300\b",            # marcas do eixo da régua de taxas (kg/m³)
     r"\b\d+ª\b",
 ]
 

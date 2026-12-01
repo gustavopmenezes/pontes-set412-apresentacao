@@ -17,19 +17,19 @@ Este arquivo é gerado por `scripts/gera_roteiro.py` a partir das notas do apres
 | 7 | 5 · Resultados das verificações | João Victor | 0:30 | 3:16 | 70 | 0:30 |
 | 8 | 5 · Resultados das verificações | João Victor | 0:12 | 3:28 | 32 | 0:14 |
 | 9 | 6 · Desenhos de detalhamento (1 de 3) | João Victor | 0:30 | 3:58 | 70 | 0:30 |
-| 10 | 6 · Desenhos de detalhamento (2 de 3) | João Victor | 0:09 | 4:07 | 31 | 0:13 |
+| 10 | 6 · Desenhos de detalhamento (2 de 3) | João Victor | 0:09 | 4:07 | 28 | 0:12 |
 | 11 | 6 · Desenhos de detalhamento (3 de 3) | João Victor | 0:27 | 4:34 | 66 | 0:28 |
 | 12 | 7 · Taxas de consumo de aço e espessura média | Gustavo | 0:26 | 5:00 | 73 | 0:31 |
 | 13 | 7 · Taxas de consumo e custo (estimativa) | Gustavo | 0:26 | 5:26 | 59 | 0:25 |
 | 14 | 8 · Análise crítica (1 de 2) | Gustavo | 0:30 | 5:56 | 66 | 0:28 |
 | 15 | 8 · Análise crítica (2 de 2) | Gustavo | 0:26 | 6:22 | 54 | 0:23 |
 | 16 | 7 · Custo da obra (estimativa) | Gustavo | 0:22 | 6:44 | 57 | 0:24 |
-| | **Total** | | **6:44** | | | **6:52** |
+| | **Total** | | **6:44** | | | **6:51** |
 
 | Quem | Slides | Tempo previsto | Estimativa pela fala |
 |---|---|---|---|
 | Fabio | 1 a 5 | 2:06 | 2:05 |
-| João Victor | 6 a 11 | 2:28 | 2:35 |
+| João Victor | 6 a 11 | 2:28 | 2:33 |
 | Gustavo | 12 a 16 | 2:10 | 2:12 |
 
 O limite do professor é de 7:00. A fala foi planejada para ocupar quase todo o tempo, com 0:16 de folga para as duas trocas de quem fala. A estimativa conta 140 palavras por minuto, com cada número contado pelo que se fala em voz alta.
@@ -72,7 +72,7 @@ Recebemos a seção E0: três faixas e dois acostamentos, com 15,15 metros por t
 
 **Quem fala: Fabio** · **Tempo:** 0:08 · **Acumulado:** 1:06
 
-**Na tela:** Como vencemos o vale
+**Na tela:** Vencendo o vão
 
 **Apontar:** de passagem: o corte de lado e a seção, com os quatro números da concepção
 
@@ -170,13 +170,13 @@ A forma da viga: mesa de 100 por 16, alma de 20 e talão de 60 por 25. Primeiro 
 
 **Quem fala: João Victor** · **Tempo:** 0:09 · **Acumulado:** 4:07
 
-**Na tela:** Os estribos, um a um
+**Na tela:** Detalhamento: estribos
 
 **Apontar:** de passagem: N7, N8 e N11 desenhados soltos, com os trechos e os ângulos; o detalhe da ponta do N8
 
 **Fala:**
 
-Os estribos, um a um: o N7 em J, o N8 pela mísula, com a dobra de 146 graus, e o N11 da mesa.
+Os estribos: o N7 em J, o N8 pela mísula, com a dobra de 146 graus, e o N11 da mesa.
 
 **Deixa:** continua o João Victor. Slide de passagem. Ao dizer "o N11 da mesa", avance para os cortes.
 
@@ -184,7 +184,7 @@ Os estribos, um a um: o N7 em J, o N8 pela mísula, com a dobra de 146 graus, e 
 
 **Quem fala: João Victor** · **Tempo:** 0:27 · **Acumulado:** 4:34
 
-**Na tela:** Armação corrigida da longarina
+**Na tela:** Detalhamento: armadura
 
 **Apontar:** nos cortes, as barras do apoio ao meio do vão; no detalhe, o N7 em J e o N8 pela mísula
 
