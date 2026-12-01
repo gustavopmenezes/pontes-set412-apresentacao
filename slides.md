@@ -425,13 +425,13 @@ mostrar: "os três números grandes; embaixo, a régua com a L1 entre os outros 
       <div class="marca" style="left:25.6%;"></div><div class="rot ano n0 dir" style="right:74.8%;">129 (2020)</div>
       <div class="marca" style="left:28.1%;"></div><div class="rot ano n0 dir" style="left:28.5%;">136 (2019)</div>
       <div class="marca" style="left:65.9%;"></div><div class="rot ano n0" style="left:65.9%;">238 (2018)</div>
-      <div class="marca" style="left:50.0%;"></div><div class="rot ano n0" style="left:50.4%;">195 (2026, 2 × 24 m)</div>
+      <div class="marca" style="left:48.6%;"></div><div class="rot ano n0" style="left:49.0%;">191 (2026)</div>
       <div class="marca" style="left:94.4%;"></div><div class="rot ano n0 dir" style="right:5.6%;">315 (Viaduto 1)</div>
       <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:58.4%;">174 (L1, mesma base)</div>
       <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">189 (L1, com 15% de folga)</div>
       <div class="tick faixa-v" style="left:16.6%;">80 a 130 (protendidas)</div>
     </div>
-    <p class="mini">Entre parênteses: o ano da equipe anterior ou o projeto. Todos sem folga e com traspasses, como o 174 da L1; o 189 é a taxa do roteiro, com 15% de folga. O 195 (2026) é da outra equipe deste ano (ponte de 48 m, 2 vãos de 24 m), base não conferida. Faixa cinza: protendidas de 20 m, só a armadura passiva, sem as cordoalhas (Coelho, 2023).</p>
+    <p class="mini">Entre parênteses: o ano da equipe anterior ou o projeto. Todos sem folga e com traspasses, como o 174 da L1; o 189 é a taxa do roteiro, com 15% de folga. O 191 (2026) é da outra equipe deste ano (191,3 kg/m³, vão de 46 m), base não conferida. Faixa cinza: protendidas de 20 m, só a armadura passiva, sem as cordoalhas (Coelho, 2023).</p>
   </div>
 </div>
 
