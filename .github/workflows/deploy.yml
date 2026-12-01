@@ -28,6 +28,8 @@ jobs:
           node-version: 20
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - name: Tira as notas do apresentador (o site publicado não leva falas)
+        run: python3 scripts/tira_notas.py
       - name: Versão em português (raiz)
         run: pnpm exec slidev build --base /pontes-set412-apresentacao/
         env:

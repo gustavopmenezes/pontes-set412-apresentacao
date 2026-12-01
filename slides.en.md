@@ -23,6 +23,7 @@ transition: fade
 selectable: true
 drawings:
   enabled: false
+presenter: dev
 record: false
 download: false
 fonts:
@@ -612,8 +613,6 @@ quem: Gustavo
 ---
 
 <div class="links">
-  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/BRIEFING.pdf" target="_blank" rel="noopener"><span class="ic">📋</span><b>Briefing</b><em>one page: who says what and the likely questions</em></a>
-  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/apresentacao-final-COM-NOTAS.pdf" target="_blank" rel="noopener"><span class="ic">🗣️</span><b>Scripts</b><em>the slides with each speaker's notes</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/entrega4-rev3-pacote.pdf" target="_blank" rel="noopener"><span class="ic">📘</span><b>Final report</b><em>package of the corrected Deliverable 4, with Deliverables 1 to 3</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Detalhamento.pdf" target="_blank" rel="noopener"><span class="ic">📐</span><b>Detailing sheet (A1)</b><em>girder reinforcement</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Forma.pdf" target="_blank" rel="noopener"><span class="ic">📏</span><b>Geometry sheet (A2)</b><em>girder geometry</em></a>

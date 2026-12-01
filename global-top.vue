@@ -1,8 +1,10 @@
 <script setup>
-import { onBeforeUnmount, onMounted } from 'vue'
+import { defineAsyncComponent, onBeforeUnmount, onMounted } from 'vue'
 import { useNav } from '@slidev/client'
-import Ensaio from './components/Ensaio.vue'
-import PainelNotas from './components/PainelNotas.vue'
+// Falas, explicações e ensaio só no servidor local (pnpm dev): o site publicado é a versão de entrega, sem notas.
+const LOCAL = import.meta.env.DEV
+const Ensaio = LOCAL ? defineAsyncComponent(() => import('./components/Ensaio.vue')) : null
+const PainelNotas = LOCAL ? defineAsyncComponent(() => import('./components/PainelNotas.vue')) : null
 import Linguas from './components/Linguas.vue'
 import { LEVE, alternaLeve } from './components/leve'
 
@@ -16,8 +18,8 @@ onBeforeUnmount(() => window.removeEventListener('keydown', tecla))
 </script>
 
 <template>
-  <Ensaio v-if="isPresenter && !isPrintMode" />
-  <PainelNotas />
+  <Ensaio v-if="Ensaio && isPresenter && !isPrintMode" />
+  <PainelNotas v-if="PainelNotas" />
   <Linguas />
   <div v-if="LEVE && !isPrintMode" class="aviso-leve">modo leve</div>
 </template>

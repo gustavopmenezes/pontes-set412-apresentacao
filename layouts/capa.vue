@@ -8,7 +8,7 @@ const { $frontmatter: frontmatter } = useSlideContext()
 
 <template>
   <div class="slidev-layout capa">
-    <CapaArte />
+    <CapaArte :opcoes="{ hora: 20.4 }" />
     <div class="capa-texto">
       <div v-if="frontmatter.olho" class="olho">{{ frontmatter.olho }}</div>
       <h1 v-if="frontmatter.titulo">{{ frontmatter.titulo }}</h1>

@@ -217,6 +217,7 @@ export function criaCapa(container, opcoes = {}) {
     const G = await Promise.resolve(GEOMETRIA_JSON);
     if (descartado) return;
     const meiaVia = G.larg + G.juntaLong / 2;
+    const tachas = { b: [], a: [] };
     const caimento = u => 0.02 * (u - G.xlLocal[0]);
     const zDe = (s, u) => s * (meiaVia - u);
     const ter = x => {
@@ -346,6 +347,17 @@ export function criaCapa(container, opcoes = {}) {
         for (let x = -174; x < 267; x += 12) peca(prismaX(secao(G.zPav + .013, .008, u - .055, u + .055), 4), marcaMat, x);
       }
       for (const x of [0, 46, 92]) peca(prismaX(secao(G.zPav + .014, .012, .4, G.larg - .4), .055), neoprene, x - .0275);
+      // Tachas refletivas ("tartarugas"): brancas entre as faixas, âmbar nos bordos, a cada 12 m;
+      // brilham com os faróis à noite (material sem iluminação, mais forte que o asfalto).
+      for (const [cor, us] of [['b', [G.barreira + 2.5 + 3.75, G.barreira + 2.5 + 7.5]], ['a', [G.barreira + 2.5, G.barreira + 2.5 + 3 * 3.75]]]) {
+        for (const u of us) for (let x = -168; x < 260; x += 12) tachas[cor].push(matriz(x, G.zPav + caimento(u) + .04, z(u)));
+      }
+    }
+    for (const [cor, hex] of [['b', 0xfff3d8], ['a', 0xffb43a]]) {
+      const m = new THREE.MeshBasicMaterial({ color: hex, toneMapped: false });
+      materiais.add(m);
+      const mesh = instancia(new THREE.BoxGeometry(.32, .05, .32), m, tachas[cor]);
+      mesh.castShadow = mesh.receiveShadow = false;
     }
     instancia(prismaX(secI, G.vigas[0][1] - G.vigas[0][0]), vigasMat, longarinas);
     instancia(new THREE.CylinderGeometry(G.dPilar / 2, G.dPilar / 2, 1, 20), concreto, pilares);
@@ -464,7 +476,7 @@ export function criaCapa(container, opcoes = {}) {
       fragmentShader: `varying vec2 vUv; uniform float forca; void main(){
         float x=vUv.x; float w=.16+.82*x;
         float a=(1.-smoothstep(w*.15,w,abs(vUv.y-.5)*2.))*pow(1.-x,2.);
-        gl_FragColor=vec4(.8,.69,.47,a*.11*forca);
+        gl_FragColor=vec4(.8,.69,.47,a*.22*forca);
       }`,
     }));
     const contatoMat = mat(new THREE.ShaderMaterial({
@@ -657,7 +669,7 @@ export function criaCapa(container, opcoes = {}) {
           const z = v.z + h.lado * (v.tipo === 'carro' ? .62 : .94);
           const cos = (camera.position.x - x) * v.s * frente / camera.position.distanceTo(V(x, y, z));
           const visibilidade = smooth(-.04, .36, cos);
-          const tamanho = (h.frente ? 1.6 : 1.12) * visibilidade;
+          const tamanho = (h.frente ? 2.8 : 1.7) * visibilidade;
           dummy.position.set(x, y, z); dummy.quaternion.copy(camera.quaternion); dummy.scale.setScalar(tamanho);
           dummy.updateMatrix(); mesh.setMatrixAt(i, dummy.matrix);
         });

@@ -23,6 +23,7 @@ transition: fade
 selectable: true
 drawings:
   enabled: false
+presenter: dev
 record: false
 download: false
 fonts:
@@ -612,8 +613,6 @@ quem: Gustavo
 ---
 
 <div class="links">
-  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/BRIEFING.pdf" target="_blank" rel="noopener"><span class="ic">📋</span><b>Briefing</b><em>una hoja: quién dice qué y las preguntas probables</em></a>
-  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/apresentacao-final-COM-NOTAS.pdf" target="_blank" rel="noopener"><span class="ic">🗣️</span><b>Guion</b><em>las diapositivas con las notas de cada uno</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/entrega4-rev3-pacote.pdf" target="_blank" rel="noopener"><span class="ic">📘</span><b>Informe final</b><em>paquete de la Entrega 4 corregida, con las Entregas 1 a 3</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Detalhamento.pdf" target="_blank" rel="noopener"><span class="ic">📐</span><b>Plano de detalle (A1)</b><em>armado de la viga principal</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Forma.pdf" target="_blank" rel="noopener"><span class="ic">📏</span><b>Plano de encofrado (A2)</b><em>geometría de la viga principal</em></a>

@@ -449,3 +449,12 @@ html:not([lang^="pt"]) .total-ponte { padding-top: 8px; padding-bottom: 8px; }
 
 /* método construtivo: destaque do asterisco */
 .hip .ast { color: #c0392b; }
+
+/* costura mesa-alma: trecho em que vale a armadura mínima */
+.destaque-min { border-left: 4px solid #2e8b57; background: #eaf6ef; padding: 4px 8px; }
+.tab tr.min td { background: #eaf6ef; }
+.selo-min { display: inline-block; font-size: 13px; font-weight: 700; color: #fff; background: #2e8b57; padding: 1px 6px; white-space: nowrap; }
+
+/* referências: com a NBR 9607 e a NBR 15307 a lista passou da tela */
+.refs-abnt ul { font-size: 12.4px; line-height: 1.22; }
+.refs-abnt li { margin-bottom: 4px; }

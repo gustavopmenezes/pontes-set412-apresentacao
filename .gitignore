@@ -11,3 +11,20 @@ __pycache__/
 figuras-slide/_miniaturas/
 _revisao-final/
 _rev3/
+
+# material interno do grupo (falas, briefing, ensaio): fica só no computador, fora do site e do repositório
+BRIEFING.*
+FALAS-PARA-IMPRIMIR.pdf
+GUIA-GUSTAVO-TODAS-AS-PARTES.*
+PERGUNTAS.md
+PERGUNTAS-MARCUS-EXTRA.md
+RESPOSTAS-*.md
+ROTEIRO.md
+apresentacao-final-COM-NOTAS.pdf
+public/BRIEFING.pdf
+public/FALAS-PARA-IMPRIMIR.pdf
+public/GUIA-GUSTAVO-TODAS-AS-PARTES.pdf
+public/apresentacao-final-COM-NOTAS.pdf
+public/ensaio/
+dados/audio-ensaio.json
+dados/perguntas-ensaio.json

@@ -337,8 +337,6 @@
  "Preço unit.": "Unit price",
  "Protendida:": "Prestressed:",
  "Prova de carga": "Load test",
- "Prova dinâmica: os treminhões atravessam a ponte nos dois sentidos.": "Dynamic test: the road trains cross the bridge in both directions.",
- "Prova estática: treminhões de cana carregados nos dois tabuleiros, do meio do vão aos apoios; relógios comparadores medem a flecha.": "Static test: loaded sugarcane road trains on both decks, from midspan to the supports; dial gauges measure the deflection.",
  "Pré-lajes e capa de concreto": "Precast deck panels and cast-in-place topping",
  "Pré-moldada:": "Precast:",
  "Quantidade": "Quantity",
@@ -595,5 +593,8 @@
  ", com as hipóteses adotadas pelo grupo: 1 fôrma metálica e 1 longarina por dia útil, com cura acelerada, dão as 48 vigas em cerca de 10 semanas; a treliça de 48 m lança 2 a 4 vigas de 437 kN por dia. Total: cerca de 22 semanas, 5 meses. Poderia ser acelerado com 2 fôrmas e uma 2ª treliça a partir de E2.": ", with the group's assumptions: 1 steel form and 1 girder per working day, with accelerated curing, give the 48 girders in about 10 weeks; the 48 m launching truss places 2 to 4 girders of 437 kN per day. Total: about 22 weeks, 5 months. Could be accelerated with 2 forms and a 2nd truss from E2.",
  "abrindo…": "opening…",
  "Apresentador": "Presenter",
- "Slides": "Slides"
+ "Slides": "Slides",
+ "Prova estática (NBR 9607:2023): basculantes com brita, pesados antes, somam 0,70 da carga móvel e entram em 4 etapas de até 25%; cada etapa espera os relógios estabilizarem.": "Static test (NBR 9607:2023): dump trucks with gravel, weighed beforehand, add up to 0.70 of the live load and drive on in 4 stages of up to 25%; each stage waits for the gauges to stabilize.",
+ "Carga máxima mantida por 10 min; descarga em 2 etapas e, 5 min depois, a flecha residual, que deve ficar em até 5% da medida.": "Maximum load held for 10 min; unloading in 2 stages and, 5 min later, the residual deflection, which must stay within 5% of the measured one.",
+ "Prova dinâmica (NBR 15307): sem carga especial, acelerômetros no terço de cada vão e no topo dos pilares medem a vibração do tráfego e do vento; dela saem as frequências e a rigidez.": "Dynamic test (NBR 15307): with no special load, accelerometers at the third point of each span and at the pier tops measure the vibration from traffic and wind; it yields the frequencies and the stiffness."
 }

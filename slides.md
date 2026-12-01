@@ -23,6 +23,7 @@ transition: fade
 selectable: true
 drawings:
   enabled: false
+presenter: dev
 record: false
 download: false
 fonts:
@@ -340,9 +341,10 @@ tempo: 9
 mostrar: "de passagem: N7, N8 e N11 desenhados soltos, com os trechos e os ângulos; o detalhe da ponta do N8"
 ---
 
-<div class="g" style="grid-template-rows: 330px auto; align-content: space-evenly; gap: 10px;">
+<div class="g" style="grid-template-rows: 310px auto auto; align-content: space-evenly; gap: 10px;">
   <div class="fig"><img src="/img/s-e4-estribos-soltos.png" alt="Estribos N7, N8 e N11 desenhados soltos, com os trechos cotados em centímetros e os ângulos dos ganchos"></div>
   <p class="leg">Medidas pelos eixos, em cm. No N8, 146° é o ângulo interno da dobra, entre o ramo inclinado e a ponta: a barra gira 34°. Na referência da Aula 12 são 136°, porque o ângulo acompanha a inclinação da mísula. Pontas de 10 cm, pino de 3 Ø.</p>
+  <p class="destaque-min" style="margin:0; font-size:18px;"><b>Costura mesa-alma com armadura mínima</b> (1,5 cm²/m) em 70% do vão, de 2,90 a 18,95 m; só junto dos apoios o cálculo passa disso, até 4,69 cm²/m em P2 (<Link to="ap-bf-d">Apêndice</Link>). A mísula superior foi corrigida depois da apresentação: o N11 desce e cruza na alma (<Link to="ap-misula">Apêndice</Link>).</p>
 </div>
 
 <!--
@@ -621,6 +623,8 @@ quem: Gustavo
     <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 7187</b>: projeto de pontes, viadutos e passarelas de concreto. Rio de Janeiro: ABNT, 2021.</li>
     <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 7188</b>: ações devido ao tráfego de veículos rodoviários e de pedestres em pontes, viadutos e passarelas. Rio de Janeiro: ABNT, 2024.</li>
     <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 8681</b>: ações e segurança nas estruturas: procedimento. Rio de Janeiro: ABNT, 2003.</li>
+    <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 9607</b>: prova de carga estática em estruturas de concreto: requisitos e procedimentos. Rio de Janeiro: ABNT, 2023.</li>
+    <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 15307</b>: ensaios não destrutivos: provas de cargas dinâmicas em grandes estruturas: procedimento. Rio de Janeiro: ABNT, 2005.</li>
     <li>BRASIL. <b>Portal Nacional de Contratações Públicas (PNCP)</b>: contratos de obras de arte especiais. Brasília, DF, 2026. Disponível em: https://pncp.gov.br. Acesso em: 1 dez. 2026.</li>
     <li>CAIXA ECONÔMICA FEDERAL. <b>SINAPI</b>: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil. São Paulo, ref. 10/2026, sem desoneração. Brasília, DF: Caixa, 2026.</li>
     <li>COELHO, A. C. <b>Recomendações para otimização da superestrutura de pontes em concreto protendido e pontes mistas de aço e concreto</b>. 2023. Dissertação (Mestrado em Engenharia Civil) – Universidade Federal de Viçosa, Viçosa, 2023.</li>
@@ -744,14 +748,14 @@ quem: Gustavo
       <li><b>2 a 4 · Concepção:</b> <Link to="ap-planta">planta</Link> · <Link to="ap-leonhardt">esbeltez L/h</Link> · <Link to="ap-secao-i">por que seção I</Link> · <Link to="ap-continuidade">viga ou laje contínua</Link></li>
       <li><b>5 · Método:</b> <Link to="ap-etapas3d">etapas em 3D</Link> · <Link to="ap-prazo">pelos dois lados e custo do desvio</Link></li>
       <li><b>6 a 8 · Cargas e verificações:</b> <Link to="ap-verificacoes">Tabela 19</Link> · <Link to="ap-bf-d">bf e d por trecho</Link> · <Link to="ap-fadiga">fadiga das barras</Link> · <Link to="ap-aparelho">aparelho e forças horizontais</Link></li>
-      <li><b>9 a 11 · Detalhamento:</b> <Link to="ap-estribos">estribos ao longo da viga</Link> · <Link to="ap-emendas">escalonamento e emendas</Link> · <Link to="ap-documentos">relatório e folhas com zoom</Link></li>
+      <li><b>9 a 11 · Detalhamento:</b> <Link to="ap-estribos">estribos ao longo da viga</Link> · <Link to="ap-misula">mísula superior corrigida</Link> · <Link to="ap-emendas">escalonamento e emendas</Link> · <Link to="ap-documentos">relatório e folhas com zoom</Link></li>
       <li><b>12 a 16 · Taxas e custo:</b> <Link to="ap-minimo23">mínimo em 23 m</Link> · <Link to="ap-altura">altura × custo</Link> · <Link to="ap-menos-aco">aço no limite</Link> · <Link to="ap-alternativas">alternativas</Link> · <Link to="ap-openbridges">OpenBridges</Link></li>
       <li><b>Material:</b> <Link to="ap-material">links</Link> · <Link to="ap-ia">quanto custou a IA</Link></li>
     </ul>
   </div>
   <div class="col">
     <div class="tit2">Como usar</div>
-    <p style="font-size:20px;">O Apêndice fica fora dos 7 minutos e serve às perguntas: quem apresentou o assunto vai direto ao slide. O relatório final traz os mesmos complementos (bf e d, estribos, continuidade, 23 m, prazo e uso de IA).</p>
+    <p style="font-size:20px;">O Apêndice fica fora dos 7 minutos e serve às perguntas: quem apresentou o assunto vai direto ao slide. O relatório final traz os mesmos complementos (bf e d, estribos, mísula superior, continuidade, 23 m, prazo e uso de IA).</p>
   </div>
 </div>
 
@@ -785,6 +789,33 @@ Os estribos ao longo da viga, com a altura exagerada para caber. Em cima, o nece
 -->
 
 ---
+olho: Apêndice · 6 · Detalhamento
+title: "Mísula superior: a tração e a correção do N11"
+apoio: true
+routeAlias: ap-misula
+quem: João Victor
+---
+
+<div class="g" style="grid-template-columns: minmax(0,1.25fr) minmax(0,0.72fr) minmax(0,0.85fr); gap: 14px; height: 100%; align-items: stretch;">
+  <div class="fig"><img src="/figs-complemento/misula_superior.png" alt="Em cima, a mísula superior como está na Entrega 4, com a tração na face, a compressão na outra face e as fissuras no canto reentrante; embaixo, o N11 corrigido descendo pela mísula com os ramos cruzados na alma e 2 barras de 10 mm em cada face"></div>
+  <div class="fig"><img src="/figs-complemento/n11_montagem.png" alt="Barras para a montagem: N11 de 8 mm com 93,2 no topo, verticais de 10,5, inclinados de 60,0 e pontas de 10, 254 cm de corte; N12 de 10 mm da mísula superior em pedaços de 520, 1200 e 720 cm, com traspasse de 75 cm"></div>
+  <div class="col" style="font-size:15.5px; line-height:1.28; align-self:center;">
+    <p><b>O problema, apontado pelo professor durante a apresentação em sala:</b> o N11 fechava só na mesa, e a face da mísula ficava com cerca de 20 cm de concreto sem barra.</p>
+    <p><b>Quem traciona é o momento da laje</b> que chega à viga (desbalanceado na viga de borda), somado à retração. No canto reentrante essa tração se concentra e o concreto fendilha.</p>
+    <p class="destaque-min"><b>Corrigido:</b> o N11 desce pela mísula e cruza na alma, como o N8 no talão, e entram 4 N12 Ø 10 nas faces. Já está na Folha 1/2 (rev. 1) do relatório final.</p>
+    <p class="mini">+76,9 kg por longarina (2,7% do aço), cerca de R$ 808 por viga e R$ 38,8 mil nas 48 (SINAPI). Relatório final, item 6.1.</p>
+  </div>
+</div>
+
+<!--
+[Apêndice · João Victor]
+
+**Slide do Apêndice** · quem responde: João Victor
+
+O professor apontou que a mísula superior ficava só de concreto e ia fissurar. A correção é o estribo da mesa descer pela mísula e cruzar na alma, como o N8 faz embaixo.
+-->
+
+---
 olho: Apêndice · 5 · Resultados das verificações
 title: "Seção composta: bf e d em cada trecho"
 apoio: true
@@ -798,7 +829,8 @@ quem: João Victor
     <p><b>Seção composta:</b> viga I de 195 cm + laje de 25 cm moldada no local (pré-laje incluída) = 220 cm.</p>
     <p><b>b<sub>f</sub> = 191,5 cm</b> em todo o vão: 20 + 131,5 + 40 (NBR 6118, 14.6.2.2, a = L = 23 m).</p>
     <p><b>d de flexão</b> pelas barras de cada trecho: 209,75 (18 Ø 25) a 212,75 cm (10 Ø 25), só 1,4% de variação.</p>
-    <p><b>d do cortante = 209,75 cm</b>, da seção composta: a treliça se forma com a laje. V<sub>Rd2</sub> = 2.718 kN e V<sub>c0</sub> = 441,6 kN; ligação mesa-alma com 4,69 cm²/m junto de P2.</p>
+    <p><b>d do cortante = 209,75 cm</b>, da seção composta: a treliça se forma com a laje. V<sub>Rd2</sub> = 2.718 kN e V<sub>c0</sub> = 441,6 kN.</p>
+    <p class="destaque-min"><b>Costura mesa-alma passa com a armadura mínima</b> (1,5 cm²/m) em 70% do vão, de x = 2,90 a 18,95 m. Só junto dos apoios o cálculo passa do mínimo: até 4,69 cm²/m em P2.</p>
     <p class="mini">Meio do vão: M<sub>d</sub> = 7.282 kN·m, x = 9,5 cm (LN na laje, T falsa), z = 206 cm.</p>
   </div>
 </div>
@@ -944,6 +976,7 @@ quem: João Victor
         <tr><td>Abertura de fissuras (ELS-W)</td><td>18 m</td><td class="d">0,146 mm</td><td class="d">0,3 mm</td><td class="d">0,49</td><td><div class="barra"><i style="width:49%"></i></div></td></tr>
         <tr><td>Abertura de fissuras na pele (ELS-W)</td><td>meio do vão</td><td class="d">0,057 mm</td><td class="d">0,3 mm</td><td class="d">0,19</td><td><div class="barra"><i style="width:19%"></i></div></td></tr>
         <tr><td>Ligação mesa-alma (biela)</td><td>P2</td><td class="d">1,87 MPa</td><td class="d">6,48 MPa</td><td class="d">0,29</td><td><div class="barra"><i style="width:29%"></i></div></td></tr>
+        <tr class="min"><td>Costura mesa-alma: <b>vale o mínimo</b></td><td>2,90 a 18,95 m</td><td class="d">&lt; 1,5 cm²/m</td><td class="d">mín. 1,5 cm²/m</td><td class="d">—</td><td><span class="selo-min">armadura mínima</span></td></tr>
         <tr><td>Ancoragem no apoio</td><td>P2</td><td class="d">33,0 cm</td><td class="d">35,0 cm</td><td class="d">0,94</td><td><div class="barra"><i style="width:94%"></i></div></td></tr>
         <tr><td>Emendas na mesma seção</td><td>4,6 a 5,9 m</td><td class="d">36%</td><td class="d">50%</td><td class="d">0,71</td><td><div class="barra"><i style="width:71%"></i></div></td></tr>
         <tr><td>Armadura transversal da mesa</td><td>balanço</td><td class="d">2,9 cm²/m</td><td class="d">3,35 cm²/m</td><td class="d">0,87</td><td><div class="barra"><i style="width:87%"></i></div></td></tr>

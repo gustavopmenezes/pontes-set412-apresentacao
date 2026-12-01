@@ -23,6 +23,7 @@ transition: fade
 selectable: true
 drawings:
   enabled: false
+presenter: dev
 record: false
 download: false
 fonts:
@@ -612,8 +613,6 @@ quem: Gustavo
 ---
 
 <div class="links">
-  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/BRIEFING.pdf" target="_blank" rel="noopener"><span class="ic">📋</span><b>Брифинг</b><em>одна страница: кто что говорит и вероятные вопросы</em></a>
-  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/apresentacao-final-COM-NOTAS.pdf" target="_blank" rel="noopener"><span class="ic">🗣️</span><b>Тексты</b><em>слайды с заметками каждого</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/entrega4-rev3-pacote.pdf" target="_blank" rel="noopener"><span class="ic">📘</span><b>Итоговый отчёт</b><em>пакет исправленного Этапа 4, с Этапами 1, 2 и 3</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Detalhamento.pdf" target="_blank" rel="noopener"><span class="ic">📐</span><b>Лист армирования (A1)</b><em>армирование главной балки</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Forma.pdf" target="_blank" rel="noopener"><span class="ic">📏</span><b>Опалубочный лист (A2)</b><em>форма главной балки</em></a>

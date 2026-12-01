@@ -337,8 +337,6 @@
  "Preço unit.": "Цена ед.",
  "Protendida:": "Преднапряжённая:",
  "Prova de carga": "Испытание нагрузкой",
- "Prova dinâmica: os treminhões atravessam a ponte nos dois sentidos.": "Динамическое испытание: грузовики проезжают по мосту в обоих направлениях.",
- "Prova estática: treminhões de cana carregados nos dois tabuleiros, do meio do vão aos apoios; relógios comparadores medem a flecha.": "Статическое испытание: гружёные тростником автопоезда на обоих пролётных строениях, от середины пролёта к опорам; индикаторы часового типа измеряют прогиб.",
  "Pré-lajes e capa de concreto": "Сборные плиты-опалубки и монолитный слой бетона",
  "Pré-moldada:": "Сборная:",
  "Quantidade": "Количество",
@@ -595,5 +593,8 @@
  ", com as hipóteses adotadas pelo grupo: 1 fôrma metálica e 1 longarina por dia útil, com cura acelerada, dão as 48 vigas em cerca de 10 semanas; a treliça de 48 m lança 2 a 4 vigas de 437 kN por dia. Total: cerca de 22 semanas, 5 meses. Poderia ser acelerado com 2 fôrmas e uma 2ª treliça a partir de E2.": ", с допущениями, принятыми группой: 1 металлическая опалубка и 1 главная балка в рабочий день, с ускоренным твердением, дают 48 балок примерно за 10 недель; монтажная ферма длиной 48 m устанавливает от 2 до 4 балок по 437 kN в день. Итого: около 22 недель, 5 месяцев. Можно ускорить двумя опалубками и второй пусковой фермой со стороны E2.",
  "abrindo…": "открывается…",
  "Apresentador": "Докладчик",
- "Slides": "Слайды"
+ "Slides": "Слайды",
+ "Prova estática (NBR 9607:2023): basculantes com brita, pesados antes, somam 0,70 da carga móvel e entram em 4 etapas de até 25%; cada etapa espera os relógios estabilizarem.": "Статическое испытание (NBR 9607:2023): самосвалы с щебнем, заранее взвешенные, дают 0,70 временной нагрузки и въезжают в 4 этапа, не более 25% каждый; каждый этап ждёт стабилизации индикаторов.",
+ "Carga máxima mantida por 10 min; descarga em 2 etapas e, 5 min depois, a flecha residual, que deve ficar em até 5% da medida.": "Максимальная нагрузка выдерживается 10 мин; разгрузка в 2 этапа и через 5 мин — остаточный прогиб, не более 5% измеренного.",
+ "Prova dinâmica (NBR 15307): sem carga especial, acelerômetros no terço de cada vão e no topo dos pilares medem a vibração do tráfego e do vento; dela saem as frequências e a rigidez.": "Динамическое испытание (NBR 15307): без специальной нагрузки акселерометры в третях пролётов и на оголовках опор измеряют вибрацию от движения и ветра; по ней определяют частоты и жёсткость."
 }

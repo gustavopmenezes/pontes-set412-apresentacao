@@ -23,6 +23,7 @@ transition: fade
 selectable: true
 drawings:
   enabled: false
+presenter: dev
 record: false
 download: false
 fonts:
@@ -612,8 +613,6 @@ quem: Gustavo
 ---
 
 <div class="links">
-  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/BRIEFING.pdf" target="_blank" rel="noopener"><span class="ic">📋</span><b>Briefing</b><em>une page : qui dit quoi et les questions probables</em></a>
-  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/apresentacao-final-COM-NOTAS.pdf" target="_blank" rel="noopener"><span class="ic">🗣️</span><b>Textes oraux</b><em>les diapositives avec les notes de chacun</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/entrega4-rev3-pacote.pdf" target="_blank" rel="noopener"><span class="ic">📘</span><b>Rapport final</b><em>dossier du Rendu 4 corrigé, avec les Rendus 1 à 3</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Detalhamento.pdf" target="_blank" rel="noopener"><span class="ic">📐</span><b>Plan de ferraillage (A1)</b><em>ferraillage de la poutre principale</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Forma.pdf" target="_blank" rel="noopener"><span class="ic">📏</span><b>Plan de coffrage (A2)</b><em>coffrage de la poutre principale</em></a>

@@ -337,8 +337,6 @@
  "Preço unit.": "Precio unit.",
  "Protendida:": "Pretensada:",
  "Prova de carga": "Prueba de carga",
- "Prova dinâmica: os treminhões atravessam a ponte nos dois sentidos.": "Prueba dinámica: los camiones cañeros cruzan el puente en los dos sentidos.",
- "Prova estática: treminhões de cana carregados nos dois tabuleiros, do meio do vão aos apoios; relógios comparadores medem a flecha.": "Prueba estática: camiones cañeros cargados sobre los dos tableros, del centro del vano a los apoyos; los comparadores miden la flecha.",
  "Pré-lajes e capa de concreto": "Prelosas y hormigón in situ",
  "Pré-moldada:": "Prefabricada:",
  "Quantidade": "Cantidad",
@@ -595,5 +593,8 @@
  ", com as hipóteses adotadas pelo grupo: 1 fôrma metálica e 1 longarina por dia útil, com cura acelerada, dão as 48 vigas em cerca de 10 semanas; a treliça de 48 m lança 2 a 4 vigas de 437 kN por dia. Total: cerca de 22 semanas, 5 meses. Poderia ser acelerado com 2 fôrmas e uma 2ª treliça a partir de E2.": ", con las hipótesis adoptadas por el grupo: 1 encofrado metálico y 1 viga principal por día hábil, con curado acelerado, dan las 48 vigas en unas 10 semanas; la viga lanzadora de 48 m coloca 2 a 4 vigas de 437 kN por día. Total: unas 22 semanas, 5 meses. Podría acelerarse con 2 encofrados y una 2.ª viga lanzadora desde E2.",
  "abrindo…": "abriendo…",
  "Apresentador": "Presentador",
- "Slides": "Diapositivas"
+ "Slides": "Diapositivas",
+ "Prova estática (NBR 9607:2023): basculantes com brita, pesados antes, somam 0,70 da carga móvel e entram em 4 etapas de até 25%; cada etapa espera os relógios estabilizarem.": "Prueba estática (NBR 9607:2023): volquetes con grava, pesados antes, suman 0,70 de la carga móvil y entran en 4 etapas de hasta el 25%; cada etapa espera a que los comparadores se estabilicen.",
+ "Carga máxima mantida por 10 min; descarga em 2 etapas e, 5 min depois, a flecha residual, que deve ficar em até 5% da medida.": "Carga máxima mantenida 10 min; descarga en 2 etapas y, 5 min después, la flecha residual, que debe quedar en hasta el 5% de la medida.",
+ "Prova dinâmica (NBR 15307): sem carga especial, acelerômetros no terço de cada vão e no topo dos pilares medem a vibração do tráfego e do vento; dela saem as frequências e a rigidez.": "Prueba dinámica (NBR 15307): sin carga especial, acelerómetros en el tercio de cada vano y en la cabeza de las pilas miden la vibración del tráfico y del viento; de ella salen las frecuencias y la rigidez."
 }

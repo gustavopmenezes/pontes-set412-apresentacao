@@ -3,7 +3,7 @@
 // ao lado, as 9 etapas da sequência construtiva da Entrega 1 (item 4.7, p. 16 do pacote), com a etapa em curso
 // destacada e um mini-cronograma (prazos ESTIMADOS pelo grupo; o projeto não tem cronograma).
 // O aparelho de apoio aparece ampliado enquanto as vigas do tramo 2 são lançadas, ligado ao lugar dele sobre P1.
-// No fim do laço, a prova de carga (caminhões no meio do vão, relógios comparadores, depois a travessia).
+// No fim do laço, a prova de carga (NBR 9607: basculantes em 4 etapas de carga e 2 de descarga, relógios, depois a travessia).
 // No PDF: quatro quadros da montagem em 2 × 2 e os 9 cartões.
 import { computed, ref } from 'vue'
 import { useNav, useSlideContext } from '@slidev/client'
@@ -33,6 +33,8 @@ const etapa3d = ref(0)
 const ativo = computed(() => (etapa3d.value <= 0 ? -1 : Math.min(8, etapa3d.value - 1 + (etapa3d.value >= 9 ? 1 : 0))))
 const marca = ref<{ x: number, y: number } | null>(null)
 const fase = ref('')
+const tipoFase = computed(() => fase.value.split(':')[0])
+const etapaFase = computed(() => fase.value.split(':')[1] ?? '')
 const hex = (c: number) => `#${c.toString(16).padStart(6, '0')}`
 </script>
 
@@ -54,8 +56,11 @@ const hex = (c: number) => `#${c.toString(16).padStart(6, '0')}`
             </div>
           </Transition>
           <Transition name="neo">
-            <div v-if="fase" :key="fase" class="prova">
-              {{ fase === 'estatica' ? 'Prova estática: treminhões de cana carregados nos dois tabuleiros, do meio do vão aos apoios; relógios comparadores medem a flecha.' : 'Prova dinâmica: os treminhões atravessam a ponte nos dois sentidos.' }}
+            <div v-if="fase" :key="tipoFase" class="prova">
+              <b v-if="etapaFase" class="etapa">{{ tipoFase === 'carga' ? `${etapaFase}/4` : `${etapaFase}/2` }}</b>
+              <span v-if="tipoFase === 'carga'">Prova estática (NBR 9607:2023): basculantes com brita, pesados antes, somam 0,70 da carga móvel e entram em 4 etapas de até 25%; cada etapa espera os relógios estabilizarem.</span>
+              <span v-else-if="tipoFase === 'descarga'">Carga máxima mantida por 10 min; descarga em 2 etapas e, 5 min depois, a flecha residual, que deve ficar em até 5% da medida.</span>
+              <span v-else>Prova dinâmica (NBR 15307): sem carga especial, acelerômetros no terço de cada vão e no topo dos pilares medem a vibração do tráfego e do vento; dela saem as frequências e a rigidez.</span>
             </div>
           </Transition>
         </template>
@@ -94,7 +99,8 @@ const hex = (c: number) => `#${c.toString(16).padStart(6, '0')}`
 .neo { position: absolute; right: 0; top: 0; width: 38%; background: rgba(255, 255, 255, 0.94); box-shadow: 0 0 0 1.5px #b4452f; padding: 4px 6px; }
 .neo img { display: block; width: 100%; }
 .neo p { margin: 2px 0 0; font-size: 18px; line-height: 1.2; color: #1f2a37; }
-.prova { position: absolute; left: 0; top: 0; max-width: 62%; font-size: 18px; line-height: 1.25; color: #fff; background: #1f2a37; padding: 4px 8px; }
+.prova .etapa { display: inline-block; margin-right: 6px; padding: 0 6px; background: #d9a066; color: #1f2a37; }
+.prova { position: absolute; left: 0; top: 0; max-width: 100%; font-size: 17px; line-height: 1.25; color: #fff; background: #1f2a37; padding: 4px 8px; }
 .neo-enter-active, .neo-leave-active { transition: opacity 0.4s ease; }
 .neo-enter-from, .neo-leave-to { opacity: 0; }
 .quadros { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 6px; height: 100%; padding-bottom: 50px; box-sizing: border-box; }

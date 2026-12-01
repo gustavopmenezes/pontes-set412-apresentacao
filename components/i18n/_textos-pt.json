@@ -339,8 +339,6 @@
  "Preço unit.",
  "Protendida:",
  "Prova de carga",
- "Prova dinâmica: os treminhões atravessam a ponte nos dois sentidos.",
- "Prova estática: treminhões de cana carregados nos dois tabuleiros, do meio do vão aos apoios; relógios comparadores medem a flecha.",
  "Pré-lajes e capa de concreto",
  "Pré-moldada:",
  "Quantidade",
@@ -595,5 +593,8 @@
  "−R$ 117 mil (−8,1%)",
  "−R$ 200 mil (−13,8%)",
  "−R$ 39 mil (−1,7%)",
- "−R$ 47 mil (−3,2%)"
+ "−R$ 47 mil (−3,2%)",
+ "Prova estática (NBR 9607:2023): basculantes com brita, pesados antes, somam 0,70 da carga móvel e entram em 4 etapas de até 25%; cada etapa espera os relógios estabilizarem.",
+ "Carga máxima mantida por 10 min; descarga em 2 etapas e, 5 min depois, a flecha residual, que deve ficar em até 5% da medida.",
+ "Prova dinâmica (NBR 15307): sem carga especial, acelerômetros no terço de cada vão e no topo dos pilares medem a vibração do tráfego e do vento; dela saem as frequências e a rigidez."
 ]
