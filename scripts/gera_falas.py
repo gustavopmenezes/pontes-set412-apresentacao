@@ -45,9 +45,7 @@ def main():
 <p>{texto}</p></div></div>''')
     plano = markdown.markdown(PLANO_B.format(t15=soma(1, 5), t611=soma(6, 11), t1216=soma(12, 16), t17=soma(1, 7), t816=soma(8, 16), t116=soma(1, 16)),
                               extensions=["tables"])
-    respostas = markdown.markdown((RAIZ / "RESPOSTAS-01-12.md").read_text(encoding="utf8") + "
-
-" + (RAIZ / "PERGUNTAS-MARCUS-EXTRA.md").read_text(encoding="utf8"))
+    respostas = markdown.markdown((RAIZ / "RESPOSTAS-01-12.md").read_text(encoding="utf8") + "\n\n" + (RAIZ / "PERGUNTAS-MARCUS-EXTRA.md").read_text(encoding="utf8"))
     css = """
 @page { size: A4; margin: 9mm 11mm; }
 body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14pt; line-height: 1.3; color: #111; }
