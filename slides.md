@@ -94,7 +94,10 @@ mostrar: "de passagem: o corte de lado e a seção, com os quatro números da co
     <div class="n"><div class="v">3 transversinas</div><div class="r">por tramo: nos apoios e no meio do vão</div></div>
     <div class="n"><div class="v">juntas em E1, P2, E2</div><div class="r">laje contínua sobre P1 e P3; vigas biapoiadas</div></div>
   </div>
-  <div class="fig"><img src="/img/s3-secao.png" alt="Corte transversal de um tabuleiro no meio do vão"></div>
+  <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: center; min-height: 0;">
+    <div class="fig"><img src="/img/s3-secao.png" alt="Corte transversal de um tabuleiro no meio do vão"></div>
+    <div class="fig"><img src="/img/fig05_planta.png" alt="Planta da ponte: E1, P1, P2, P3 e E2, juntas em E1, P2 e E2, laje contínua sobre P1 e P3"></div>
+  </div>
 </div>
 
 <!--
