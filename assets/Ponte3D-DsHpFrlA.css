@@ -1,0 +1,66 @@
+
+.ponte3d[data-v-846f5eaa] { position: relative; width: 100%; height: 100%; min-height: 0; overflow: hidden;
+}
+.ponte3d canvas[data-v-846f5eaa] { display: block; width: 100%; height: 100%;
+}
+.estatica[data-v-846f5eaa] { display: flex; gap: 10px; width: 100%; height: 100%;
+}
+.estatica img[data-v-846f5eaa] { display: block; flex: 1 1 0; min-width: 0; height: 100%; object-fit: contain;
+}
+.modo-vistas .estatica .img-0[data-v-846f5eaa] { flex: 0.82 1 0;
+}
+.modo-vistas .estatica .img-1[data-v-846f5eaa] { flex: 1.18 1 0;
+}
+.cotas[data-v-846f5eaa] { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;
+}
+.cotas line[data-v-846f5eaa] { stroke: #1f2a37; stroke-width: 1.2;
+}
+.cotas line.eixo[data-v-846f5eaa] { stroke-width: 1.5; stroke-dasharray: 15 5 2.5 5;
+}
+.cotas line.tracejada[data-v-846f5eaa] { stroke-width: 1.5; stroke-dasharray: 9 6;
+}
+.cotas line.cheio[data-v-846f5eaa] { stroke-width: 1.5;
+}
+.cotas line.agua[data-v-846f5eaa] { stroke: #235f96;
+}
+.rot[data-v-846f5eaa] {
+  position: absolute; transform: translate(-50%, -50%); pointer-events: none; white-space: nowrap;
+  font-size: 18px; line-height: 1; font-weight: 600; color: #1f2a37;
+  text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff, 0 0 2px #fff;
+}
+.rot.esq[data-v-846f5eaa] { transform: translate(6px, -50%);
+}
+.rot.dir[data-v-846f5eaa] { transform: translate(calc(-100% - 6px), -50%);
+}
+.rot.agua[data-v-846f5eaa] { color: #235f96;
+}
+.rot.forte[data-v-846f5eaa] { font-weight: 700;
+}
+.etapa[data-v-846f5eaa] {
+  position: absolute; left: 0; bottom: 0; padding: 3px 9px 3px 0;
+  font-size: 18px; line-height: 1.15; font-weight: 600; color: #1f2a37; background: rgba(255, 255, 255, 0.85);
+}
+.carga[data-v-846f5eaa] {
+  position: absolute; left: 0; top: 0; padding: 3px 9px; font-size: 18px; line-height: 1.2; font-weight: 700;
+  color: #fff; background: #1f2a37; border-radius: 2px; animation: entraCarga-846f5eaa 0.45s ease both;
+}
+@keyframes entraCarga-846f5eaa {
+from { opacity: 0; transform: translateY(-6px);
+}
+to { opacity: 1; transform: none;
+}
+}
+.chamadas[data-v-846f5eaa] { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible;
+}
+.chamadas path[data-v-846f5eaa] { fill: none; stroke: #1f2a37; stroke-width: 1.4;
+}
+.chamadas .seta[data-v-846f5eaa] { fill: #1f2a37; stroke: none;
+}
+.chamada[data-v-846f5eaa] {
+  position: absolute; pointer-events: none; white-space: nowrap; height: 28px; line-height: 28px; padding: 0 9px;
+  font-size: 18px; font-weight: 600; color: #fff; background: #1f2a37; border-radius: 2px;
+}
+.dica[data-v-846f5eaa] {
+  position: absolute; transform: translate(12px, -130%); pointer-events: none; white-space: nowrap;
+  font-size: 18px; line-height: 1.2; padding: 3px 9px; color: #fff; background: #1f2a37; border-radius: 2px;
+}
