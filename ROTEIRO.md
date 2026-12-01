@@ -23,14 +23,14 @@ Este arquivo é gerado por `scripts/gera_roteiro.py` a partir das notas do apres
 | 13 | 7 · Taxas de consumo e custo (estimativa) | Gustavo | 0:26 | 5:26 | 59 | 0:25 |
 | 14 | 8 · Análise crítica (1 de 2) | Gustavo | 0:30 | 5:56 | 66 | 0:28 |
 | 15 | 8 · Análise crítica (2 de 2) | Gustavo | 0:26 | 6:22 | 54 | 0:23 |
-| 16 | 7 · Custo da obra (estimativa) | Gustavo | 0:22 | 6:44 | 57 | 0:24 |
-| | **Total** | | **6:44** | | | **6:51** |
+| 16 | 7 · Custo da obra (estimativa) | Gustavo | 0:22 | 6:44 | 62 | 0:27 |
+| | **Total** | | **6:44** | | | **6:53** |
 
 | Quem | Slides | Tempo previsto | Estimativa pela fala |
 |---|---|---|---|
 | Fabio | 1 a 5 | 2:06 | 2:05 |
 | João Victor | 6 a 11 | 2:28 | 2:33 |
-| Gustavo | 12 a 16 | 2:10 | 2:12 |
+| Gustavo | 12 a 16 | 2:10 | 2:15 |
 
 O limite do professor é de 7:00. A fala foi planejada para ocupar quase todo o tempo, com 0:16 de folga para as duas trocas de quem fala. A estimativa conta 140 palavras por minuto, com cada número contado pelo que se fala em voz alta.
 
@@ -256,11 +256,11 @@ São duas conclusões. Na concepção, o adotado é o ponto viável mais barato.
 
 **Na tela:** Quanto custa a ponte
 
-**Apontar:** a tabela calculado e estimado; à direita, o total com BDI e por m²; embaixo, a frase
+**Apontar:** a tabela calculado e estimado; embaixo, em destaque, o total com BDI; logo abaixo, a frase
 
 **Fala:**
 
-Somando as longarinas calculadas e o resto estimado, a ponte custa de 5,0 a 6,2 milhões com o BDI do DNIT, entre 1,8 e 2,2 mil reais por metro quadrado. Para dar escala: é o capital para duas a três famílias viverem de renda no padrão do DIEESE. Obrigado.
+Somando as longarinas calculadas e o resto estimado, a ponte custa de 5 a 6 milhões de reais com o BDI do DNIT, entre 1,8 e 2,2 mil reais por metro quadrado, em cerca de 5 meses de obra. Para dar escala: é o capital para duas a três famílias viverem de renda no padrão do DIEESE. Obrigado.
 
 **Deixa:** fim da apresentação. Depois do "obrigado", avance uma vez: o slide de encerramento fica aberto durante os 3 minutos de perguntas. Os slides seguintes são o Apêndice, e quem responde é quem apresentou o assunto.
 

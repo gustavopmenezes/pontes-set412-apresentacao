@@ -67,7 +67,7 @@ const hex = (c: number) => `#${c.toString(16).padStart(6, '0')}`
           <div><i :style="{ background: hex(COR_LOCAL) }" />moldado no local</div>
         </div>
       </div>
-      <p class="hip"><b>Prazos estimados</b>, com as hipóteses adotadas pelo grupo: 1 fôrma metálica e 1 longarina por dia útil, com cura acelerada, dão as 48 vigas em cerca de 10 semanas; a treliça de 48 m lança 2 a 4 vigas de 437 kN por dia. Total: cerca de 22 semanas, 5 meses.</p>
+      <p class="hip"><b>Prazos estimados</b>, com as hipóteses adotadas pelo grupo: 1 fôrma metálica e 1 longarina por dia útil, com cura acelerada, dão as 48 vigas em cerca de 10 semanas; a treliça de 48 m lança 2 a 4 vigas de 437 kN por dia. Total: cerca de 22 semanas, 5 meses. Poderia ser acelerado com 2 fôrmas e uma 2ª treliça a partir de E2.</p>
     </div>
     <div class="dir">
       <ol class="cartoes">

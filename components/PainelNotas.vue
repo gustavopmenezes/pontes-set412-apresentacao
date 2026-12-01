@@ -5,10 +5,17 @@
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useNav } from '@slidev/client'
 import pt from './explicacoes/pt.json'
+import en from './explicacoes/en.json'
+import es from './explicacoes/es.json'
+import fr from './explicacoes/fr.json'
+import ru from './explicacoes/ru.json'
+import { lingua, tr } from './i18n'
+
+const TEXTOS: Record<string, Record<string, string>> = { pt, en, es, fr, ru }
 
 const props = withDefaults(defineProps<{ textos?: Record<string, string>, rotulos?: { botao: string, assunto: string, fala: string, fechar: string } }>(), {
   textos: undefined,
-  rotulos: () => ({ botao: 'Notas', assunto: 'O que este slide mostra', fala: 'Fala do apresentador', fechar: 'Fechar' }),
+  rotulos: () => ({ botao: tr('Notas'), assunto: tr('O que este slide mostra'), fala: tr('Fala do apresentador'), fechar: tr('Fechar') }),
 })
 const { currentSlideRoute, isPrintMode, isPresenter } = useNav()
 const aberto = ref(false)
@@ -21,7 +28,7 @@ const titulo = computed(() => {
   return String(fm.titulo || fm.title || info.value?.title || '')
 })
 const explicacao = computed(() => {
-  const t = (props.textos ?? (pt as Record<string, string>))[titulo.value] || ''
+  const t = (props.textos ?? TEXTOS[lingua()] ?? pt)[titulo.value] || ''
   return t.split(/\n\n+/).filter(Boolean)
 })
 const fala = computed(() => String(info.value?.noteHTML || ''))

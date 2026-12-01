@@ -377,3 +377,12 @@ p.fx { font-size: 19px; }
 .regua-trilho .tick { position: absolute; bottom: -24px; transform: translateX(-50%); font-size: 18px; color: #6b7280; }
 .faixa-leg { font-size: 18px; color: #6b7280; margin-top: 2px; }
 .regua .mini { margin-top: 4px !important; }
+
+/* custo da ponte: o total com BDI em faixa larga, embaixo */
+.tab.custo-ponte td, .tab.custo-ponte th { padding-top: 5px; padding-bottom: 5px; }
+.total-ponte { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px; background: #1f2a37; color: #fff; padding: 12px 18px; }
+.total-ponte .centro { text-align: center; }
+.total-ponte .centro .v { white-space: nowrap; font-size: 40px; font-weight: 700; line-height: 1.05; color: #fff; }
+.total-ponte .centro .r { font-size: 18px; color: #d6dbe2; }
+.total-ponte .lado { display: flex; flex-direction: column; font-size: 18px; color: #d6dbe2; }
+.total-ponte .lado b { font-size: 21px; color: #fff; white-space: nowrap; }

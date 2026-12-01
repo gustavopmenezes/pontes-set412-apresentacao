@@ -3,6 +3,7 @@ import { onBeforeUnmount, onMounted } from 'vue'
 import { useNav } from '@slidev/client'
 import Ensaio from './components/Ensaio.vue'
 import PainelNotas from './components/PainelNotas.vue'
+import Linguas from './components/Linguas.vue'
 import { LEVE, alternaLeve } from './components/leve'
 
 const { isPresenter, isPrintMode } = useNav()
@@ -17,6 +18,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', tecla))
 <template>
   <Ensaio v-if="isPresenter && !isPrintMode" />
   <PainelNotas />
+  <Linguas />
   <div v-if="LEVE && !isPrintMode" class="aviso-leve">modo leve</div>
 </template>
 

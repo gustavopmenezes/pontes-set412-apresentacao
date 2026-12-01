@@ -85,12 +85,12 @@ tempo: 8
 mostrar: "de passagem: o corte de lado e a seção, com os quatro números da concepção"
 ---
 
-<div class="g s3" style="grid-template-columns: 590px minmax(0,1fr); grid-template-rows: minmax(0,1fr) minmax(0,1fr); gap: 6px 18px;">
+<div class="g s3" style="grid-template-columns: 540px minmax(0,1fr); grid-template-rows: minmax(0,1fr) minmax(0,1fr); gap: 6px 18px;">
   <div class="fig"><img src="/img/s3-longitudinal.png" alt="Vista de lado da ponte sobre o Perfil 4, com os vãos e as juntas"></div>
   <div class="nums" style="grid-row: 1 / span 2; grid-column: 2; grid-template-columns: 1fr; align-content: space-between; gap: 7px;">
-    <div class="n"><div class="v">4 × 23 = 92 m</div><div class="r">pilares em terreno seco no nível normal; um só comprimento de viga</div></div>
-    <div class="n"><div class="v">1,95 m de altura</div><div class="r">L/h = 11,8, na faixa de 10 a 15 da Aula 1 para concreto armado</div></div>
-    <div class="n"><div class="v">6 a cada 2,83 m</div><div class="r">vigas I pré-moldadas sob a laje de 25 cm</div></div>
+    <div class="n"><div class="v">4 × 23 = 92 m</div><div class="r">pilares no seco, uma só viga; em viga, pois laje maciça só vai a 20 m (Leonhardt, p. 72)</div></div>
+    <div class="n"><div class="v">1,95 m de altura</div><div class="r">L/h = 11,8: faixa de 10 a 15 (Aula 1; apostila, Tabela 4.2)</div></div>
+    <div class="n"><div class="v">6 a cada 2,83 m</div><div class="r">alma de 20 cm; Leonhardt: 2 a 3,5 m e alma de 16 a 20 cm (apud El Debs e Takeya, p. 79)</div></div>
     <div class="n"><div class="v">3 transversinas</div><div class="r">por tramo: nos apoios e no meio do vão</div></div>
     <div class="n"><div class="v">juntas em E1, P2, E2</div><div class="r">laje contínua sobre P1 e P3; vigas biapoiadas</div></div>
   </div>
@@ -554,26 +554,26 @@ olho: 7 · Custo da obra (estimativa)
 title: Quanto custa a ponte
 quem: Gustavo
 tempo: 22
-mostrar: "a tabela calculado e estimado; à direita, o total com BDI e por m²; embaixo, a frase"
+mostrar: "a tabela calculado e estimado; embaixo, em destaque, o total com BDI; logo abaixo, a frase"
 ---
 
-<div class="g" style="grid-template-columns: minmax(0,1fr) 300px; gap: 22px; align-content: space-between;">
-  <table class="tab">
+<div class="g" style="grid-template-rows: auto auto auto auto; align-content: space-between; gap: 8px;">
+  <table class="tab custo-ponte">
     <thead><tr><th>Parcela, dois tabuleiros de 92 m</th><th>Origem</th><th class="d">Custo direto</th></tr></thead>
     <tbody>
-      <tr class="gov"><td>48 longarinas de R$ 48 mil</td><td>calculado</td><td class="d">R$ 2,30 milhões</td></tr>
+      <tr><td>48 longarinas de R$ 48 mil</td><td>calculado</td><td class="d">R$ 2,30 milhões</td></tr>
       <tr><td>Laje e transversinas</td><td>estimado</td><td class="d">R$ 0,73 milhão</td></tr>
       <tr><td>Montagem: lançamento e aparelhos</td><td>estimado</td><td class="d">R$ 0,44 milhão</td></tr>
       <tr><td>Infraestrutura</td><td>estimado</td><td class="d">R$ 0,39 a 1,27 milhão</td></tr>
-      <tr class="gov"><td>Ponte, custo direto</td><td></td><td class="d">R$ 3,9 a 4,7 milhões</td></tr>
     </tbody>
   </table>
-  <div class="nums" style="grid-template-columns: 1fr; gap: 10px; align-content: space-between;">
-    <div class="n"><div class="v">R$ 5,0 a 6,2 <small>milhões</small></div><div class="r">com BDI de 30% (DNIT); com 21% (TCU), R$ 4,7 a 5,7 milhões</div></div>
-    <div class="n"><div class="v">R$ 1,8 a 2,2 mil</div><div class="r">por m² de tabuleiro, com BDI</div></div>
+  <div class="total-ponte">
+    <div class="lado"><b>R$ 3,9 a 4,7 milhões</b><span>custo direto</span></div>
+    <div class="centro"><div class="v">R$ 5 a 6 milhões · ≈ 5 meses</div><div class="r">a ponte com BDI de 30% (DNIT), R$ 5,0 a 6,2 milhões; prazo estimado de 22 semanas</div></div>
+    <div class="lado"><b>R$ 1,8 a 2,2 mil</b><span>por m² de tabuleiro, com BDI</span></div>
   </div>
-  <div class="frase grande" style="grid-column: 1 / span 2;">R$ 5 a 6 milhões é o capital para 2 a 3 famílias de 4 pessoas viverem de renda no padrão do DIEESE.</div>
-  <p class="mini" style="grid-column: 1 / span 2;">Salário mínimo necessário (DIEESE, maio de 2026): R$ 8,0 mil por mês, R$ 96 mil por ano; com retirada real de 4% ao ano, cerca de R$ 2,4 milhões por família. Estimados: volumes da Entrega 1 e preços SINAPI e SICRO, como no estudo paramétrico.</p>
+  <div class="frase grande">É o capital para 2 a 3 famílias de 4 pessoas viverem de renda no padrão do DIEESE.</div>
+  <p class="mini">Com o BDI de 21% (TCU), R$ 4,7 a 5,7 milhões. Salário mínimo necessário (DIEESE, maio de 2026): R$ 8,0 mil por mês, R$ 96 mil por ano; com retirada real de 4% ao ano, cerca de R$ 2,4 milhões por família. Estimados: volumes da Entrega 1 e preços SINAPI e SICRO, como no estudo paramétrico.</p>
 </div>
 
 <!--
@@ -581,7 +581,7 @@ mostrar: "a tabela calculado e estimado; à direita, o total com BDI e por m²; 
 
 **Quem fala: Gustavo** · tempo 0:22 · acumulado 6:44
 
-Somando as longarinas calculadas e o resto estimado, a ponte custa de 5,0 a 6,2 milhões com o BDI do DNIT, entre 1,8 e 2,2 mil reais por metro quadrado. Para dar escala: é o capital para duas a três famílias viverem de renda no padrão do DIEESE. Obrigado.
+Somando as longarinas calculadas e o resto estimado, a ponte custa de 5 a 6 milhões de reais com o BDI do DNIT, entre 1,8 e 2,2 mil reais por metro quadrado, em cerca de 5 meses de obra. Para dar escala: é o capital para duas a três famílias viverem de renda no padrão do DIEESE. Obrigado.
 
 **Deixa:** fim da apresentação. Depois do "obrigado", avance uma vez: o slide de encerramento fica aberto durante os 3 minutos de perguntas. Os slides seguintes são o Apêndice, e quem responde é quem apresentou o assunto.
 -->
