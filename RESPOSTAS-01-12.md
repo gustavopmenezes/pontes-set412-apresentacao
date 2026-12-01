@@ -30,3 +30,17 @@
 - *Teto teórico:* aço exatamente igual ao necessário em cada seção, sem bitolas nem espaçamentos comerciais. É um limite, não uma solução construível. −10,6%.
 
 **Slide 16 · percentuais.** Do custo direto: longarinas 49 a 60%, laje e transversinas 15 a 19%, montagem 9 a 11%, infraestrutura 10 a 27%. O intervalo vem da infraestrutura estimada, de R$ 0,39 a 1,27 milhão.
+
+**Slide 14 · por que o canto "vão maior e viga mais baixa" parece mais barato.** O gráfico está certo. De 15,3 para 23 m, as longarinas sobem R$ 154/m², mas a infraestrutura cai 325 e a montagem 79. Com h 1,50 em 23 m seria R$ 1.626/m² (−2%: menos concreto e fôrma, um pouco mais de aço), mas não passa: pede 22 Ø 25 e cabem 18. O ótimo fica na fronteira: a menor altura que passa no maior vão com pilares no seco.
+
+**Por que seção I, e que mudança na seção melhoraria.** A I põe o material onde trabalha: a mesa de cima apoia a pré-laje e trabalha junto com a laje; o talão abriga as 18 Ø 25; a alma de 20 cm deixa a peça leve para içar (437 kN) e cabe numa fôrma metálica reaproveitada. O estudo testou: talão de 60 × 30 com 4 camadas e h 1,50 (−3,2% na superestrutura, mas pede estribo Ø 12,5); transversina de 30 × 170 (−1,5%); alma de 25 cm e talão de 80 cm não reduzem o custo.
+
+**Perguntas difíceis de armadura, estribo e fadiga (conceito).**
+- *Por que a fadiga governa o estribo, e não o ELU?* No modelo de fadiga da Aula 8 a parcela do concreto cai à metade e o limite de variação de tensão do estribo Ø 10 é 85 MPa. Em P2, com a armadura do ELU, daria 108,2 MPa; subimos de 11,69 para 14,89 cm²/m (Ø 10 c/10), e ficou 84,2 de 85.
+- *Por que o limite do estribo (85 MPa) é menor que o da barra reta (175 MPa)?* A dobra concentra tensão e reduz a resistência à fadiga da barra dobrada.
+- *Alargar a alma resolve a fadiga do estribo?* Não: a variação de tensão vem da diferença entre os extremos de V; a parcela do concreto sai da conta enquanto o menor |V| (507 kN em P2) for maior que ela (221 kN). O que reduz o estribo junto de P2 é CIA de 1,0 ou mais altura útil.
+- *Por que 10 barras retas no apoio, sem gancho?* O gancho não reduz a ancoragem porque o cobrimento lateral (4,0 cm) é menor que 3 Ø (7,5 cm). Com 10 barras a ancoragem reta pede 33,0 cm e há 35.
+- *Decalagem do diagrama?* Coberta: em x = 7,20 m, 76,36 cm² pedidos para 78,54 existentes.
+- *Emendas por traspasse?* 125 cm (1,8 × 68,84 + 1,0), com 36% das barras emendadas na mesma seção, abaixo de 50%.
+- *Por que o estribo da alma é aberto, em J?* As duas barras em J deixam a pré-laje assentar; as pontas entram 17,5 cm na laje e fazem a ligação mesa-alma (biela 1,87 de 6,48 MPa).
+- *Fissuração?* 0,146 mm para 0,3 mm no vão; 0,057 mm na pele.
