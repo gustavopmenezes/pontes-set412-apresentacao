@@ -194,6 +194,26 @@ export function criaCena(): Cena {
     l.computeLineDistances()
     cena.add(l)
     fimLambda.push({ lam, pos: pts[0] })
+    // em cada ponto da linha, uma vertical tracejada até a superfície (custo interpolado na altura), para ler o custo ali
+    const custoEm = (i: number, h: number) => {
+      const t = (h - H0) / DH, j0 = Math.floor(t), j1 = Math.min(NJ - 1, j0 + 1), f = t - j0
+      const c0 = D.celulas.find(c => c.i === i && c.j === j0)?.custo, c1 = D.celulas.find(c => c.i === i && c.j === j1)?.custo
+      return c0 != null && c1 != null ? c0 + (c1 - c0) * f : null
+    }
+    D.vaos.forEach((v, i) => {
+      const h = v / lam
+      if (h < H0 - 1e-6 || h > HMAX + 1e-6) return
+      const c = custoEm(i, h)
+      if (c == null) return
+      const topo = new THREE.Vector3(px(i), py(c), zh(h))
+      const gv = guarda(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(px(i), 0.015, zh(h)), topo]))
+      const lv = new THREE.Line(gv, guarda(new THREE.LineDashedMaterial({ color: '#c0392b', dashSize: 0.08, gapSize: 0.06 })))
+      lv.computeLineDistances()
+      cena.add(lv)
+      const bola = new THREE.Mesh(guarda(new THREE.SphereGeometry(0.06, 16, 12)), guarda(new THREE.MeshBasicMaterial({ color: '#c0392b' })))
+      bola.position.copy(topo)
+      cena.add(bola)
+    })
   }
   // rótulos (desenhados em HTML por cima, a 18 px lógicos)
   const rotulos: Rotulo[] = []
