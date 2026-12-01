@@ -1,0 +1,50 @@
+
+.superficie[data-v-a53cd6e8] { position: relative; width: 100%; height: 100%; min-height: 0; overflow: hidden; background: #fff;
+}
+.superficie canvas[data-v-a53cd6e8] { display: block; width: 100%; height: 100%; cursor: grab;
+}
+.superficie canvas[data-v-a53cd6e8]:active { cursor: grabbing;
+}
+.estatica[data-v-a53cd6e8] { display: block; width: 100%; height: 100%; object-fit: contain;
+}
+.rot[data-v-a53cd6e8] {
+  position: absolute; transform: translate(-50%, -50%); pointer-events: none; white-space: nowrap;
+  font-size: 18px; line-height: 1; color: #1f2a37;
+  text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 2px #fff;
+}
+.rot.titulo[data-v-a53cd6e8] { font-weight: 600;
+}
+.rot.esq[data-v-a53cd6e8] { transform: translate(0, -50%);
+}
+.rot.dir[data-v-a53cd6e8] { transform: translate(-100%, -50%);
+}
+.chamada-linha[data-v-a53cd6e8] { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible;
+}
+.chamada-linha polyline[data-v-a53cd6e8] { fill: none; stroke: #1f2a37; stroke-width: 1.5;
+}
+.chamada-linha circle[data-v-a53cd6e8] { fill: #1f2a37; stroke: #fff; stroke-width: 2;
+}
+.chamada[data-v-a53cd6e8], .legenda[data-v-a53cd6e8] { animation: entra-a53cd6e8 0.5s ease-out both;
+}
+.chamada[data-v-a53cd6e8] {
+  position: absolute; right: 6px; top: 6px; pointer-events: none; white-space: nowrap;
+  font-size: 18px; line-height: 1.2; padding: 3px 9px; color: #fff; background: #1f2a37; border-radius: 2px;
+}
+.legenda[data-v-a53cd6e8] {
+  position: absolute; left: 6px; top: 6px; pointer-events: none; font-size: 18px; line-height: 1.25; color: #1f2a37;
+  background: rgba(255, 255, 255, 0.88); padding: 2px 4px;
+}
+.legenda i[data-v-a53cd6e8] { display: inline-block; width: 16px; height: 13px; margin-right: 6px; vertical-align: -1px; border: 1px solid #6b7280;
+}
+.legenda i.viavel[data-v-a53cd6e8] { background: linear-gradient(90deg, #4a6680, #dbe3ea);
+}
+.legenda i.gabarito[data-v-a53cd6e8] { background: #cbc3b2;
+}
+.legenda i.nao[data-v-a53cd6e8] { background: repeating-linear-gradient(135deg, #fff 0 3px, #8e949b 3px 4.5px);
+}
+@keyframes entra-a53cd6e8 {
+from { opacity: 0; transform: translateY(-6px);
+}
+to { opacity: 1; transform: none;
+}
+}

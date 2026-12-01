@@ -1,0 +1,75 @@
+
+.slidev-slide-container[data-v-076880be] {
+  position:relative;width:100%;height:100%;overflow:hidden;
+}
+.slidev-slide-content[data-v-076880be] {
+  --slidev-slide-container-scale: var(--slidev-slide-scale);
+  transform: translate(-50%, -50%) scale(var(--slidev-slide-scale));
+  position:absolute;left:50%;top:50%;overflow:hidden;--un-bg-opacity:1;background-color:rgb(255 255 255 / var(--un-bg-opacity));
+}.dark .slidev-slide-content[data-v-076880be]{--un-bg-opacity:1;background-color:rgb(18 18 18 / var(--un-bg-opacity));}
+
+.ensaio[data-v-b623bf68] {
+  position: fixed;
+  top: 3.5rem;
+  right: 0.75rem;
+  z-index: 100;
+  display: grid;
+  justify-items: end;
+  color: #172637;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+.ensaio button[data-v-b623bf68] {
+  border: 1px solid #a8b9c2;
+  border-radius: 6px;
+  padding: 0.3rem 0.6rem;
+  background: #fafcfd;
+  color: #152f46;
+  cursor: pointer;
+}
+.ensaio button[data-v-b623bf68]:hover,
+.ensaio button[data-v-b623bf68]:focus-visible { background: #d5ecf6;
+}
+.ensaio .ensaio-aba[data-v-b623bf68] {
+  border-color: #184869;
+  background: #184869;
+  color: #fff;
+  font-weight: 650;
+}
+.ensaio-painel[data-v-b623bf68] {
+  display: grid;
+  gap: 0.65rem;
+  justify-items: start;
+  width: min(420px, calc(100vw - 1.5rem));
+  max-height: calc(100dvh - 7rem);
+  overflow: auto;
+  margin-top: 0.35rem;
+  border: 1px solid #a8b9c2;
+  border-radius: 8px;
+  padding: 0.85rem;
+  background: #f6fbfd;
+  box-shadow: 0 6px 20px #10293a30;
+}
+.ensaio-acoes[data-v-b623bf68],
+.ensaio-tempo[data-v-b623bf68] { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem;
+}
+.ensaio p[data-v-b623bf68] { margin: 0;
+}
+.ensaio-pergunta[data-v-b623bf68] { font-weight: 650;
+}
+
+.disable-view-transition[data-v-0580b687] * {
+  view-transition-name: none !important;
+}
+.slidev-page[data-v-0580b687] {
+  position: absolute;
+  inset: 0;
+
+  /* Zoom handling */
+  --slidev-slide-zoom-scale: 1;
+  width: calc(100% / var(--slidev-slide-zoom-scale));
+  height: calc(100% / var(--slidev-slide-zoom-scale));
+  transform-origin: top left;
+  scale: var(--slidev-slide-zoom-scale);
+  /* slide scale = container scale * zoom scale */
+  --slidev-slide-scale: calc(var(--slidev-slide-container-scale) * var(--slidev-slide-zoom-scale));
+}
