@@ -598,7 +598,7 @@ mostrar: "a tabela calculado e estimado; embaixo, em destaque, o total com BDI; 
 
 Somando as longarinas calculadas e o resto estimado, a ponte custa de 5 a 6 milhões de reais com o BDI do DNIT, entre 1,8 e 2,2 mil reais por metro quadrado, em cerca de 5 meses de obra. Para dar escala: é o capital para duas a três famílias viverem de renda no padrão do DIEESE. Obrigado.
 
-**Deixa:** fim da apresentação. Depois do "obrigado", avance uma vez: o slide de encerramento fica aberto durante os 3 minutos de perguntas. Os slides seguintes são o Apêndice, e quem responde é quem apresentou o assunto.
+**Deixa:** fim da apresentação. Depois do "obrigado", avance duas vezes (passa pelas Referências): o slide de encerramento fica aberto durante os 3 minutos de perguntas. Os slides seguintes são o Apêndice, e quem responde é quem apresentou o assunto.
 -->
 
 ---
