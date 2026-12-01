@@ -28,7 +28,7 @@ onBeforeUnmount(() => { obs?.disconnect(); if (pendente) cancelAnimationFrame(pe
 </script>
 
 <template>
-  <nav v-if="!isPrintMode && !isPresenter && links.length > 1" class="linguas" aria-label="Língua · Language">
+  <nav v-if="!isPrintMode && !isPresenter && links.length > 1 && atual !== 'pt'" class="linguas" aria-label="Língua · Language">
     <template v-for="(x, i) in links" :key="x.l">
       <span v-if="i" class="sep">·</span>
       <a :href="x.href.value" :class="{ on: x.l === atual }" :hreflang="x.l">{{ x.l.toUpperCase() }}</a>

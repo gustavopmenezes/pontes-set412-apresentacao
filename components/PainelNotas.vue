@@ -17,9 +17,14 @@ const props = withDefaults(defineProps<{ textos?: Record<string, string>, rotulo
   textos: undefined,
   rotulos: () => ({ botao: tr('Notas'), assunto: tr('O que este slide mostra'), fala: tr('Fala do apresentador'), fechar: tr('Fechar') }),
 })
-const { currentSlideRoute, isPrintMode, isPresenter } = useNav()
-const aberto = ref(false)
-try { aberto.value = localStorage.getItem('pontes-notas') === '1' } catch { /* sem armazenamento */ }
+const { currentSlideRoute, currentSlideNo, isPrintMode, isPresenter } = useNav()
+// em português o painel começa fechado; nas versões traduzidas, aberto (o visitante pode fechar, e fica lembrado)
+const aberto = ref(lingua() !== 'pt')
+try { const s = localStorage.getItem('pontes-notas'); if (s !== null) aberto.value = s === '1' } catch { /* sem armazenamento */ }
+// links para abrir a dupla de janelas na sala: apresentador e slides, da mesma versão, no slide atual
+const baseUrl = () => `${location.origin}${location.pathname}${location.search}`
+const linkApresentador = computed(() => `${baseUrl()}#/presenter/${currentSlideNo.value}`)
+const linkSlides = computed(() => `${baseUrl()}#/${currentSlideNo.value}`)
 watch(aberto, (v) => { try { localStorage.setItem('pontes-notas', v ? '1' : '0') } catch { /* sem armazenamento */ } })
 
 const info = computed(() => (currentSlideRoute.value?.meta as any)?.slide)
@@ -41,7 +46,11 @@ onBeforeUnmount(() => window.removeEventListener('keydown', tecla, true))
 
 <template>
   <template v-if="visivel">
-    <button class="botao-notas" :aria-expanded="aberto" @click.stop="aberto = !aberto">☰ {{ rotulos.botao }}</button>
+    <div class="barra-notas">
+      <a :href="linkApresentador" target="_blank" rel="noopener">{{ tr('Apresentador') }}</a>
+      <a :href="linkSlides" target="_blank" rel="noopener">{{ tr('Slides') }}</a>
+      <button class="botao-notas" :aria-expanded="aberto" @click.stop="aberto = !aberto">☰ {{ rotulos.botao }}</button>
+    </div>
     <div v-if="aberto" class="fundo-notas" @click="aberto = false" />
     <aside v-if="aberto" class="painel-notas" @click.stop @keydown.stop @wheel.stop>
       <button class="fechar" :aria-label="rotulos.fechar" @click="aberto = false">×</button>
@@ -56,7 +65,10 @@ onBeforeUnmount(() => window.removeEventListener('keydown', tecla, true))
 </template>
 
 <style scoped>
-.botao-notas { position: fixed; right: 10px; top: 8px; z-index: 60; font: 600 15px 'Source Sans 3', sans-serif; padding: 4px 10px;
+.barra-notas { position: fixed; right: 10px; top: 8px; z-index: 60; display: flex; align-items: center; gap: 10px; }
+.barra-notas a { font: 600 13px 'Source Sans 3', sans-serif; color: #8a929c; text-decoration: none; opacity: 0.8; }
+.barra-notas a:hover { color: #1f2a37; text-decoration: underline; opacity: 1; }
+.botao-notas { font: 600 15px 'Source Sans 3', sans-serif; padding: 4px 10px;
   background: rgba(255, 255, 255, 0.85); color: #1f2a37; border: 1px solid #c9ced6; border-radius: 4px; cursor: pointer; opacity: 0.75; }
 .botao-notas:hover { opacity: 1; }
 .fundo-notas { position: fixed; inset: 0; z-index: 61; background: rgba(15, 20, 28, 0.25); }
