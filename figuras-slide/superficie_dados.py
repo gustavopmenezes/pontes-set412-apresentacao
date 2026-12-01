@@ -44,6 +44,9 @@ def main():
                      custo=round(v, 1) if (passa and v is not None) else None,
                      passa=passa, gabarito_ok=gab, viavel=passa and gab,
                      adotado=r is not None and r["adotado"] == "sim")
+            if passa:
+                c.update(taxa=round(num(r["taxa_kg_m3"]), 1), esp=round(num(r["esp_media_m"]) * 100, 1),
+                         custo_m=round(num(r["custo_longarina"]) / num(r["L_VAO"]), 0))
             celulas.append(c)
             if c["adotado"]:
                 adotado = c

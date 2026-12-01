@@ -67,7 +67,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 137.8,
+   "esp": 61.1,
+   "custo_m": 1436.0
   },
   {
    "i": 0,
@@ -79,7 +82,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 134.1,
+   "esp": 63.7,
+   "custo_m": 1485.0
   },
   {
    "i": 0,
@@ -91,7 +97,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 131.4,
+   "esp": 66.3,
+   "custo_m": 1540.0
   },
   {
    "i": 0,
@@ -103,7 +112,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 125.9,
+   "esp": 69.0,
+   "custo_m": 1572.0
   },
   {
    "i": 0,
@@ -115,7 +127,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 136.1,
+   "esp": 71.6,
+   "custo_m": 1709.0
   },
   {
    "i": 0,
@@ -127,7 +142,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 131.2,
+   "esp": 74.3,
+   "custo_m": 1744.0
   },
   {
    "i": 0,
@@ -139,7 +157,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 129.6,
+   "esp": 76.9,
+   "custo_m": 1803.0
   },
   {
    "i": 0,
@@ -151,7 +172,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 127.0,
+   "esp": 79.6,
+   "custo_m": 1853.0
   },
   {
    "i": 0,
@@ -163,7 +187,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 125.6,
+   "esp": 82.2,
+   "custo_m": 1912.0
   },
   {
    "i": 1,
@@ -211,7 +238,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 144.5,
+   "esp": 62.2,
+   "custo_m": 1549.0
   },
   {
    "i": 1,
@@ -223,7 +253,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 132.8,
+   "esp": 64.7,
+   "custo_m": 1550.0
   },
   {
    "i": 1,
@@ -235,7 +268,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 127.8,
+   "esp": 67.1,
+   "custo_m": 1586.0
   },
   {
    "i": 1,
@@ -247,7 +283,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 137.1,
+   "esp": 69.6,
+   "custo_m": 1716.0
   },
   {
    "i": 1,
@@ -259,7 +298,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 133.1,
+   "esp": 72.0,
+   "custo_m": 1759.0
   },
   {
    "i": 1,
@@ -271,7 +313,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 130.5,
+   "esp": 74.5,
+   "custo_m": 1811.0
   },
   {
    "i": 1,
@@ -283,7 +328,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 129.4,
+   "esp": 77.0,
+   "custo_m": 1874.0
   },
   {
    "i": 1,
@@ -295,7 +343,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 127.9,
+   "esp": 79.4,
+   "custo_m": 1933.0
   },
   {
    "i": 2,
@@ -343,7 +394,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 150.3,
+   "esp": 60.7,
+   "custo_m": 1585.0
   },
   {
    "i": 2,
@@ -355,7 +409,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 145.6,
+   "esp": 63.0,
+   "custo_m": 1630.0
   },
   {
    "i": 2,
@@ -367,7 +424,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 144.3,
+   "esp": 65.2,
+   "custo_m": 1695.0
   },
   {
    "i": 2,
@@ -379,7 +439,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 139.4,
+   "esp": 67.5,
+   "custo_m": 1734.0
   },
   {
    "i": 2,
@@ -391,7 +454,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 135.9,
+   "esp": 69.8,
+   "custo_m": 1782.0
   },
   {
    "i": 2,
@@ -403,7 +469,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 133.5,
+   "esp": 72.1,
+   "custo_m": 1836.0
   },
   {
    "i": 2,
@@ -415,7 +484,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 130.8,
+   "esp": 74.4,
+   "custo_m": 1884.0
   },
   {
    "i": 2,
@@ -427,7 +499,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 138.3,
+   "esp": 76.7,
+   "custo_m": 2013.0
   },
   {
    "i": 3,
@@ -487,7 +562,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 165.5,
+   "esp": 61.3,
+   "custo_m": 1754.0
   },
   {
    "i": 3,
@@ -499,7 +577,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 155.6,
+   "esp": 63.4,
+   "custo_m": 1770.0
   },
   {
    "i": 3,
@@ -511,7 +592,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": false
+   "adotado": false,
+   "taxa": 148.4,
+   "esp": 65.5,
+   "custo_m": 1796.0
   },
   {
    "i": 3,
@@ -523,7 +607,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 142.9,
+   "esp": 67.6,
+   "custo_m": 1831.0
   },
   {
    "i": 3,
@@ -535,7 +622,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 135.2,
+   "esp": 69.7,
+   "custo_m": 1849.0
   },
   {
    "i": 3,
@@ -547,7 +637,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 142.1,
+   "esp": 71.8,
+   "custo_m": 1970.0
   },
   {
    "i": 3,
@@ -559,7 +652,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 139.6,
+   "esp": 73.9,
+   "custo_m": 2024.0
   },
   {
    "i": 4,
@@ -643,7 +739,10 @@
    "passa": true,
    "gabarito_ok": true,
    "viavel": true,
-   "adotado": true
+   "adotado": true,
+   "taxa": 175.0,
+   "esp": 63.4,
+   "custo_m": 1976.0
   },
   {
    "i": 4,
@@ -655,7 +754,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 165.1,
+   "esp": 65.3,
+   "custo_m": 1989.0
   },
   {
    "i": 4,
@@ -667,7 +769,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 160.4,
+   "esp": 67.2,
+   "custo_m": 2032.0
   },
   {
    "i": 4,
@@ -679,7 +784,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 151.2,
+   "esp": 69.2,
+   "custo_m": 2041.0
   },
   {
    "i": 4,
@@ -691,7 +799,10 @@
    "passa": true,
    "gabarito_ok": false,
    "viavel": false,
-   "adotado": false
+   "adotado": false,
+   "taxa": 147.4,
+   "esp": 71.1,
+   "custo_m": 2086.0
   },
   {
    "i": 5,
@@ -968,7 +1079,10 @@
   "passa": true,
   "gabarito_ok": true,
   "viavel": true,
-  "adotado": true
+  "adotado": true,
+  "taxa": 175.0,
+  "esp": 63.4,
+  "custo_m": 1976.0
  },
  "menor_viavel": {
   "i": 4,
@@ -980,7 +1094,10 @@
   "passa": true,
   "gabarito_ok": true,
   "viavel": true,
-  "adotado": true
+  "adotado": true,
+  "taxa": 175.0,
+  "esp": 63.4,
+  "custo_m": 1976.0
  },
  "faixa_com_custo": [
   1657.5,

@@ -430,3 +430,5 @@ html:not([lang^="pt"]) .total-ponte { padding-top: 8px; padding-bottom: 8px; }
 .troca-14.slidev-vclick-target { transition: opacity 1.1s ease, transform 1.1s ease !important; transform-origin: 50% 80%; }
 .troca-14.de2d.slidev-vclick-hidden { transform: perspective(900px) rotateX(55deg) scale(0.85) !important; }
 .troca-14.para3d.slidev-vclick-hidden { transform: scale(0.9) !important; }
+.refs-abnt ul { columns: 2; column-gap: 28px; margin: 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.28; }
+.refs-abnt li { break-inside: avoid; margin-bottom: 6px; text-align: left; }

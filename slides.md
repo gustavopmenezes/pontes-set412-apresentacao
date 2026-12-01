@@ -602,6 +602,40 @@ Somando as longarinas calculadas e o resto estimado, a ponte custa de 5 a 6 milh
 -->
 
 ---
+olho: Bibliografia · ABNT NBR 6023
+title: Referências
+apoio: true
+quem: Gustavo
+---
+
+<div class="refs-abnt">
+  <ul>
+    <li>ARAÚJO, M. C. <i>et al.</i> <b>Espaçamento de longarinas em pontes rodoviárias</b>. 2005.</li>
+    <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 6118</b>: projeto de estruturas de concreto. Rio de Janeiro: ABNT, 2023.</li>
+    <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 6122</b>: projeto e execução de fundações. Rio de Janeiro: ABNT, 2019.</li>
+    <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 7187</b>: projeto de pontes, viadutos e passarelas de concreto. Rio de Janeiro: ABNT, 2021.</li>
+    <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 7188</b>: ações devido ao tráfego de veículos rodoviários e de pedestres em pontes, viadutos e passarelas. Rio de Janeiro: ABNT, 2024.</li>
+    <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 8681</b>: ações e segurança nas estruturas: procedimento. Rio de Janeiro: ABNT, 2003.</li>
+    <li>CAIXA ECONÔMICA FEDERAL. <b>SINAPI</b>: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil. São Paulo, ref. 10/2026, sem desoneração. Brasília, DF: Caixa, 2026.</li>
+    <li>COELHO, A. C. <b>Recomendações para otimização da superestrutura de pontes em concreto protendido e pontes mistas de aço e concreto</b>. 2023. Dissertação (Mestrado em Engenharia Civil) – Universidade Federal de Viçosa, Viçosa, 2023.</li>
+    <li>DEPARTAMENTO INTERSINDICAL DE ESTATÍSTICA E ESTUDOS SOCIOECONÔMICOS. <b>Salário mínimo nominal e necessário</b>. São Paulo: DIEESE, maio 2026.</li>
+    <li>DEPARTAMENTO NACIONAL DE ESTRADAS DE RODAGEM. <b>Manual de projeto de obras-de-arte especiais</b>. Rio de Janeiro: DNER, 1996.</li>
+    <li>DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES. <b>SICRO</b>: Sistema de Custos Referenciais de Obras. São Paulo, ref. 07/2026; BDI de referência, set. 2026. Brasília, DF: DNIT, 2026.</li>
+    <li>EL DEBS, M. K. <b>Introdução às pontes de concreto</b>. São Carlos: EESC/USP, 2007.</li>
+    <li>EL DEBS, M. K.; TAKEYA, T. <b>Introdução às pontes de concreto</b>: texto provisório de apoio à disciplina SET 412. São Carlos: EESC/USP, 2010.</li>
+    <li>LEONHARDT, F. <b>Construções de concreto</b>: princípios básicos da construção de pontes de concreto. Rio de Janeiro: Interciência, 1979. v. 6. (apud EL DEBS; TAKEYA, 2010).</li>
+    <li>MARTINELLI, D. A. O. <i>et al.</i> <b>Introdução às pontes de concreto</b>. São Carlos: EESC/USP, 1971.</li>
+    <li>RÜSCH, H. <b>Berechnungstafeln für rechtwinklige Fahrbahnplatten von Straßenbrücken</b>. 6. ed. Berlin: Wilhelm Ernst & Sohn, 1965. (DAfStb, Heft 106).</li>
+    <li>TRIBUNAL DE CONTAS DA UNIÃO. <b>Acórdão nº 2622/2013</b> – Plenário. Brasília, DF: TCU, 2013.</li>
+    <li>UNIVERSIDADE DE SÃO PAULO. Escola de Engenharia de São Carlos. <b>SET 412 – Pontes de Concreto</b>: notas de aula, atividades (Viaduto 1) e Entregas 4 de equipes de 2019, 2020, 2023 e 2024. São Carlos: EESC/USP, 2026.</li>
+  </ul>
+</div>
+
+<!--
+Referências do trabalho (memoriais E1 a E4 e apresentação), em ordem alfabética, ABNT NBR 6023.
+-->
+
+---
 layout: obrigado
 title: Obrigado!
 apoio: true
