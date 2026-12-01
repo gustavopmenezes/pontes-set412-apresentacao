@@ -518,7 +518,7 @@ tempo: 26
 mostrar: "a cascata em R$ mil por longarina; depois as duas conclusões embaixo"
 ---
 
-<div class="g" style="grid-template-rows: 290px auto auto; align-content: space-between; gap: 8px;">
+<div class="g" style="grid-template-rows: 262px auto auto; align-content: space-between; gap: 8px;">
   <div class="fig grafico-entrada"><img src="/img/s-estudo-cascata.png" alt="Custo direto de uma longarina, em R$ mil, reduzindo o aço em degraus, do adotado ao teto teórico"></div>
   <div class="nums" style="grid-template-columns: 1.3fr 1fr 1fr;">
     <div class="n"><div class="v">1,0%</div><div class="r">sem a 18ª barra, com 45 cm de ancoragem e estribos ajustados</div></div>
@@ -526,8 +526,8 @@ mostrar: "a cascata em R$ mil por longarina; depois as duas conclusões embaixo"
     <div class="n"><div class="v">10,6%</div><div class="r">teto teórico: armadura igual à necessária, sem barras comerciais</div></div>
   </div>
   <div class="g" style="grid-template-columns: 1fr 1fr; gap: 20px;">
-    <div class="frase"><b>Concepção</b> (vão, altura, nº de vigas): o adotado é o ponto viável mais barato do estudo.</div>
-    <div class="frase"><b>Detalhamento</b>, mesma geometria: cerca de 1% do aço; L1 com 174 kg/m³ contra 315 do Viaduto 1.</div>
+    <div class="frase" style="font-size: 21px;"><b>Concepção</b> (vão, altura, nº de vigas): o adotado é o ponto viável mais barato do estudo.</div>
+    <div class="frase" style="font-size: 21px;"><b>Detalhamento</b>, mesma geometria: cerca de 1% do aço; L1 com 174 kg/m³ contra 315 do Viaduto 1.</div>
   </div>
 </div>
 
