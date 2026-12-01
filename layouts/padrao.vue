@@ -3,7 +3,9 @@ import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { useIsSlideActive, useNav, useSlideContext } from '@slidev/client'
 
 const ativo = useIsSlideActive()
-const { isPrintMode, total, clicksTotal } = useNav()
+const { isPrintMode, slides, clicksTotal } = useNav()
+// Numeração só do corpo: apêndice (frontmatter apoio) fica sem número e fora do total.
+const total = computed(() => slides.value.filter(r => !r.meta?.slide?.frontmatter?.apoio).length)
 const { $renderContext, $frontmatter: frontmatter, $page: pagina, $clicks } = useSlideContext()
 const aoVivo = computed(() => !isPrintMode.value && ['slide', 'presenter'].includes($renderContext.value))
 const anima = computed(() => ativo.value && aoVivo.value)
@@ -55,7 +57,7 @@ const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).
         <span v-if="tFala" class="tempo-fala">{{ mmss(Math.min(passado, 599)) }} / {{ mmss(tFala) }}</span>
         <span v-for="k in nCliques" :key="k" class="bola" :class="{ cheia: k <= feitos }" />
       </template>
-      <span class="num">{{ pagina }}/{{ total }}</span><span v-if="anima && pronto" class="seta">→</span>
+      <span v-if="!frontmatter.apoio" class="num">{{ pagina }}/{{ total }}</span><span v-if="anima && pronto" class="seta">→</span>
     </div>
   </div>
 </template>
