@@ -94,7 +94,7 @@ mostrar: "de passagem: o corte de lado e a seção, com os quatro números da co
     <div class="n"><div class="v">3 transversinas</div><div class="r">por tramo: nos apoios e no meio do vão</div></div>
     <div class="n"><div class="v">juntas em E1, P2, E2</div><div class="r">laje contínua sobre P1 e P3; vigas biapoiadas</div></div>
   </div>
-  <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: center; min-height: 0;">
+  <div style="display:grid; grid-row: 2; grid-column: 1; grid-template-columns: 1fr 1fr; gap: 10px; align-items: stretch; min-height: 0; height: 100%;">
     <div class="fig"><img src="/img/s3-secao.png" alt="Corte transversal de um tabuleiro no meio do vão"></div>
     <div class="fig"><img src="/img/fig05_planta.png" alt="Planta da ponte: E1, P1, P2, P3 e E2, juntas em E1, P2 e E2, laje contínua sobre P1 e P3"></div>
   </div>
@@ -431,7 +431,7 @@ mostrar: "os três números grandes; embaixo, a régua com a L1 entre os outros 
       <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">189 (L1, com 15% de folga)</div>
       <div class="tick faixa-v" style="left:16.6%;">80 a 130 (protendidas)</div>
     </div>
-    <p class="mini">Entre parênteses: o ano da equipe anterior ou o projeto. Todos sem folga e com traspasses, como o 174 da L1; o 189 é a taxa do roteiro, com 15% de folga. O 191 (2026) é da outra equipe deste ano (191,3 kg/m³, vão de 46 m), base não conferida. Faixa cinza: protendidas de 20 m, só a armadura passiva, sem as cordoalhas (Coelho, 2023).</p>
+    <p class="mini">Entre parênteses: o ano da equipe anterior ou o projeto. Todos sem folga e com traspasses, como o 174 da L1; o 189 é a taxa do roteiro, com 15% de folga. O 191 (2026) é da outra equipe deste ano (191,3 kg/m³), base não conferida. Faixa cinza: protendidas de 20 m, só a armadura passiva, sem as cordoalhas (Coelho, 2023).</p>
   </div>
 </div>
 
@@ -592,7 +592,7 @@ mostrar: "a tabela calculado e estimado; embaixo, em destaque, o total com BDI; 
     <div class="lado"><b>R$ 1,8 a 2,2 mil</b><span>por m² de tabuleiro, com BDI</span></div>
   </div>
   <div class="frase grande">É o capital para 2 a 3 famílias de 4 pessoas viverem de renda no padrão do DIEESE.</div>
-  <p class="mini">Com o BDI de 21% (TCU), R$ 4,7 a 5,7 milhões. Salário mínimo necessário (DIEESE, maio de 2026): R$ 8,0 mil por mês, R$ 96 mil por ano; com retirada real de 4% ao ano, cerca de R$ 2,4 milhões por família. Estimados: volumes da Entrega 1 e preços SINAPI e SICRO, como no estudo paramétrico.</p>
+  <p class="mini">Com o BDI de 21% (TCU), R$ 4,7 a 5,7 milhões. Salário mínimo necessário (DIEESE, maio de 2026): R$ 8,0 mil por mês, R$ 96 mil por ano; com retirada real de 4% ao ano, cerca de R$ 2,4 milhões por família. Estimados: volumes da Entrega 1 e preços SINAPI e SICRO, como no estudo paramétrico. Para comparar (OpenBridges, contratos no PNCP em 2026): o contrato mediano do DNIT com obra de arte especial é de R$ 6,9 milhões (169 contratos, entre construção, recuperação e projeto); entre os 905 contratos de OAE de todas as esferas, a mediana é R$ 0,9 milhão.</p>
 </div>
 
 <!--
@@ -615,11 +615,13 @@ quem: Gustavo
 <div class="refs-abnt">
   <ul>
     <li>ARAÚJO, M. C. <i>et al.</i> <b>Espaçamento de longarinas em pontes rodoviárias</b>. 2005.</li>
+    <li>ANTHROPIC. <b>Claude Code</b>: assistente de programação (modelos Claude Opus). San Francisco: Anthropic, 2026. Disponível em: https://claude.com/claude-code. Acesso em: 1 dez. 2026.</li>
     <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 6118</b>: projeto de estruturas de concreto. Rio de Janeiro: ABNT, 2023.</li>
     <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 6122</b>: projeto e execução de fundações. Rio de Janeiro: ABNT, 2019.</li>
     <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 7187</b>: projeto de pontes, viadutos e passarelas de concreto. Rio de Janeiro: ABNT, 2021.</li>
     <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 7188</b>: ações devido ao tráfego de veículos rodoviários e de pedestres em pontes, viadutos e passarelas. Rio de Janeiro: ABNT, 2024.</li>
     <li>ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. <b>NBR 8681</b>: ações e segurança nas estruturas: procedimento. Rio de Janeiro: ABNT, 2003.</li>
+    <li>BRASIL. <b>Portal Nacional de Contratações Públicas (PNCP)</b>: contratos de obras de arte especiais. Brasília, DF, 2026. Disponível em: https://pncp.gov.br. Acesso em: 1 dez. 2026.</li>
     <li>CAIXA ECONÔMICA FEDERAL. <b>SINAPI</b>: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil. São Paulo, ref. 10/2026, sem desoneração. Brasília, DF: Caixa, 2026.</li>
     <li>COELHO, A. C. <b>Recomendações para otimização da superestrutura de pontes em concreto protendido e pontes mistas de aço e concreto</b>. 2023. Dissertação (Mestrado em Engenharia Civil) – Universidade Federal de Viçosa, Viçosa, 2023.</li>
     <li>DEPARTAMENTO INTERSINDICAL DE ESTATÍSTICA E ESTUDOS SOCIOECONÔMICOS. <b>Salário mínimo nominal e necessário</b>. São Paulo: DIEESE, maio 2026.</li>
@@ -627,6 +629,7 @@ quem: Gustavo
     <li>DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES. <b>SICRO</b>: Sistema de Custos Referenciais de Obras. São Paulo, ref. 07/2026; BDI de referência, set. 2026. Brasília, DF: DNIT, 2026.</li>
     <li>EL DEBS, M. K. <b>Introdução às pontes de concreto</b>. São Carlos: EESC/USP, 2007.</li>
     <li>EL DEBS, M. K.; TAKEYA, T. <b>Introdução às pontes de concreto</b>: texto provisório de apoio à disciplina SET 412. São Carlos: EESC/USP, 2010.</li>
+    <li>FU, A. <i>et al.</i> <b>Slidev</b>: presentation slides for developers. Versão 53.1.0. [<i>S. l.</i>], 2026. Disponível em: https://sli.dev. Acesso em: 1 dez. 2026.</li>
     <li>LEONHARDT, F. <b>Construções de concreto</b>: princípios básicos da construção de pontes de concreto. Rio de Janeiro: Interciência, 1979. v. 6. (apud EL DEBS; TAKEYA, 2010).</li>
     <li>LEONHARDT, F. <b>Brücken: Ästhetik und Gestaltung = Bridges: aesthetics and design</b>. Cambridge, MA: MIT Press, 1984.</li>
     <li>MARTINELLI, D. A. O. <i>et al.</i> <b>Introdução às pontes de concreto</b>. São Carlos: EESC/USP, 1971.</li>
@@ -649,6 +652,7 @@ quem: Gustavo
 
 <div class="obr-titulo">Obrigado!</div>
 <div class="obr-nomes">Fabio Camargo Rodrigues · Gustavo Paixão Menezes · João Victor dos Santos Mendonça</div>
+<div class="obr-link">Projeto inteiro (slides, figuras, estudo e conferidor de números): <a href="https://github.com/gustavopmenezes/pontes-set412-apresentacao" target="_blank" rel="noopener">github.com/gustavopmenezes/pontes-set412-apresentacao</a></div>
 
 <!--
 [Apêndice · Gustavo]
@@ -666,8 +670,6 @@ quem: Gustavo
 ---
 
 <div class="links">
-  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/BRIEFING.pdf" target="_blank" rel="noopener"><span class="ic">📋</span><b>Briefing</b><em>uma folha: quem fala o quê e as perguntas prováveis</em></a>
-  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/apresentacao-final-COM-NOTAS.pdf" target="_blank" rel="noopener"><span class="ic">🗣️</span><b>Falas</b><em>os slides com as notas de cada um</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/entrega4-rev3-pacote.pdf" target="_blank" rel="noopener"><span class="ic">📘</span><b>Relatório final</b><em>pacote da Entrega 4 corrigida, com as Entregas 1 a 3</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Detalhamento.pdf" target="_blank" rel="noopener"><span class="ic">📐</span><b>Folha de detalhamento (A1)</b><em>armação da longarina</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Forma.pdf" target="_blank" rel="noopener"><span class="ic">📏</span><b>Folha de forma (A2)</b><em>forma da longarina</em></a>
@@ -681,7 +683,7 @@ quem: Gustavo
 
 **Slide do Apêndice** · quem responde: Gustavo
 
-Links para o material: briefing, falas, relatório final, as duas folhas de desenho, os slides em PDF, o repositório e o OpenBridges. Abrem em nova aba.
+Links para o material: relatório final, as duas folhas de desenho, os slides em PDF, o repositório e o OpenBridges. Abrem em nova aba.
 -->
 
 ---
@@ -701,7 +703,7 @@ quem: Gustavo
 
 **Slide do Apêndice** · quem responde: Gustavo
 
-Contexto de mercado, só se perguntarem. Dos contratos de ponte e viaduto publicados no PNCP, nenhuma construtora passa de uns 8%: são centenas de empresas regionais disputando, mercado desconcentrado. O contrato mediano fica perto de 700 mil reais; a nossa ponte, de 40 metros, cairia na faixa de 1 a 5 milhões. No mapa, as 8.373 obras de arte do DNIT e as 38 pontes entre São Carlos e Bauru, com Street View em cada uma.
+Contexto de mercado, só se perguntarem. Dos contratos de ponte e viaduto publicados no PNCP, nenhuma construtora passa de uns 8%: são centenas de empresas regionais disputando, mercado desconcentrado. O contrato mediano, de todas as esferas, fica perto de 900 mil reais; no DNIT, perto de 6,9 milhões. A nossa ponte, de 92 metros e dois tabuleiros, dá de 5 a 6 milhões com BDI, na faixa do DNIT. No mapa, as 8.373 obras de arte do DNIT e as 38 pontes entre São Carlos e Bauru, com Street View em cada uma.
 -->
 
 ---
