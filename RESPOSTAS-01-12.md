@@ -1,0 +1,28 @@
+## Respostas rápidas (dúvidas de 01/12)
+
+**Slide 12 · protendidas, 80 a 130 kg/m³.** A protendida tem dois aços: o ativo (cordoalhas de protensão) e o passivo (CA-50 comum: estribos, pele e barras construtivas). Os 80 a 130 kg/m³ (Coelho, 2023) contam só o passivo; as cordoalhas ficam de fora. Por isso é referência, não a mesma base: na nossa viga de concreto armado todo o aço é passivo.
+
+**Slide 13 · preços.** Unitários do SINAPI 10/2026, São Paulo, sem desoneração; a fôrma vem do SICRO 07/2026. Longarina: R$ 48 mil direto; R$ 2,1 mil por metro (48 ÷ 23); R$ 826 por m² de tabuleiro (só as 6 longarinas); com BDI de 21% (TCU) a 30% (DNIT), R$ 58 a 62 mil.
+
+**R$ 1.658 por m² não é 2 × 826.** O 826 é só das longarinas. O 1.658 é a ponte inteira em custo direto (longarinas, laje, transversinas, pilares, fundações, encontros, aparelhos e montagem). Com BDI de 30% vira R$ 1,8 a 2,2 mil por m² (slide 16). A proximidade com o dobro é coincidência.
+
+**Slide 14 · por que a curva sugere vão maior.** Vão maior deixa a viga mais cara, mas tira pilares, blocos e estacas, e o custo por m² cai. Acima de 23 m a viga teria de passar de 1,95 m, e aí o gabarito não fecha.
+
+**"O gabarito não fecha".** Precisa sobrar 3,00 m livres entre a cheia e o fundo da viga: 14,10 − 0,03 − 0,25 − h − 8,87 ≥ 3,00, logo h ≤ 1,95 m.
+
+**Faixa L/h de 10 a 15** (Aula 1, slide 81; El Debs e Takeya, Tab. 4.2) para ponte de concreto armado. Com h = 1,95 m: L de 19,5 a 29 m. A L1 tem L/h = 11,8 só com a viga e 10,5 com a laje.
+
+**Viga mais baixa ou vão maior: qual é o problema de verdade?** A faixa L/h de 10 a 15 é recomendação de pré-dimensionamento da apostila, não exigência de norma. Quem barra são as verificações e o gabarito: abaixo de 1,80 m as barras de flexão não cabem no talão (com 1,65 m seriam 20 Ø 25 e com 1,50 m, 22, para 18 que cabem); com 1,80 m as 18 cabem, mas o estribo Ø 10 c/10 não basta (no adotado, a fadiga do estribo já está em 84,2 de 85 MPa); acima de 1,95 m o gabarito não fecha. Vão maior que 23 m com 1,95 m também não passa (barras e estribo). No slide 14, em 3D, as duas linhas tracejadas vermelhas no chão são L/h = 10 e 15.
+
+**Por que vãos iguais.** Com h ≤ 1,95 m o maior vão que passa é 23 m, e 4 × 23 = 92 m exatos: com 4 vãos desiguais, um passaria de 23 m e não passa; com 5, entra mais um pilar. Além disso, vão igual dá uma fôrma e um só tipo de viga biapoiada. Vão de ponta menor (cerca de 0,8 do interno) serve para equilibrar momentos de viga contínua; na biapoiada não há esse ganho. Vão maior no meio, sobre o rio, só com outra seção de viga.
+
+**Viga I assimétrica.** O que limita a nossa é o talão: 18 Ø 25 cabem, e usamos as 18. A mesa de cima trabalha pouco, porque a laje de 25 cm faz a compressão; ela serve para apoiar a pré-laje e dar estabilidade no içamento. Quem deveria crescer é o talão de baixo. O estudo testou talão de 60 × 30 cm com 4 camadas: h = 1,50 m, −3,2% na superestrutura e 0,45 m de folga no gabarito, mas com estribo Ø 12,5.
+
+**Slide 15 · os degraus da economia.**
+- *Sem a 18ª barra:* bastariam 17 (83,45 cm²); a 18ª entrou pela simetria das camadas 6 + 6 + 6. −0,5%.
+- *Ancoragem de 45 cm:* é MAIOR que a adotada. Hoje sobram 35 cm depois da face do aparelho, e só cabem com 10 barras chegando ao apoio (precisa 33,0 cm). Com o aparelho 10 cm mais longe da ponta, haveria 45 cm, menos barras precisariam chegar ao apoio e seriam cortadas antes. −0,8% acumulado.
+- *Estribos ajustados:* mais trechos de espaçamento seguindo a cortante. −1,0%.
+- *CIA de 1,0 na viga:* o CIA (coeficiente de impacto adicional) de 1,25 vale nos 5 m junto da junta de P2. A NBR 7188:2024 o aplica a lajes e transversinas; para a longarina daria 1,0. Mantivemos 1,25, a favor da segurança, como nas E2 e E3. Com 1,0, P2 pediria o mesmo que P1 (estribo c/12,5 no lugar de c/10). −3,2%, refazendo o plano de emendas.
+- *Teto teórico:* aço exatamente igual ao necessário em cada seção, sem bitolas nem espaçamentos comerciais. É um limite, não uma solução construível. −10,6%.
+
+**Slide 16 · percentuais.** Do custo direto: longarinas 49 a 60%, laje e transversinas 15 a 19%, montagem 9 a 11%, infraestrutura 10 a 27%. O intervalo vem da infraestrutura estimada, de R$ 0,39 a 1,27 milhão.

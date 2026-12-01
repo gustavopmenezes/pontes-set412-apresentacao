@@ -239,4 +239,5 @@ watch(estatico, (v) => { if (v) encerra(); else requestAnimationFrame(inicia) })
 .legenda i.gabarito { background: #cbc3b2; }
 .legenda i.nao { background: repeating-linear-gradient(135deg, #fff 0 3px, #8e949b 3px 4.5px); }
 @keyframes entra { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+.rot.lam { color: #c0392b; font-weight: 700; }
 </style>

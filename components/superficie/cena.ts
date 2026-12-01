@@ -181,6 +181,20 @@ export function criaCena(): Cena {
   queda.computeLineDistances()
   cena.add(queda)
 
+  // esbeltez recomendada L/h de 10 a 15 (Aula 1, slide 81): duas linhas tracejadas no chão, como curvas de nível
+  const H0 = D.alturas[0], DH = D.alturas[1] - D.alturas[0], HMAX = D.alturas[NJ - 1]
+  const zh = (h: number) => (h - H0) / DH * DZ
+  const fimLambda: { lam: number, pos: THREE.Vector3 }[] = []
+  for (const lam of [10, 15]) {
+    const pts: THREE.Vector3[] = []
+    D.vaos.forEach((v, i) => { const h = v / lam; if (h >= H0 - 1e-6 && h <= HMAX + 1e-6) pts.push(new THREE.Vector3(px(i), 0.015, zh(h))) })
+    if (pts.length < 2) continue
+    const g = guarda(new THREE.BufferGeometry().setFromPoints(pts))
+    const l = new THREE.Line(g, guarda(new THREE.LineDashedMaterial({ color: '#c0392b', dashSize: 0.2, gapSize: 0.1 })))
+    l.computeLineDistances()
+    cena.add(l)
+    fimLambda.push({ lam, pos: pts[0] })
+  }
   // rótulos (desenhados em HTML por cima, a 18 px lógicos)
   const rotulos: Rotulo[] = []
   D.vaos.forEach((v, i) => rotulos.push({ pos: new THREE.Vector3(px(i), 0, Z0 - 0.5), texto: br(v, 1), classe: 'tick' }))
@@ -189,6 +203,7 @@ export function criaCena(): Cena {
     rotulos.push({ pos: new THREE.Vector3(X0 - 0.45, 0, pz(j)), texto: br(D.alturas[j], 2), classe: 'tick esq' })
   }
   rotulos.push({ pos: new THREE.Vector3(X0 - 0.45, 0, Z1 + 1.5), texto: 'altura da viga (m)', classe: 'titulo esq' })
+  for (const f of fimLambda) rotulos.push({ pos: f.pos.clone().add(new THREE.Vector3(0.35, 0, -0.15)), texto: `L/h = ${f.lam}`, classe: 'tick lam' })
   for (const c of TICKS_CUSTO) rotulos.push({ pos: new THREE.Vector3(X1 + 0.15, py(c), Z1), texto: br(c), classe: 'tick dir' })
   rotulos.push({ pos: new THREE.Vector3(X1, HY + 0.35, Z1), texto: 'custo direto (R$/m²)', classe: 'titulo' })
 

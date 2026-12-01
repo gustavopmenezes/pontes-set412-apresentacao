@@ -31,6 +31,9 @@ const atrasos = curvas.map(c => c.pts.map(() => 0.15 + 0.22 * k++))
 const br = (v: number, d = 0) => v.toLocaleString('pt-BR', { minimumFractionDigits: d, maximumFractionDigits: d })
 const caminho = (pts: Pt[]) => pts.map((p, i) => `${i ? 'L' : 'M'}${x(p.vao).toFixed(1)},${y(p.custo).toFixed(1)}`).join(' ')
 const fimLinhas = 0.15 + 0.22 * k
+// faixa recomendada de esbeltez L/h de 10 a 15 (Aula 1, slide 81; El Debs e Takeya, Tab. 4.2) para a altura adotada:
+// com h = 1,95 m, L de 19,5 a 29 m; o gráfico vai até 24 m, então a faixa segue até a borda
+const LMIN = 10 * 1.95
 </script>
 
 <template>
@@ -49,6 +52,12 @@ const fimLinhas = 0.15 + 0.22 * k
         <text :x="M.e - 8" :y="y(c) + 6" class="t fim">{{ br(c) }}</text>
       </g>
       <text :x="M.e + 6" :y="M.t + 4" class="t ini">R$ por m² de tabuleiro</text>
+    </g>
+    <g class="lambda" :style="{ animationDelay: `${fimLinhas + 0.5}s` }">
+      <rect :x="x(LMIN)" :y="M.t + 26" :width="x(X1) - x(LMIN)" :height="H - M.b - M.t - 26" />
+      <line :x1="x(LMIN)" :x2="x(LMIN)" :y1="M.t + 26" :y2="H - M.b" />
+      <text :x="x(LMIN) + 6" :y="M.t + 50" class="t ini lam">10 ≤ L/h ≤ 15</text>
+      <text :x="x(LMIN) + 6" :y="M.t + 72" class="t ini lam2">Aula 1; com h 1,95: L ≥ 19,5 m</text>
     </g>
     <g v-for="(c, i) in curvas" :key="c.h" :class="['curva', { inviavel: !c.viavel, nossa: c.h === 1.95 }]">
       <path :d="caminho(c.pts)" pathLength="1" :style="{ animationDelay: `${fimLinhas + 0.1 * i}s` }" />
@@ -78,6 +87,11 @@ const fimLinhas = 0.15 + 0.22 * k
 .curva.nossa path { stroke: #c0392b; stroke-width: 3; }
 .curva.nossa circle { fill: #c0392b; }
 .curva.nossa .rot { fill: #c0392b; font-weight: 700; }
+.lambda rect { fill: #c0392b; opacity: 0.08; }
+.lambda line { stroke: #c0392b; stroke-width: 1.5; stroke-dasharray: 5 4; }
+.lambda .lam { fill: #c0392b; font-weight: 700; }
+.lambda .lam2 { fill: #c0392b; font-size: 15px; }
+.anima .lambda { animation: some 0.6s ease-in both; }
 .adotado circle { fill: none; stroke: #c0392b; stroke-width: 2.5; }
 .anima .curva circle { animation: aparece 0.35s ease-out both; }
 .anima .curva path { stroke-dasharray: 1; animation: traca 1.2s ease-in-out both; }

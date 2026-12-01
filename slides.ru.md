@@ -419,19 +419,15 @@ mostrar: "три крупных числа; внизу шкала с L1 сред
     <div class="regua-tit">Это много или мало? Расход стали главной балки (kg/m³)</div>
     <div class="regua-trilho">
       <div class="faixa" style="left:7.4%; width:18.5%;"></div>
-      <div class="marca" style="left:25.6%;"></div><div class="rot ano n0 dir" style="right:74.8%;">2020</div>
-      <div class="marca" style="left:28.1%;"></div><div class="rot ano n0 dir" style="left:28.5%;">2019</div>
-      <div class="marca" style="left:65.9%;"></div><div class="rot ano n0" style="left:65.9%;">2018</div>
-      <div class="marca" style="left:94.4%;"></div><div class="rot ano n0 dir" style="right:5.6%;">Путепровод 1: 315</div>
-      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:58.4%;">L1: 174, та же база</div>
-      <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">L1: 189, с запасом 15%</div>
-      <div class="tick" style="left:14.8%;">100</div>
-      <div class="tick" style="left:33.3%;">150</div>
-      <div class="tick" style="left:51.9%;">200</div>
-      <div class="tick" style="left:70.4%;">250</div>
-      <div class="tick" style="left:88.9%;">300</div>
+      <div class="marca" style="left:25.6%;"></div><div class="rot ano n0 dir" style="right:74.8%;">129 (2020)</div>
+      <div class="marca" style="left:28.1%;"></div><div class="rot ano n0 dir" style="left:28.5%;">136 (2019)</div>
+      <div class="marca" style="left:65.9%;"></div><div class="rot ano n0" style="left:65.9%;">238 (2018)</div>
+      <div class="marca" style="left:94.4%;"></div><div class="rot ano n0 dir" style="right:5.6%;">315 (Путепровод 1)</div>
+      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:58.4%;">174 (L1, та же база)</div>
+      <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">189 (L1, с запасом 15%)</div>
+      <div class="tick faixa-v" style="left:16.6%;">80–130 (преднапряжённые)</div>
     </div>
-    <p class="mini">Годы: команды прошлых лет; они и Путепровод 1 курса посчитаны без запаса и со стыками внахлёст, как 174 у L1; 189 это расход по заданию, с запасом 15%. Серая полоса: преднапряжённые балки 20 m, от 80 до 130 ненапрягаемой арматуры (Coelho, 2023).</p>
+    <p class="mini">В скобках: год команды прошлых лет или проект. Все без запаса и со стыками внахлёст, как 174 у L1; 189 это расход по заданию, с запасом 15%. Серая полоса: преднапряжённые балки 20 m, только ненапрягаемая арматура, без канатов (Coelho, 2023).</p>
   </div>
 </div>
 
@@ -474,6 +470,7 @@ mostrar: "строка итога; затем балка и числа спра�
     <div class="fig3d" style="flex: 1 1 0;"><VigaArmada /></div>
     <div class="nums" style="grid-template-columns: 1fr; gap: 6px;">
       <div class="n"><div class="v">826 R$ <small>за m²</small></div><div class="r">пролётного строения; 1 074 R$ с BDI 30%</div></div>
+      <div class="n"><div class="v">2 100 R$ <small>за метр</small></div><div class="r">балки; 2 700 R$ с BDI 30%</div></div>
       <div class="n" v-click><div class="v">62 тыс. R$</div><div class="r">с BDI 30% (DNIT)</div></div>
     </div>
   </div>

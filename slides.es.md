@@ -419,19 +419,15 @@ mostrar: "los tres números grandes; abajo, la regla con la L1 entre los otros p
     <div class="regua-tit">¿Es mucho o poco? Cuantía de acero de la viga principal (kg/m³)</div>
     <div class="regua-trilho">
       <div class="faixa" style="left:7.4%; width:18.5%;"></div>
-      <div class="marca" style="left:25.6%;"></div><div class="rot ano n0 dir" style="right:74.8%;">2020</div>
-      <div class="marca" style="left:28.1%;"></div><div class="rot ano n0 dir" style="left:28.5%;">2019</div>
-      <div class="marca" style="left:65.9%;"></div><div class="rot ano n0" style="left:65.9%;">2018</div>
-      <div class="marca" style="left:94.4%;"></div><div class="rot ano n0 dir" style="right:5.6%;">Viaducto 1: 315</div>
-      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:58.4%;">L1: 174, misma base</div>
-      <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">L1: 189, con 15% de margen</div>
-      <div class="tick" style="left:14.8%;">100</div>
-      <div class="tick" style="left:33.3%;">150</div>
-      <div class="tick" style="left:51.9%;">200</div>
-      <div class="tick" style="left:70.4%;">250</div>
-      <div class="tick" style="left:88.9%;">300</div>
+      <div class="marca" style="left:25.6%;"></div><div class="rot ano n0 dir" style="right:74.8%;">129 (2020)</div>
+      <div class="marca" style="left:28.1%;"></div><div class="rot ano n0 dir" style="left:28.5%;">136 (2019)</div>
+      <div class="marca" style="left:65.9%;"></div><div class="rot ano n0" style="left:65.9%;">238 (2018)</div>
+      <div class="marca" style="left:94.4%;"></div><div class="rot ano n0 dir" style="right:5.6%;">315 (Viaducto 1)</div>
+      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:58.4%;">174 (L1, misma base)</div>
+      <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">189 (L1, con 15% de margen)</div>
+      <div class="tick faixa-v" style="left:16.6%;">80 a 130 (pretensadas)</div>
     </div>
-    <p class="mini">Años: equipos anteriores; ellos y el Viaducto 1 de la asignatura están sin margen y con solapes, como el 174 de la L1; el 189 es la cuantía de la guía del trabajo, con 15% de margen. Franja gris: pretensadas de 20 m, 80 a 130 de armadura pasiva (Coelho, 2023).</p>
+    <p class="mini">Entre paréntesis: el año del equipo anterior o el proyecto. Todos sin margen y con solapes, como el 174 de la L1; el 189 es la cuantía de la guía, con 15% de margen. Franja gris: pretensadas de 20 m, solo la armadura pasiva, sin los cables (Coelho, 2023).</p>
   </div>
 </div>
 
@@ -474,6 +470,7 @@ mostrar: "la fila del total; después la viga principal y los números de la der
     <div class="fig3d" style="flex: 1 1 0;"><VigaArmada /></div>
     <div class="nums" style="grid-template-columns: 1fr; gap: 6px;">
       <div class="n"><div class="v">R$ 826 <small>por m²</small></div><div class="r">de tablero; R$ 1 074 con BDI de 30%</div></div>
+      <div class="n"><div class="v">R$ 2,1 mil <small>por metro</small></div><div class="r">de viga; R$ 2,7 mil con BDI de 30%</div></div>
       <div class="n" v-click><div class="v">R$ 62 mil</div><div class="r">con BDI de 30% (DNIT)</div></div>
     </div>
   </div>

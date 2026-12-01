@@ -419,19 +419,15 @@ mostrar: "os três números grandes; embaixo, a régua com a L1 entre os outros 
     <div class="regua-tit">É muito ou pouco? Taxa de aço da longarina (kg/m³)</div>
     <div class="regua-trilho">
       <div class="faixa" style="left:7.4%; width:18.5%;"></div>
-      <div class="marca" style="left:25.6%;"></div><div class="rot ano n0 dir" style="right:74.8%;">2020</div>
-      <div class="marca" style="left:28.1%;"></div><div class="rot ano n0 dir" style="left:28.5%;">2019</div>
-      <div class="marca" style="left:65.9%;"></div><div class="rot ano n0" style="left:65.9%;">2018</div>
-      <div class="marca" style="left:94.4%;"></div><div class="rot ano n0 dir" style="right:5.6%;">Viaduto 1: 315</div>
-      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:58.4%;">L1: 174, mesma base</div>
-      <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">L1: 189, com 15% de folga</div>
-      <div class="tick" style="left:14.8%;">100</div>
-      <div class="tick" style="left:33.3%;">150</div>
-      <div class="tick" style="left:51.9%;">200</div>
-      <div class="tick" style="left:70.4%;">250</div>
-      <div class="tick" style="left:88.9%;">300</div>
+      <div class="marca" style="left:25.6%;"></div><div class="rot ano n0 dir" style="right:74.8%;">129 (2020)</div>
+      <div class="marca" style="left:28.1%;"></div><div class="rot ano n0 dir" style="left:28.5%;">136 (2019)</div>
+      <div class="marca" style="left:65.9%;"></div><div class="rot ano n0" style="left:65.9%;">238 (2018)</div>
+      <div class="marca" style="left:94.4%;"></div><div class="rot ano n0 dir" style="right:5.6%;">315 (Viaduto 1)</div>
+      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:58.4%;">174 (L1, mesma base)</div>
+      <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">189 (L1, com 15% de folga)</div>
+      <div class="tick faixa-v" style="left:16.6%;">80 a 130 (protendidas)</div>
     </div>
-    <p class="mini">Anos: equipes anteriores; eles e o Viaduto 1 da disciplina estão sem folga e com traspasses, como o 174 da L1; o 189 é a taxa do roteiro, com 15% de folga. Faixa cinza: protendidas de 20 m, 80 a 130 de armadura passiva (Coelho, 2023).</p>
+    <p class="mini">Entre parênteses: o ano da equipe anterior ou o projeto. Todos sem folga e com traspasses, como o 174 da L1; o 189 é a taxa do roteiro, com 15% de folga. Faixa cinza: protendidas de 20 m, só a armadura passiva, sem as cordoalhas (Coelho, 2023).</p>
   </div>
 </div>
 
@@ -457,15 +453,16 @@ mostrar: "a linha do total; depois a longarina e os números da direita"
 <div class="g s11" style="grid-template-columns: minmax(0,1fr) 300px; gap: 20px;">
   <div>
     <table class="tab custo">
-      <thead><tr><th>Item, por longarina</th><th class="d">Quantidade</th><th class="d">Preço unit.</th><th class="d">Total</th></tr></thead>
+      <colgroup><col style="width:30%"><col style="width:12%"><col style="width:12%"><col style="width:26%"><col style="width:20%"></colgroup>
+      <thead><tr><th>Item, por longarina</th><th class="d">Qtd.</th><th class="d">Preço unit.</th><th class="d">Total</th><th>% do custo</th></tr></thead>
       <tbody>
-        <tr><td>Armação CA-50 Ø 25</td><td class="d">1.545 kg</td><td class="d">R$ 8,71</td><td class="d">R$ 13,5 mil</td></tr>
-        <tr><td>Armação CA-50 Ø 16</td><td class="d">166 kg</td><td class="d">R$ 7,92</td><td class="d">R$ 1,3 mil</td></tr>
-        <tr><td>Armação CA-50 Ø 10</td><td class="d">1.435 kg</td><td class="d">R$ 10,1</td><td class="d">R$ 14,5 mil</td></tr>
-        <tr><td>Armação CA-50 Ø 8</td><td class="d">168 kg</td><td class="d">R$ 11,6</td><td class="d">R$ 2,0 mil</td></tr>
-        <tr><td>Concreto C40, com lançamento</td><td class="d">17,5 m³</td><td class="d">R$ 665</td><td class="d">R$ 11,6 mil</td></tr>
-        <tr><td>Fôrma metálica</td><td class="d">119 m²</td><td class="d">R$ 43,2</td><td class="d">R$ 5,1 mil</td></tr>
-        <tr class="gov"><td>Custo direto de uma longarina</td><td class="d"></td><td class="d"></td><td class="d">R$ 48,0 mil</td></tr>
+        <tr><td>Aço CA-50 Ø 25</td><td class="d">1.545 kg</td><td class="d">R$ 8,71</td><td class="d">R$ 13,5 mil <span class="pct">(28%)</span></td><td><div class="barra"><i style="width:28%"></i></div></td></tr>
+        <tr><td>Aço CA-50 Ø 16</td><td class="d">166 kg</td><td class="d">R$ 7,92</td><td class="d">R$ 1,3 mil <span class="pct">(3%)</span></td><td><div class="barra"><i style="width:3%"></i></div></td></tr>
+        <tr><td>Aço CA-50 Ø 10</td><td class="d">1.435 kg</td><td class="d">R$ 10,1</td><td class="d">R$ 14,5 mil <span class="pct">(30%)</span></td><td><div class="barra"><i style="width:30%"></i></div></td></tr>
+        <tr><td>Aço CA-50 Ø 8</td><td class="d">168 kg</td><td class="d">R$ 11,6</td><td class="d">R$ 2,0 mil <span class="pct">(4%)</span></td><td><div class="barra"><i style="width:4%"></i></div></td></tr>
+        <tr><td>Concreto C40 lançado</td><td class="d">17,5 m³</td><td class="d">R$ 665</td><td class="d">R$ 11,6 mil <span class="pct">(24%)</span></td><td><div class="barra"><i style="width:24%"></i></div></td></tr>
+        <tr><td>Fôrma metálica</td><td class="d">119 m²</td><td class="d">R$ 43,2</td><td class="d">R$ 5,1 mil <span class="pct">(11%)</span></td><td><div class="barra"><i style="width:11%"></i></div></td></tr>
+        <tr class="gov"><td>Custo direto de uma longarina</td><td class="d"></td><td class="d"></td><td class="d">R$ 48,0 mil</td><td></td></tr>
       </tbody>
     </table>
     <div class="aviso"><b>Custo direto estimado da longarina pronta no canteiro.</b> Aço: 65% do custo. Preços de São Paulo, sem desoneração: SINAPI de 10/2026 e, na fôrma, SICRO de 07/2026. Material: 84%. Mão de obra: 16%. <b>BDI:</b> de 21% (TCU, Acórdão 2622/2013, média) a 30% (DNIT, obras de arte especiais), ou de R$ 58 mil a R$ 62 mil por longarina.</div>
@@ -473,8 +470,9 @@ mostrar: "a linha do total; depois a longarina e os números da direita"
   <div class="col">
     <div class="fig3d" style="flex: 1 1 0;"><VigaArmada /></div>
     <div class="nums" style="grid-template-columns: 1fr; gap: 6px;">
-      <div class="n"><div class="v">R$ 826 <small>por m²</small></div><div class="r">de tabuleiro; R$ 1.074 com BDI de 30%</div></div>
-      <div class="n" v-click><div class="v">R$ 62 mil</div><div class="r">com BDI de 30% (DNIT)</div></div>
+      <div class="n destaque"><div class="v">R$ 2,1 mil <small>por metro</small></div><div class="r">de longarina; R$ 2,5 a 2,7 mil com BDI</div></div>
+      <div class="n"><div class="v">R$ 826 <small>por m²</small></div><div class="r">de tabuleiro; R$ 1.000 a 1.074 com BDI</div></div>
+      <div class="n"><div class="v">R$ 58 a 62 mil</div><div class="r">por longarina com BDI de 21% (TCU) a 30% (DNIT)</div></div>
     </div>
   </div>
 </div>
@@ -484,7 +482,7 @@ mostrar: "a linha do total; depois a longarina e os números da direita"
 
 **Quem fala: Gustavo** · tempo 0:26 · acumulado 5:26
 
-Pelo SINAPI de outubro, uma longarina custa cerca de 48 mil reais de custo direto, e 65% disso é aço. São 826 reais por metro quadrado. [clique] Com o BDI do DNIT, de 30%, chega a 62 mil; com o do TCU, 58 mil.
+Pelo SINAPI de outubro, uma longarina custa cerca de 48 mil reais de custo direto, e 65% disso é aço. Dá 2,1 mil reais por metro de viga e 826 por metro quadrado de tabuleiro. Com o BDI, de 58 mil pelo TCU a 62 mil pelo DNIT.
 
 **Deixa:** continua o Gustavo. Há um clique neste slide, que mostra o preço com BDI. Fontes: DNIT, BDI de referência do SICRO para obras de arte especiais, médio porte, 30%; TCU, Acórdão 2622/2013, rodovias e ferrovias, média de 21% (endereços no PRECOS.md). Ao dizer "com o do TCU, 58 mil", avance para a análise crítica.
 -->
@@ -500,14 +498,18 @@ titulos: ["Custo por m² × vão: são curvas", "O que muda com outro vão ou ou
 mostrar: "em 2D, as curvas por altura se formando ponto a ponto; no clique, a superfície em 3D"
 ---
 
-<div class="g" style="grid-template-columns: 600px minmax(0,1fr); gap: 20px;">
-  <div style="position: relative; width:600px; height:400px;">
+<div class="g" style="grid-template-columns: 560px minmax(0,1fr); gap: 24px; align-items: center;">
+  <div style="position: relative; width:560px; height:373px;">
     <div v-click-hide="1" style="position:absolute; inset:0;"><CurvasCusto /></div>
     <div v-click="1" style="position:absolute; inset:0;"><Superficie /></div>
   </div>
   <div class="col" style="justify-content: center; gap: 14px;">
-    <div class="frase">Vão maior: viga mais cara, mas menos pilares. O mínimo viável fica em 23&nbsp;m e 1,95&nbsp;m: R$&nbsp;1.658 por m².</div>
-    <div class="mini">Custo direto da ponte por m² de tabuleiro, sem BDI, com a infraestrutura estimada. Vãos: divisões inteiras dos 92 m. Em bege, o gabarito não fecha; em hachura, não passa. Com 5 vãos, dois pilares caem na água. Curvas: alturas de 1,50 a 1,95 m, de 0,15 em 0,15; cinza tracejado, o gabarito não fecha. Estudo paramétrico.</div>
+    <div class="frase f14">Vão maior: viga mais cara, mas menos pilares. Acima de 23&nbsp;m a viga passaria de 1,95&nbsp;m e o gabarito não fecha. Mínimo viável: <b>23&nbsp;m, R$&nbsp;1.658 por m²</b>.</div>
+    <ul class="mini lista-14">
+      <li>Custo direto da ponte inteira por m², sem BDI.</li>
+      <li><b>Acima de 1,95&nbsp;m</b> (cinza no 2D, bege no 3D): o gabarito de 3,00&nbsp;m na cheia não fecha. <b>Abaixo de 1,80&nbsp;m</b>, as barras não cabem no talão; com 1,80, o estribo Ø&nbsp;10 c/10 não basta.</li>
+      <li><b>Por que vãos iguais:</b> com h&nbsp;≤&nbsp;1,95&nbsp;m o maior vão que passa é 23&nbsp;m, e 4&nbsp;×&nbsp;23 = 92. Com 4 vãos desiguais, um passaria de 23&nbsp;m; com 5, entra mais um pilar.</li>
+    </ul>
   </div>
 </div>
 
@@ -516,7 +518,7 @@ mostrar: "em 2D, as curvas por altura se formando ponto a ponto; no clique, a su
 
 **Quem fala: Gustavo** · tempo 0:30 · acumulado 5:56
 
-A solução poderia ser melhor? Na concepção, não. Cada altura de viga dá uma curva: vão maior deixa a viga mais cara, mas tira pilares, blocos e estacas, e o custo por metro quadrado cai até 23 metros. [clique] Na superfície, acima disso a viga não passa. O ponto viável mais baixo é o nosso, 1.658 reais por metro quadrado.
+A solução poderia ser melhor? Na concepção, não. Cada altura de viga dá uma curva: vão maior deixa a viga mais cara, mas tira pilares, blocos e estacas, e o custo cai. Acima de 23 metros a viga passaria de 1,95 e o gabarito não fecha; por isso os 4 vãos iguais de 23. [clique] Na superfície, o ponto viável mais baixo é o nosso, 1.658 reais por metro quadrado da ponte inteira.
 
 **Deixa:** continua o Gustavo. Ao dizer "por metro quadrado", avance para o aço.
 -->
@@ -529,16 +531,16 @@ tempo: 26
 mostrar: "a cascata em R$ mil por longarina; depois as duas conclusões embaixo"
 ---
 
-<div class="g" style="grid-template-rows: 262px auto auto; align-content: space-between; gap: 8px;">
+<div class="g" style="grid-template-rows: 290px auto auto; align-content: space-between; gap: 8px;">
   <div class="fig grafico-entrada"><img src="/img/s-estudo-cascata.png" alt="Custo direto de uma longarina, em R$ mil, reduzindo o aço em degraus, do adotado ao teto teórico"></div>
   <div class="nums" style="grid-template-columns: 1.3fr 1fr 1fr;">
-    <div class="n"><div class="v">1,0%</div><div class="r">sem a 18ª barra, com 45 cm de ancoragem e estribos ajustados</div></div>
-    <div class="n"><div class="v">3,2%</div><div class="r">se o CIA da viga fosse 1,0; a junta de P2 mantém o CIA</div></div>
-    <div class="n"><div class="v">10,6%</div><div class="r">teto teórico: armadura igual à necessária, sem barras comerciais</div></div>
+    <div class="n"><div class="v">1,0%</div><div class="r">tirar a 18ª barra, ter 45&nbsp;cm para ancorar no apoio (hoje 35) e ajustar os estribos</div></div>
+    <div class="n"><div class="v">3,2%</div><div class="r">e ainda usar CIA de 1,0 na viga, em vez de 1,25 junto de P2</div></div>
+    <div class="n"><div class="v">10,6%</div><div class="r">teto teórico: aço exatamente igual ao necessário em cada seção</div></div>
   </div>
   <div class="g" style="grid-template-columns: 1fr 1fr; gap: 20px;">
     <div class="frase" style="font-size: 21px;"><b>Concepção</b> (vão, altura, nº de vigas): o adotado é o ponto viável mais barato do estudo.</div>
-    <div class="frase" style="font-size: 21px;"><b>Detalhamento</b>, mesma geometria: cerca de 1% do aço; L1 com 174 kg/m³ contra 315 do Viaduto 1.</div>
+    <div class="frase" style="font-size: 21px;"><b>Detalhamento</b>, mesma geometria: cerca de 1% do aço. L1: 174&nbsp;kg/m³; Viaduto&nbsp;1: 315.</div>
   </div>
 </div>
 
@@ -562,12 +564,12 @@ mostrar: "a tabela calculado e estimado; embaixo, em destaque, o total com BDI; 
 
 <div class="g" style="grid-template-rows: auto auto auto auto; align-content: space-between; gap: 8px;">
   <table class="tab custo-ponte">
-    <thead><tr><th>Parcela, dois tabuleiros de 92 m</th><th>Origem</th><th class="d">Custo direto</th></tr></thead>
+    <thead><tr><th>Parcela, dois tabuleiros de 92 m</th><th>Origem</th><th class="d">Custo direto</th><th class="d">% do total</th><th style="width:24%;"></th></tr></thead>
     <tbody>
-      <tr><td>48 longarinas de R$ 48 mil</td><td>calculado</td><td class="d">R$ 2,30 milhões</td></tr>
-      <tr><td>Laje e transversinas</td><td>estimado</td><td class="d">R$ 0,73 milhão</td></tr>
-      <tr><td>Montagem: lançamento e aparelhos</td><td>estimado</td><td class="d">R$ 0,44 milhão</td></tr>
-      <tr><td>Infraestrutura</td><td>estimado</td><td class="d">R$ 0,39 a 1,27 milhão</td></tr>
+      <tr><td>48 longarinas de R$ 48 mil</td><td>calculado</td><td class="d">R$ 2,30 milhões</td><td class="d pct">49 a 60%</td><td class="pb"><div class="barra"><i style="width:49%"></i><i class="ext" style="left:49%; width:11%"></i></div></td></tr>
+      <tr><td>Laje e transversinas</td><td>estimado</td><td class="d">R$ 0,73 milhão</td><td class="d pct">15 a 19%</td><td class="pb"><div class="barra"><i style="width:15%"></i><i class="ext" style="left:15%; width:4%"></i></div></td></tr>
+      <tr><td>Montagem: lançamento e aparelhos</td><td>estimado</td><td class="d">R$ 0,44 milhão</td><td class="d pct">9 a 11%</td><td class="pb"><div class="barra"><i style="width:9%"></i><i class="ext" style="left:9%; width:2%"></i></div></td></tr>
+      <tr><td>Infraestrutura</td><td>estimado</td><td class="d">R$ 0,39 a 1,27 milhão</td><td class="d pct">10 a 27%</td><td class="pb"><div class="barra"><i style="width:10%"></i><i class="ext" style="left:10%; width:17%"></i></div></td></tr>
     </tbody>
   </table>
   <div class="total-ponte">

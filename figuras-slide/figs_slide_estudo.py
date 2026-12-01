@@ -22,7 +22,7 @@ def le(nome):
 
 
 # ------------------------------------------------------------------ cascata do aço no limite
-ROTULOS = {"a": "partida", "b": "sem a 18ª", "c": "45 cm", "d": "estribos", "e": "CIA 1,0", "f": "teto teórico"}
+ROTULOS = {"a": "projeto", "b": "sem a\n18ª barra", "c": "ancoragem\nde 45 cm", "d": "estribos\najustados", "e": "CIA 1,0\nna viga", "f": "teto\nteórico"}
 
 
 def fig_cascata():
@@ -31,8 +31,8 @@ def fig_cascata():
     taxa = [num(d["taxa_kg_m3"]) for d in deg]
     bdi = [num(d["preco_longarina_com_BDI"]) for d in deg]
     n = len(deg)
-    fig, ax = nova(920, 290)
-    y0 = min(custo) - 1500
+    fig, ax = nova(920, 330)
+    y0 = min(custo) - 2100
     for i, (d, c) in enumerate(zip(deg, custo)):
         if i:
             ant = custo[i - 1]
@@ -40,8 +40,8 @@ def fig_cascata():
             ax.bar(i, ant - c, bottom=c, width=0.5, color="white" if hach else "0.72", edgecolor="0.25", lw=1.0, hatch="///" if hach else None, zorder=2)
             ax.plot([i - 1 + 0.36, i - 0.25], [ant, ant], color="0.35", lw=0.9, ls="--", zorder=1)
         ax.plot([i - 0.36, i + 0.36], [c, c], color="black", lw=5.0 if i == 0 else 3.4, solid_capstyle="butt", zorder=3)
-        var = "" if i == 0 else f" ({br((c / custo[0] - 1) * 100, 1)}%)"
-        ax.text(i, c - 230, f"R$ {br(c / 1000, 1)} mil" if i == 0 else f"{br(c / 1000, 1)} mil{var}", ha="center", va="top", fontsize=FS,
+        var = "" if i == 0 else f"\n{br((c / custo[0] - 1) * 100, 1)}%"
+        ax.text(i, c - 230, f"R$ {br(c / 1000, 1)} mil" if i == 0 else f"{br(c / 1000, 1)} mil{var}", ha="center", va="top", fontsize=FS, linespacing=1.15,
                 fontweight="bold" if i == 0 else "normal", zorder=4, bbox=dict(facecolor="white", edgecolor="none", pad=0.6, alpha=0.9))
     ax.set_xticks(range(n))
     ax.set_xticklabels([ROTULOS[d["degrau"]] for d in deg])
@@ -51,13 +51,13 @@ def fig_cascata():
         ax.spines[sp].set_visible(False)
     tr = ax.get_xaxis_transform()
     for i in range(n):
-        ax.text(i, -0.17, f"{br(taxa[i], 1)} kg/m³", transform=tr, ha="center", va="top", fontsize=FS, color="0.25")
+        ax.text(i, -0.30, f"{br(taxa[i], 1)} kg/m³", transform=tr, ha="center", va="top", fontsize=FS, color="0.25")
         if bdi[i]:
-            ax.text(i, -0.31, f"BDI: {br(bdi[i] / 1000, 1)} mil", transform=tr, ha="center", va="top", fontsize=FS, color="0.25")
+            ax.text(i, -0.44, f"BDI: {br(bdi[i] / 1000, 1)} mil", transform=tr, ha="center", va="top", fontsize=FS, color="0.25")
     ax.text(n - 0.45, max(custo) + 300, "custo direto por longarina (R$ mil)", ha="right", va="top", fontsize=FS, color="0.25")
     ax.set_xlim(-0.55, n - 0.45)
     ax.set_ylim(y0, max(custo) + 350)
-    fig.subplots_adjust(left=0.005, right=0.995, top=0.985, bottom=0.31)
+    fig.subplots_adjust(left=0.005, right=0.995, top=0.985, bottom=0.36)
     return salva(fig, "s-estudo-cascata", 920)
 
 
@@ -228,7 +228,11 @@ def fig_parcelas():
 
 
 if __name__ == "__main__":
-    fig_parcelas()
-    fig_cascata()
-    fig_custo_vao()
-    fig_mapa()
+    import sys
+    if sys.argv[1:] == ["cascata"]:
+        fig_cascata()
+    else:
+        fig_parcelas()
+        fig_cascata()
+        fig_custo_vao()
+        fig_mapa()

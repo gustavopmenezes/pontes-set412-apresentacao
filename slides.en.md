@@ -419,19 +419,15 @@ mostrar: "the three large numbers; below, the scale with L1 among the other proj
     <div class="regua-tit">Is it a lot or a little? Girder steel ratio (kg/m³)</div>
     <div class="regua-trilho">
       <div class="faixa" style="left:7.4%; width:18.5%;"></div>
-      <div class="marca" style="left:25.6%;"></div><div class="rot ano n0 dir" style="right:74.8%;">2020</div>
-      <div class="marca" style="left:28.1%;"></div><div class="rot ano n0 dir" style="left:28.5%;">2019</div>
-      <div class="marca" style="left:65.9%;"></div><div class="rot ano n0" style="left:65.9%;">2018</div>
-      <div class="marca" style="left:94.4%;"></div><div class="rot ano n0 dir" style="right:5.6%;">Viaduct 1: 315</div>
-      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:58.4%;">L1: 174, same basis</div>
-      <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">L1: 189, with 15% margin</div>
-      <div class="tick" style="left:14.8%;">100</div>
-      <div class="tick" style="left:33.3%;">150</div>
-      <div class="tick" style="left:51.9%;">200</div>
-      <div class="tick" style="left:70.4%;">250</div>
-      <div class="tick" style="left:88.9%;">300</div>
+      <div class="marca" style="left:25.6%;"></div><div class="rot ano n0 dir" style="right:74.8%;">129 (2020)</div>
+      <div class="marca" style="left:28.1%;"></div><div class="rot ano n0 dir" style="left:28.5%;">136 (2019)</div>
+      <div class="marca" style="left:65.9%;"></div><div class="rot ano n0" style="left:65.9%;">238 (2018)</div>
+      <div class="marca" style="left:94.4%;"></div><div class="rot ano n0 dir" style="right:5.6%;">315 (Viaduct 1)</div>
+      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:58.4%;">174 (L1, same basis)</div>
+      <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">189 (L1, with 15% margin)</div>
+      <div class="tick faixa-v" style="left:16.6%;">80 to 130 (prestressed)</div>
     </div>
-    <p class="mini">Years: previous teams; they and the course's Viaduct 1 are without margin and with lap splices, like L1's 174; the 189 is the ratio required by the brief, with 15% margin. Gray band: 20 m prestressed girders, 80 to 130 of passive reinforcement (Coelho, 2023).</p>
+    <p class="mini">In parentheses: the year of the previous team or the project. All without margin and with lap splices, like L1's 174; 189 is the ratio in the brief, with 15% margin. Gray band: 20 m prestressed girders, passive reinforcement only, without the strands (Coelho, 2023).</p>
   </div>
 </div>
 
@@ -474,6 +470,7 @@ mostrar: "the total row; then the girder and the numbers on the right"
     <div class="fig3d" style="flex: 1 1 0;"><VigaArmada /></div>
     <div class="nums" style="grid-template-columns: 1fr; gap: 6px;">
       <div class="n"><div class="v">R$ 826 <small>per m²</small></div><div class="r">of deck; R$ 1,074 with 30% BDI</div></div>
+      <div class="n"><div class="v">R$ 2.1k <small>per meter</small></div><div class="r">of girder; R$ 2.7k with 30% BDI</div></div>
       <div class="n" v-click><div class="v">R$ 62 thousand</div><div class="r">with 30% BDI (DNIT)</div></div>
     </div>
   </div>

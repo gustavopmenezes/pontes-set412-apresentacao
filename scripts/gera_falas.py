@@ -45,6 +45,7 @@ def main():
 <p>{texto}</p></div></div>''')
     plano = markdown.markdown(PLANO_B.format(t15=soma(1, 5), t611=soma(6, 11), t1216=soma(12, 16), t17=soma(1, 7), t816=soma(8, 16), t116=soma(1, 16)),
                               extensions=["tables"])
+    respostas = markdown.markdown((RAIZ / "RESPOSTAS-01-12.md").read_text(encoding="utf8"))
     css = """
 @page { size: A4; margin: 9mm 11mm; }
 body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14pt; line-height: 1.3; color: #111; }
@@ -57,10 +58,12 @@ p { margin: 2pt 0 0; }
 .clique { background: #1f2a37; color: #fff; font-size: 11pt; padding: 0 4pt; border-radius: 2pt; white-space: nowrap; }
 .troca { margin: 3mm 0 1mm; padding: 1.5mm 3mm; background: #c0392b; color: #fff; font-weight: 700; font-size: 13pt; break-after: avoid; }
 .planob { break-before: page; font-size: 12pt; }
+.respostas { break-before: page; font-size: 12pt; line-height: 1.28; } .respostas h2 { font-size: 15pt; margin: 0 0 4pt; } .respostas p { margin: 0 0 5pt; } .respostas ul { margin: 0 0 5pt; padding-left: 14pt; }
 .planob table { border-collapse: collapse; width: 100%; } .planob th, .planob td { border-bottom: 0.5pt solid #bbb; padding: 3pt 5pt 3pt 0; text-align: left; vertical-align: top; }
 """
     corpo = (f'<h1>Falas da apresentação · Pontes de Concreto, Perfil 4 / Seção E0</h1>'
              f'<div class="troca">fala {html.escape(falados[0][0]["quem"])}</div>' + "\n".join(blocos)
+             + f'<div class="respostas">{respostas}</div>'
              + f'<div class="planob">{plano}</div>')
     pagina = f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Falas</title><style>{css}</style></head><body>{corpo}</body></html>'
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:

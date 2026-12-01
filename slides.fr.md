@@ -419,19 +419,15 @@ mostrar: "les trois grands chiffres ; en bas, la réglette avec L1 parmi les a
     <div class="regua-tit">Beaucoup ou peu ? Ratio d’acier de la poutre principale (kg/m³)</div>
     <div class="regua-trilho">
       <div class="faixa" style="left:7.4%; width:18.5%;"></div>
-      <div class="marca" style="left:25.6%;"></div><div class="rot ano n0 dir" style="right:74.8%;">2020</div>
-      <div class="marca" style="left:28.1%;"></div><div class="rot ano n0 dir" style="left:28.5%;">2019</div>
-      <div class="marca" style="left:65.9%;"></div><div class="rot ano n0" style="left:65.9%;">2018</div>
-      <div class="marca" style="left:94.4%;"></div><div class="rot ano n0 dir" style="right:5.6%;">Viaduc 1 : 315</div>
-      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:58.4%;">L1 : 174, même base</div>
-      <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">L1 : 189, avec 15% de marge</div>
-      <div class="tick" style="left:14.8%;">100</div>
-      <div class="tick" style="left:33.3%;">150</div>
-      <div class="tick" style="left:51.9%;">200</div>
-      <div class="tick" style="left:70.4%;">250</div>
-      <div class="tick" style="left:88.9%;">300</div>
+      <div class="marca" style="left:25.6%;"></div><div class="rot ano n0 dir" style="right:74.8%;">129 (2020)</div>
+      <div class="marca" style="left:28.1%;"></div><div class="rot ano n0 dir" style="left:28.5%;">136 (2019)</div>
+      <div class="marca" style="left:65.9%;"></div><div class="rot ano n0" style="left:65.9%;">238 (2018)</div>
+      <div class="marca" style="left:94.4%;"></div><div class="rot ano n0 dir" style="right:5.6%;">315 (Viaduc 1)</div>
+      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:58.4%;">174 (L1, même base)</div>
+      <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">189 (L1, avec 15% de marge)</div>
+      <div class="tick faixa-v" style="left:16.6%;">80 à 130 (précontraintes)</div>
     </div>
-    <p class="mini">Années : équipes précédentes ; elles et le Viaduc 1 du cours sont sans marge et avec recouvrements, comme le 174 de L1 ; le 189 est le ratio des consignes, avec 15% de marge. Bande grise : poutres précontraintes de 20 m, 80 à 130 d’armatures passives (Coelho, 2023).</p>
+    <p class="mini">Entre parenthèses : l’année de l’équipe précédente ou le projet. Tous sans marge et avec recouvrements, comme le 174 de L1 ; 189 est le ratio des consignes, avec 15% de marge. Bande grise : poutres précontraintes de 20 m, armatures passives seules, sans les torons (Coelho, 2023).</p>
   </div>
 </div>
 
@@ -474,6 +470,7 @@ mostrar: "la ligne du total ; ensuite la poutre principale et les chiffres de 
     <div class="fig3d" style="flex: 1 1 0;"><VigaArmada /></div>
     <div class="nums" style="grid-template-columns: 1fr; gap: 6px;">
       <div class="n"><div class="v">826 R$ <small>par m²</small></div><div class="r">de tablier ; 1 074 R$ avec BDI de 30%</div></div>
+      <div class="n"><div class="v">2 100 R$ <small>par mètre</small></div><div class="r">de poutre ; 2 700 R$ avec BDI de 30%</div></div>
       <div class="n" v-click><div class="v">62 000 R$</div><div class="r">avec BDI de 30% (DNIT)</div></div>
     </div>
   </div>
