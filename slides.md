@@ -666,11 +666,12 @@ Encerramento. Fica aberto durante as perguntas: a ponte em uso, vista da margem,
 olho: Apêndice
 title: Material da apresentação
 apoio: true
+routeAlias: ap-material
 quem: Gustavo
 ---
 
 <div class="links">
-  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/entrega4-rev3-pacote.pdf" target="_blank" rel="noopener"><span class="ic">📘</span><b>Relatório final</b><em>pacote da Entrega 4 corrigida, com as Entregas 1 a 3</em></a>
+  <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/relatorio-final.pdf" target="_blank" rel="noopener"><span class="ic">📘</span><b>Relatório final</b><em>Entregas 1 a 4, complementos após a apresentação e folhas</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Detalhamento.pdf" target="_blank" rel="noopener"><span class="ic">📐</span><b>Folha de detalhamento (A1)</b><em>armação da longarina</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Forma.pdf" target="_blank" rel="noopener"><span class="ic">📏</span><b>Folha de forma (A2)</b><em>forma da longarina</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/apresentacao-final.pdf" target="_blank" rel="noopener"><span class="ic">🖨️</span><b>Slides em PDF</b><em>esta apresentação</em></a>
@@ -690,6 +691,7 @@ Links para o material: relatório final, as duas folhas de desenho, os slides em
 olho: Apêndice · Contexto
 title: OpenBridges · o mercado das pontes no Brasil
 apoio: true
+routeAlias: ap-openbridges
 quem: Gustavo
 ---
 
@@ -710,6 +712,7 @@ Contexto de mercado, só se perguntarem. Dos contratos de ponte e viaduto public
 olho: Apêndice · 8 · Análise crítica
 title: Por que o custo por m² tem um mínimo em 23 m
 apoio: true
+routeAlias: ap-minimo23
 quem: Gustavo
 ---
 
@@ -736,23 +739,19 @@ quem: Gustavo
 
 <div class="g" style="grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 30px; align-content: center;">
   <div class="col">
-    <div class="tit2">O que vem a seguir</div>
-    <ol style="font-size:19px;">
-      <li>Tabela completa das 13 verificações</li>
-      <li>Fadiga das barras: os dois caminhos da Aula 8</li>
-      <li>Por que pré-moldada, armada e em seção I</li>
-      <li>Aparelho de neoprene e força horizontal</li>
-      <li>Aço no limite, degrau a degrau</li>
-      <li>Há alternativa mais barata?</li>
-      <li>E se mudasse a altura? (mapa vão × altura)</li>
-      <li>Etapas da obra no modelo 3D</li>
-      <li>Escalonamento e emendas, passo a passo</li>
-      <li>Relatório e folhas de desenho, com zoom</li>
-    </ol>
+    <div class="tit2">Por slide do corpo (clique para ir)</div>
+    <ul class="indice-ap">
+      <li><b>2 a 4 · Concepção:</b> <Link to="ap-planta">planta</Link> · <Link to="ap-leonhardt">esbeltez L/h</Link> · <Link to="ap-secao-i">por que seção I</Link> · <Link to="ap-continuidade">viga ou laje contínua</Link></li>
+      <li><b>5 · Método:</b> <Link to="ap-etapas3d">etapas em 3D</Link> · <Link to="ap-prazo">pelos dois lados e custo do desvio</Link></li>
+      <li><b>6 a 8 · Cargas e verificações:</b> <Link to="ap-verificacoes">Tabela 19</Link> · <Link to="ap-bf-d">bf e d por trecho</Link> · <Link to="ap-fadiga">fadiga das barras</Link> · <Link to="ap-aparelho">aparelho e forças horizontais</Link></li>
+      <li><b>9 a 11 · Detalhamento:</b> <Link to="ap-estribos">estribos ao longo da viga</Link> · <Link to="ap-emendas">escalonamento e emendas</Link> · <Link to="ap-documentos">relatório e folhas com zoom</Link></li>
+      <li><b>12 a 16 · Taxas e custo:</b> <Link to="ap-minimo23">mínimo em 23 m</Link> · <Link to="ap-altura">altura × custo</Link> · <Link to="ap-menos-aco">aço no limite</Link> · <Link to="ap-alternativas">alternativas</Link> · <Link to="ap-openbridges">OpenBridges</Link></li>
+      <li><b>Material:</b> <Link to="ap-material">links</Link> · <Link to="ap-ia">quanto custou a IA</Link></li>
+    </ul>
   </div>
   <div class="col">
     <div class="tit2">Como usar</div>
-    <p style="font-size:20px;">O Apêndice fica fora dos 7 minutos e serve aos 3 minutos de perguntas: quem apresentou o assunto vai direto ao slide.</p>
+    <p style="font-size:20px;">O Apêndice fica fora dos 7 minutos e serve às perguntas: quem apresentou o assunto vai direto ao slide. O relatório final traz os mesmos complementos (bf e d, estribos, continuidade, 23 m, prazo e uso de IA).</p>
   </div>
 </div>
 
@@ -765,9 +764,144 @@ quem: Gustavo
 -->
 
 ---
+olho: Apêndice · 6 · Desenhos de detalhamento
+title: Estribos ao longo da longarina
+apoio: true
+routeAlias: ap-estribos
+quem: João Victor
+---
+
+<div class="g" style="grid-template-rows: minmax(0,1fr) auto; gap: 6px; height: 100%;">
+  <div class="fig"><img src="/figs-complemento/estribos_elevacao.png" alt="Elevação da longarina de 23 m com cada estribo, as faixas c/10, c/12,5, c/15 e c/20 e o Asw/s necessário e adotado"></div>
+  <div class="mini">Escala vertical exagerada. 2 ramos de Ø 10 na alma (N7) e o estribo do talão (N8), simétricos: c/10 até 3,45 m de cada apoio, c/12,5 até 5,00 m (lado de P2: 18,00 a 19,55 m), c/15 até 6,90 m e c/20 no miolo. O mais justo é o c/12,5 em x = 19,55 m: 12,44 para 12,56 cm²/m (razão 0,99), por causa da fadiga com o CIA de 1,25 junto da junta de P2.</div>
+</div>
+
+<!--
+[Apêndice · João Victor]
+
+**Slide do Apêndice** · quem responde: João Victor
+
+Os estribos ao longo da viga, com a altura exagerada para caber. Em cima, o necessário e o adotado: a linha cheia vermelha é ELU mais fadiga, a tracejada é só ELU. Perto dos apoios quem manda é a fadiga; no miolo, o mínimo, com c/20. Do lado de P2 o necessário é maior por causa do CIA de 1,25.
+-->
+
+---
+olho: Apêndice · 5 · Resultados das verificações
+title: "Seção composta: bf e d em cada trecho"
+apoio: true
+routeAlias: ap-bf-d
+quem: João Victor
+---
+
+<div class="g" style="grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); gap: 20px; height: 100%;">
+  <div class="fig"><img src="/figs-complemento/bf_d_trechos.png" alt="Seção composta com bf = 191,5 cm e d = 209,75 cm; d de flexão por trecho, de 209,75 a 212,75 cm, e d do cortante constante"></div>
+  <div class="col" style="font-size:18px; line-height:1.35; align-self:center;">
+    <p><b>Seção composta:</b> viga I de 195 cm + laje de 25 cm moldada no local (pré-laje incluída) = 220 cm.</p>
+    <p><b>b<sub>f</sub> = 191,5 cm</b> em todo o vão: 20 + 131,5 + 40 (NBR 6118, 14.6.2.2, a = L = 23 m).</p>
+    <p><b>d de flexão</b> pelas barras de cada trecho: 209,75 (18 Ø 25) a 212,75 cm (10 Ø 25), só 1,4% de variação.</p>
+    <p><b>d do cortante = 209,75 cm</b>, da seção composta: a treliça se forma com a laje. V<sub>Rd2</sub> = 2.718 kN e V<sub>c0</sub> = 441,6 kN; ligação mesa-alma com 4,69 cm²/m junto de P2.</p>
+    <p class="mini">Meio do vão: M<sub>d</sub> = 7.282 kN·m, x = 9,5 cm (LN na laje, T falsa), z = 206 cm.</p>
+  </div>
+</div>
+
+<!--
+[Apêndice · João Victor]
+
+**Slide do Apêndice** · quem responde: João Victor
+
+O professor perguntou qual altura útil usamos no cortante. Usamos a da seção composta, viga mais laje: d de 209,75 centímetros, igual em todas as seções. A largura colaborante é de 191,5 centímetros em todo o vão. O d de flexão muda pouco, de 209,75 a 212,75, conforme as barras que chegam.
+-->
+
+---
+olho: Apêndice · 2 · Seção e sistema estrutural
+title: Viga contínua ou laje contínua
+apoio: true
+routeAlias: ap-continuidade
+quem: Fabio
+---
+
+<div class="g" style="grid-template-columns: 1fr 1fr; gap: 30px; align-content: center;">
+  <div class="col" style="font-size:18.5px; line-height:1.35;">
+    <div class="tit2">O que fizemos: só a laje é contínua</div>
+    <ul>
+      <li>Longarinas biapoiadas de 22,96 m; laje contínua sobre P1 e P3; juntas em E1, P2 e E2.</li>
+      <li>A laje liga o tabuleiro na horizontal, mas não passa momento de uma viga para a outra: valem as contas de viga biapoiada.</li>
+      <li>Frenagem no trecho E1 a P2 (46 m): 165 kN, dividida pela rigidez dos apoios em 53, 75 e 37 kN; distorção do neoprene de 0,27 para 0,5.</li>
+    </ul>
+  </div>
+  <div class="col" style="font-size:18.5px; line-height:1.35;">
+    <div class="tit2">Se a viga fosse contínua (qualitativo, não calculado)</div>
+    <ul>
+      <li><b>Ganha:</b> sai a junta de P2; momento negativo nos apoios e menos momento positivo e flecha no vão; tabuleiro mais rígido, a frenagem se divide por cinco apoios.</li>
+      <li><b>Paga:</b> armadura negativa sobre os pilares; retração e fluência na ligação (a viga pré-moldada continua encurtando); mais uma etapa concretada no local, no caminho crítico.</li>
+    </ul>
+  </div>
+</div>
+
+<!--
+[Apêndice · Fabio]
+
+**Slide do Apêndice** · quem responde: Fabio
+
+Só a laje é contínua, sobre P1 e P3; as vigas são biapoiadas. O professor confirmou que, assim, valem as nossas contas. Se fizéssemos a viga contínua, sairia a junta de P2 e cairia o momento no vão, mas precisaríamos de armadura negativa, de verificar retração e fluência na ligação e de mais uma etapa de obra.
+-->
+
+---
+olho: Apêndice · 3 · Método construtivo
+title: "Pelos dois lados: prazo e custo do desvio"
+apoio: true
+routeAlias: ap-prazo
+quem: Fabio
+---
+
+<div class="g" style="grid-template-rows: auto auto auto; gap: 14px; align-content: center;">
+  <div class="nums" style="grid-template-columns: repeat(3, 1fr); gap: 8px 22px;">
+    <div class="n"><div class="v">22 → 20 sem.</div><div class="r">2ª fôrma e 2ª treliça entrando por E2: o lançamento cai de 4 para 2 semanas; os pilares só ficam prontos na semana 11</div></div>
+    <div class="n destaque"><div class="v">R$ 2,1 mi/semana</div><div class="r">cenário: tráfego desviado durante a obra; 2 semanas a menos valem cerca de R$ 4,3 milhões</div></div>
+    <div class="n"><div class="v">&lt; 2 dias</div><div class="r">de desvio pagam outra montagem inteira (R$ 442 mil nos dois tabuleiros, estudo paramétrico)</div></div>
+  </div>
+  <div class="frase">Obra de arte é investimento público: o prazo tem um custo social, pago por quem usa a travessia, que não aparece no orçamento da construtora.</div>
+  <p class="mini">Cenário, porque esta travessia é nova: hipóteses do grupo de 10.000 veículos/dia (20% pesados), desvio de 15 km a 60 km/h. Custo operacional de R$ 0,41/km (automóvel) e R$ 3,15/km (caminhão de 5 eixos), Pompermayer (Ipea, 2016), HDM-4 calibrado pelo DNIT; valor do tempo de R$ 31,63/h, Infra S.A. (2022); 2,3 pessoas por automóvel. Valores sem atualização: só a ordem de grandeza vale. Com a infraestrutura também pelos dois lados, o teto seria de até 7 semanas, não estimado. Detalhes no relatório final, item 5 dos complementos.</p>
+</div>
+
+<!--
+[Apêndice · Fabio]
+
+**Slide do Apêndice** · quem responde: Fabio
+
+O professor lembrou que o custo da obra não é só o orçamento: conta quanto custa a rodovia ficar fechada. Com uma segunda fôrma e uma segunda treliça entrando por E2, a obra cai de 22 para 20 semanas; mais que isso pede fazer também os pilares pelos dois lados. Num cenário de desvio de 10 mil veículos por dia, cada semana custa uns 2 milhões aos usuários, então a segunda frente se paga em menos de dois dias.
+-->
+
+---
+olho: Apêndice · Ferramentas
+title: Quanto custou a IA
+apoio: true
+routeAlias: ap-ia
+quem: Gustavo
+---
+
+<div class="g" style="grid-template-rows: auto auto auto; gap: 16px; align-content: center;">
+  <div class="nums" style="grid-template-columns: repeat(3, 1fr); gap: 8px 22px;">
+    <div class="n"><div class="v">≈ 2,9 mi</div><div class="r">tokens escritos pelo modelo (Claude Code), em 55 sessões cujo assunto principal foi Pontes</div></div>
+    <div class="n"><div class="v">≈ 45 mi</div><div class="r">tokens de contexto novo lidos, mais 1,6 bilhão relidos do cache</div></div>
+    <div class="n"><div class="v">≈ 30 h</div><div class="r">de processamento: soma dos intervalos de até 5 min entre mensagens</div></div>
+  </div>
+  <div class="frase">Pela assinatura mensal, sem custo por token. Cada número foi conferido contra a apostila, as aulas e a norma.</div>
+  <p class="mini">Contagem mínima, dos registros locais de 14/09 a 01/12/2026: ficam de fora as sessões que misturaram outros assuntos, as de antes de 14/09 (não guardadas) e as de outras ferramentas (81 sessões do Codex citam o projeto). Os scripts, as figuras e os slides estão no repositório do projeto.</p>
+</div>
+
+<!--
+[Apêndice · Gustavo]
+
+**Slide do Apêndice** · quem responde: Gustavo
+
+O professor perguntou quanto gastamos com a IA. Pelos registros, só nas sessões de Pontes, foram uns 3 milhões de tokens escritos e umas 30 horas de processamento, pela assinatura mensal. É uma contagem mínima.
+-->
+
+---
 olho: Apêndice · 2 · Concepção
 title: Esbeltez L/h segundo Leonhardt
 apoio: true
+routeAlias: ap-leonhardt
 quem: Gustavo
 ---
 
@@ -791,6 +925,7 @@ Leonhardt trata a esbeltez como critério estético; a faixa de 10 a 15 da apost
 olho: Apêndice · 5 · Resultados das verificações
 title: Verificações da L1 · Tabela 19 do memorial
 apoio: true
+routeAlias: ap-verificacoes
 quem: João Victor
 ---
 
@@ -829,6 +964,7 @@ Se pedirem uma verificação que não está no slide 6, ela está aqui, com a se
 olho: Apêndice · 5 · Fadiga das barras de flexão
 title: Fadiga das barras pelos dois métodos da Aula 8
 apoio: true
+routeAlias: ap-fadiga
 quem: João Victor
 ---
 
@@ -868,6 +1004,7 @@ A Aula 8 mostra dois caminhos para a tensão nas barras. O simplificado usa o br
 olho: Apêndice · 2 · Seção e sistema estrutural
 title: Por que adotamos longarinas I pré-moldadas
 apoio: true
+routeAlias: ap-secao-i
 quem: Fabio
 ---
 
@@ -901,6 +1038,7 @@ A longarina é pré-moldada de concreto armado, não protendida. Pré-moldada po
 olho: Apêndice · Aparelho de apoio
 title: Aparelho de apoio de 30 × 30 cm
 apoio: true
+routeAlias: ap-aparelho
 quem: Fabio
 ---
 
@@ -937,6 +1075,7 @@ As ações horizontais seguem o método da Aula 13. O aparelho de 30 por 30 rece
 olho: Apêndice · 8 · Aço no limite
 title: Consumo e custo com menos aço
 apoio: true
+routeAlias: ap-menos-aco
 quem: Gustavo
 ---
 
@@ -971,6 +1110,7 @@ Esta é a conta da cascata, feita no estudo paramétrico. Sem a barra da simetri
 olho: Apêndice · 8 · Análise crítica
 title: Custo da superestrutura e da ponte inteira
 apoio: true
+routeAlias: ap-alternativas
 quem: Gustavo
 ---
 
@@ -1002,6 +1142,7 @@ O estudo repete as verificações da Entrega 4 para outros vãos, alturas e seç
 olho: Apêndice · 8 · Estudo paramétrico
 title: Como a altura da viga afeta o custo
 apoio: true
+routeAlias: ap-altura
 quem: Gustavo
 ---
 
@@ -1022,6 +1163,7 @@ Cada casa do mapa é uma combinação de vão e altura, com seis longarinas e a 
 olho: Apêndice · 3 · Método construtivo
 title: Etapas da obra em 3D
 apoio: true
+routeAlias: ap-etapas3d
 quem: Fabio
 ---
 
@@ -1041,6 +1183,7 @@ O modelo monta a obra na ordem do memorial: fundações, pilares e travessas, at
 olho: Apêndice · 6 · Desenhos de detalhamento
 title: Escalonamento e emendas
 apoio: true
+routeAlias: ap-emendas
 quem: João Victor
 ---
 
@@ -1067,10 +1210,11 @@ Para quem responder sobre este diagrama: a linha vermelha é a armadura necessá
 olho: Apêndice · Documentos
 title: Relatório e folhas de desenho
 apoio: true
+routeAlias: ap-documentos
 quem: João Victor
 ---
 
-<VisorPdf :docs="[{ nome: 'Folha de detalhamento (A1)', arquivo: 'Entrega4-Folha-Detalhamento.pdf' }, { nome: 'Folha de forma (A2)', arquivo: 'Entrega4-Folha-Forma.pdf' }, { nome: 'Relatório (pacote)', arquivo: 'entrega4-rev3-pacote.pdf' }]" />
+<VisorPdf :docs="[{ nome: 'Folha de detalhamento (A1)', arquivo: 'Entrega4-Folha-Detalhamento.pdf' }, { nome: 'Folha de forma (A2)', arquivo: 'Entrega4-Folha-Forma.pdf' }, { nome: 'Relatório final', arquivo: 'relatorio-final.pdf' }]" />
 
 <!--
 [Apêndice · João Victor]
@@ -1084,6 +1228,7 @@ As duas folhas e o relatório, para mostrar detalhes nas perguntas: roda do mous
 olho: Apêndice · Concepção
 title: A ponte em planta
 apoio: true
+routeAlias: ap-planta
 quem: Fabio
 ---
 

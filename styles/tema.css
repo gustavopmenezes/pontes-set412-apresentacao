@@ -441,3 +441,11 @@ html:not([lang^="pt"]) .total-ponte { padding-top: 8px; padding-bottom: 8px; }
 .s9 .comp { font-size: 16.5px; row-gap: 1px; }
 .s9 .comp .barra { height: 15px; }
 .s9 .n.g3 .v { font-size: 52px; }
+
+/* índice do apêndice com links */
+.indice-ap { font-size: 17.5px; line-height: 1.35; padding-left: 18px; margin: 0; }
+.indice-ap li { margin-bottom: 7px; }
+.indice-ap a { color: #1f4e79; text-decoration: underline; }
+
+/* método construtivo: destaque do asterisco */
+.hip .ast { color: #c0392b; }
