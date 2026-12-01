@@ -668,6 +668,7 @@ quem: Gustavo
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/Entrega4-Folha-Forma.pdf" target="_blank" rel="noopener"><span class="ic">📏</span><b>Folha de forma (A2)</b><em>forma da longarina</em></a>
   <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/apresentacao-final.pdf" target="_blank" rel="noopener"><span class="ic">🖨️</span><b>Slides em PDF</b><em>esta apresentação</em></a>
   <a href="https://github.com/gustavopmenezes/pontes-set412-apresentacao" target="_blank" rel="noopener"><span class="ic">💻</span><b>Repositório</b><em>o código dos slides, das figuras e do conferidor de números</em></a>
+  <a href="https://gustavopmenezes.github.io/openbridges/painel.html" target="_blank" rel="noopener"><span class="ic">🌉</span><b>OpenBridges</b><em>pontes do Brasil: market share, 8.373 pontos no mapa e custos</em></a>
 </div>
 
 <!--
@@ -675,7 +676,27 @@ quem: Gustavo
 
 **Slide do Apêndice** · quem responde: Gustavo
 
-Links para o material: briefing, falas, relatório final, as duas folhas de desenho, os slides em PDF e o repositório. Abrem em nova aba.
+Links para o material: briefing, falas, relatório final, as duas folhas de desenho, os slides em PDF, o repositório e o OpenBridges. Abrem em nova aba.
+-->
+
+---
+olho: Apêndice · Contexto
+title: OpenBridges · o mercado das pontes no Brasil
+apoio: true
+quem: Gustavo
+---
+
+<div class="g" style="grid-template-rows: 1fr auto; gap: 6px; height: 100%;">
+  <iframe src="https://gustavopmenezes.github.io/openbridges/painel.html?embed=1" title="Painel OpenBridges" loading="lazy" style="width:125%; height:125%; transform:scale(.8); transform-origin:0 0; border:1.5px solid #c9ced6; border-radius:8px; background:#fff;"></iframe>
+  <div class="mini">Painel ao vivo (role dentro do quadro). Contratos de OAE no PNCP e 8.373 OAEs federais do DNIT. <a href="https://gustavopmenezes.github.io/openbridges/painel.html" target="_blank" rel="noopener">Abrir em tela cheia</a>.</div>
+</div>
+
+<!--
+[Apêndice · Gustavo]
+
+**Slide do Apêndice** · quem responde: Gustavo
+
+Contexto de mercado, só se perguntarem. Dos contratos de ponte e viaduto publicados no PNCP, nenhuma construtora passa de uns 8%: são centenas de empresas regionais disputando, mercado desconcentrado. O contrato mediano fica perto de 700 mil reais; a nossa ponte, de 40 metros, cairia na faixa de 1 a 5 milhões. No mapa, as 8.373 obras de arte do DNIT e as 38 pontes entre São Carlos e Bauru, com Street View em cada uma.
 -->
 
 ---
