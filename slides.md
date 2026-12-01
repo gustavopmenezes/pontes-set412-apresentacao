@@ -276,7 +276,7 @@ tempo: 12
 mostrar: "de passagem: a rigidez e a parcela de cada apoio, o centro elástico e as duas verificações do neoprene"
 ---
 
-<div class="g" style="grid-template-rows: 236px auto auto; align-content: space-between; gap: 6px;">
+<div class="g s-horiz-g" style="grid-template-rows: 280px auto auto auto; align-content: space-between; gap: 2px;">
   <div class="fig"><img src="/img/s-horiz.png" alt="Trecho contínuo E1-P1-P2 com a frenagem de 165 kN, o centro elástico a 20,7 m de E1 e a força em cada apoio: E1 146 kN, P1 90 kN, P2 115 kN"></div>
   <table class="tab fm">
     <thead><tr><th>Apoio do trecho E1-P2</th><th class="d">Rigidez <K f="k" /></th><th class="d">Parcela</th><th class="d">Frenagem</th><th class="d">Temperatura</th><th class="d">Total</th><th class="d">Neoprene</th></tr></thead>
@@ -286,7 +286,8 @@ mostrar: "de passagem: a rigidez e a parcela de cada apoio, o centro elástico e
       <tr><td>P2: 6 aparelhos + 3 pilares</td><td class="d">10.300 kN/m</td><td class="d">22%</td><td class="d">37 kN</td><td class="d">78 kN</td><td class="d">115 kN</td><td class="d">σ = 10,9 de 11 MPa</td></tr>
     </tbody>
   </table>
-  <p class="mini">Atividade 3: neoprene <K f="G\,A/h" /> em série com os pilares <K f="3EI/L^3" />; a frenagem se divide pela rigidez (53 + 75 + 37 = 165 kN). Temperatura e retração partem do centro elástico e se equilibram (93 = 15 + 78); em cada apoio somam-se à frenagem no sentido desfavorável. Acima de 11 MPa o neoprene esmagaria e abaularia, deslizaria e travaria o giro da viga (Aulas 12 e 13).</p>
+  <div class="xce"><K f="x_{CE} = \sum k_i\,x_i \,/\, \sum k_i = (15.000 \cdot 0 + 21.200 \cdot 23 + 10.300 \cdot 46) \,/\, 46.500 = 20{,}7\ \text{m}" /></div>
+  <p class="mini">Rigidez (Atividade 3): neoprene <K f="G\,A/h" /> em série com os pilares <K f="3EI/L^3" />; temperatura e retração partem do centro elástico e se equilibram (93 = 15 + 78).</p>
 </div>
 
 <!--

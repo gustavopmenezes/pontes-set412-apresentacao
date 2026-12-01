@@ -10,6 +10,9 @@ permissions:
   pages: write
   id-token: write
 
+env:
+  LINGUAS: pt,en,es,fr,ru
+
 concurrency:
   group: pages
   cancel-in-progress: true
@@ -25,7 +28,23 @@ jobs:
           node-version: 20
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm exec slidev build --base /pontes-set412-apresentacao/
+      - name: Versão em português (raiz)
+        run: pnpm exec slidev build --base /pontes-set412-apresentacao/
+        env:
+          VITE_LINGUAS: ${{ env.LINGUAS }}
+      - name: Versões traduzidas (/en/, /es/, /fr/, /ru/)
+        run: |
+          for l in en es fr ru; do
+            if [ -f "slides.$l.md" ]; then
+              OG_BASE="/pontes-set412-apresentacao/$l/" pnpm exec slidev build "slides.$l.md" --base "/pontes-set412-apresentacao/$l/" --out "dist/$l"
+              # os PDFs ficam só na raiz (o visor das versões traduzidas lê de lá)
+              find "dist/$l" -maxdepth 1 -name '*.pdf' -delete
+              rm -rf "dist/$l/ensaio"
+              cp "dist/$l/index.html" "dist/$l/404.html"
+            fi
+          done
+        env:
+          VITE_LINGUAS: ${{ env.LINGUAS }}
       - run: cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v3
         with:

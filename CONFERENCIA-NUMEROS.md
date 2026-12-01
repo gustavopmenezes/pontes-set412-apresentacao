@@ -4,8 +4,8 @@ Gerado por `scripts/confere_numeros.py`. Não editar à mão.
 
 - Memorial conferido: `entrega-4/rev3-desenhos/ENTREGA 4 - PONTES DE CONCRETO - PACOTE.pdf` (revisão 3: arranjo simétrico, estribos abertos e forma da viga), 91 páginas, salvo em 30/11/2026 22:32, sha256 `8500d555ef6d3fda`.
 - Se o pacote for gerado de novo depois dessa data, rode o script outra vez.
-- Valores procurados na página citada do pacote: 320. Valores derivados, com a conta refeita: 192.
-- Números varridos: 631 em slides.md (slides e notas); 768 em PERGUNTAS.md; 324 em explicacoes/pt.json (painel Notas); 153 em BRIEFING.md. Todo número fora das duas tabelas abaixo é acusado como erro.
+- Valores procurados na página citada do pacote: 320. Valores derivados, com a conta refeita: 193.
+- Números varridos: 634 em slides.md (slides e notas); 768 em PERGUNTAS.md; 324 em explicacoes/pt.json (painel Notas); 153 em BRIEFING.md. Todo número fora das duas tabelas abaixo é acusado como erro.
 - Barrinhas dos slides conferidas contra o número ao lado: 29.
 - Regra da fala: todo número citado na nota de um slide está escrito no próprio slide, igual ou arredondado (conferido slide a slide). Nos slides com componente que desenha os números (abertura narrada e superfície de custo), valem os números desenhados: Abertura: 15,15, 30,40, 4,65, 8,87, 82, 0, 92, 100, 23; Superficie: 1.658, 23,00, 1,95; MetodoConstrutivo: 437, 48, 30, 5, 22, 2, 10; -e4-estribos-soltos.png: 10, 209, 33, 17, 90, 53, 20,4, 59,5, 146, 135, 93, 9, 8, 15, 269, 233, 17,5; -horiz.png: 165, 146, 90, 115, 53, 93, 75, 15, 37, 78, 20,7.
 - Endereços dos pacotes oficiais dos preços: SINAPI 10/2026, https://www.caixa.gov.br/Downloads/sinapi-relatorios-mensais/SINAPI-2026-10-formato-xlsx.zip ; SICRO SP 07/2026, https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/custos-referenciais/sistemas-de-custos/sicro/relatorios/relatorios-sicro/sudeste/sao-paulo/2026/julho/sp-07-2026.7z . O custo do slide é o da Tabela 18 do memorial (p. 85).
@@ -503,6 +503,7 @@ Não estão impressos no memorial com essa forma. A conta parte de valores do me
 | 36,6 | frenagem no apoio P2, lado de E1, kN | `NEO['fren']['P2']` = 36.63 | idem | confere |
 | 93,1 | temperatura e retração em E1, kN | `NEO['temp']['E1']` = 93.08 | k·ε·|x − xce| | confere |
 | 14,7 | temperatura e retração em P1, kN | `NEO['temp']['P1']` = 14.7 | idem | confere |
+| 46.500 | soma das rigidezes do trecho E1-P2, kN/m (arredondada) | `sum(NEO['k'].values()) * 100` = 4.648e+04 | 15.000 + 21.200 + 10.300 | confere |
 | 15.000 | rigidez de E1, kN/m | `NEO['k']['E1'] * 100` = 1.5e+04 | 6 × G·A/h | confere |
 | 21.200 | rigidez de P1, kN/m | `NEO['k']['P1'] * 100` = 2.116e+04 | 12 aparelhos em série com 3 pilares 3EI/L³ | confere |
 | 10.300 | rigidez de P2 no trecho, kN/m | `NEO['k']['P2'] * 100` = 1.032e+04 | 6 aparelhos em série com metade dos 3 pilares | confere |

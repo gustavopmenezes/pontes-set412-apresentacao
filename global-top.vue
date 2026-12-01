@@ -23,5 +23,5 @@ onBeforeUnmount(() => window.removeEventListener('keydown', tecla))
 </template>
 
 <style scoped>
-.aviso-leve { position: fixed; right: 12px; top: 42px; z-index: 60; font: 13px 'Source Sans 3', sans-serif; color: #8a929c; }
+.aviso-leve { position: fixed; right: 12px; top: 66px; z-index: 60; font: 13px 'Source Sans 3', sans-serif; color: #8a929c; }
 </style>

@@ -9,7 +9,7 @@ import ru from './i18n/ru.json'
 export const LINGUAS = ['pt', 'en', 'es', 'fr', 'ru'] as const
 export type Lingua = typeof LINGUAS[number]
 /** Versões já publicadas (o seletor só mostra estas). */
-export const PUBLICADAS: readonly string[] = ['pt']
+export const PUBLICADAS: readonly string[] = String(import.meta.env.VITE_LINGUAS || 'pt').split(',').map(s => s.trim()).filter(Boolean)
 const DIC: Record<string, Record<string, string>> = { en, es, fr, ru }
 
 export function lingua(): Lingua {
@@ -41,4 +41,11 @@ export function traduzArvore(raiz: Node) {
     if (t && t !== k) trocas.push([n, s.replace(k, t)])
   }
   for (const [n, s] of trocas) n.textContent = s
+}
+
+/** Raiz do site (o base sem o /<língua>/ das versões traduzidas): os PDFs ficam só na raiz. */
+export function raizSite(): string {
+  const base = import.meta.env.BASE_URL
+  const l = lingua()
+  return l === 'pt' ? base : base.replace(new RegExp(`${l}/?$`), '')
 }

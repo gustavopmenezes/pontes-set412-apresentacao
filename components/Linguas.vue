@@ -37,7 +37,7 @@ onBeforeUnmount(() => { obs?.disconnect(); if (pendente) cancelAnimationFrame(pe
 </template>
 
 <style scoped>
-.linguas { position: fixed; right: 92px; top: 11px; z-index: 60; font: 600 13px 'Source Sans 3', sans-serif; color: #8a929c; opacity: 0.8; }
+.linguas { position: fixed; right: 14px; top: 46px; z-index: 60; font: 600 13px 'Source Sans 3', sans-serif; color: #8a929c; opacity: 0.8; }
 .linguas a { color: #8a929c; text-decoration: none; padding: 0 1px; }
 .linguas a.on { color: #1f2a37; }
 .linguas a:hover { color: #1f2a37; text-decoration: underline; }

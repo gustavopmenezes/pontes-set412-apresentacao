@@ -513,6 +513,7 @@ DERIVADOS = [
     ("36,6", "frenagem no apoio P2, lado de E1, kN", "NEO['fren']['P2']", "idem"),
     ("93,1", "temperatura e retração em E1, kN", "NEO['temp']['E1']", "k·ε·|x − xce|"),
     ("14,7", "temperatura e retração em P1, kN", "NEO['temp']['P1']", "idem"),
+    ("46.500", "soma das rigidezes do trecho E1-P2, kN/m (arredondada)", "sum(NEO['k'].values()) * 100", "15.000 + 21.200 + 10.300"),
     ("15.000", "rigidez de E1, kN/m", "NEO['k']['E1'] * 100", "6 × G·A/h"),
     ("21.200", "rigidez de P1, kN/m", "NEO['k']['P1'] * 100", "12 aparelhos em série com 3 pilares 3EI/L³"),
     ("10.300", "rigidez de P2 no trecho, kN/m", "NEO['k']['P2'] * 100", "6 aparelhos em série com metade dos 3 pilares"),

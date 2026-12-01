@@ -392,3 +392,17 @@ p.fx { font-size: 19px; }
 .evita-tit { font-size: 18px; font-weight: 700; color: #c0392b; }
 .evita ul { margin: 2px 0 0; padding-left: 18px; font-size: 18px; line-height: 1.22; }
 .evita li { margin: 0 0 2px; }
+
+.xce { font-size: 18px; text-align: center; color: #1846b8; }
+.s-horiz-g .tab.fm td, .s-horiz-g .tab.fm th { padding-top: 2px; padding-bottom: 2px; }
+.s-horiz-g .mini { line-height: 1.22; }
+/* versões traduzidas: textos mais longos */
+html:not([lang^="pt"]) .total-ponte { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+html:not([lang^="pt"]) .total-ponte .lado b { white-space: normal; }
+html:not([lang^="pt"]) .total-ponte .centro .v { font-size: 36px; }
+html:not([lang^="pt"]) .tab.custo-ponte { table-layout: fixed; }
+html:not([lang^="pt"]) .metodo .linha { font-size: 18px; line-height: 1.1; }
+html:not([lang^="pt"]) .metodo .cartoes li { padding-top: 1px; padding-bottom: 2px; }
+html:not([lang^="pt"]) .metodo .hip { font-size: 18px; line-height: 1.18; }
+html:not([lang^="pt"]) .frase.grande { font-size: 21px; }
+html:not([lang^="pt"]) .total-ponte { padding-top: 8px; padding-bottom: 8px; }

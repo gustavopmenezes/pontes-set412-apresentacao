@@ -6,6 +6,7 @@ import { computed, nextTick, onBeforeUnmount, ref, shallowRef, watch } from 'vue
 import { useIsSlideActive, useNav, useSlideContext } from '@slidev/client'
 import * as pdfjs from 'pdfjs-dist'
 import workerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
+import { raizSite, tr } from './i18n'
 
 pdfjs.GlobalWorkerOptions.workerSrc = workerUrl
 
@@ -14,7 +15,7 @@ const { isPrintMode } = useNav()
 const { $renderContext } = useSlideContext()
 const ativo = useIsSlideActive()
 const vivo = computed(() => ativo.value && !isPrintMode.value && ['slide', 'presenter'].includes($renderContext.value))
-const base = import.meta.env.BASE_URL
+const base = raizSite()
 
 const aba = ref(0)
 const pagina = ref(1)
