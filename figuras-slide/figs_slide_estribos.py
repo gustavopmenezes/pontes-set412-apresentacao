@@ -1,5 +1,5 @@
 """Estribos da longarina desenhados soltos, lado a lado, com os trechos cotados e os ângulos marcados (revisão 3:
-E4 9.4 e Figura 9, p. 74 e 75; folha 1/2, detalhe dos estribos e nota dos ganchos: N7 a 90°, N8 a 146°, N11 a 135°).
+E4 9.4 e Figura 9, p. 74 e 75; folha 1/2, detalhe dos estribos e nota dos ganchos: N7 a 90°, N8 a 146°; N11 pela mísula superior, como na folha 1/2 final).
 Medidas pelos eixos, em cm. O ramo vertical do N7 (209 cm) é desenhado interrompido.
 Uso:  python -B -X utf8 figs_slide_estribos.py
 """
@@ -79,20 +79,19 @@ def fig_estribos():
     ax.plot([ix - 1.0 * k, ix - 1.0 * k, ix + 6 * k], [iy + 4 * k, iy - 1 * k, iy - 8.5 * k], color=AZUL, lw=2.4)   # ponta e ramo do N8
     ax.add_patch(patches.Circle((ix + 1.6 * k, iy + 1.2 * k), 1.0 * k, color="#555555"))            # barra de pele Ø 10
     ax.text(ix, iy - r - 2, "a ponta fica no núcleo, junto\ndo ramo do N7, e abraça a barra", ha="center", va="top", fontsize=FS, color=CINZ, linespacing=1.05)
-    # ---------- N11: estribo da mesa, fechado, ganchos de 135° ----------
-    ox, oy = 306, 86
-    a, b = S["n11"]["x"], (S["n11"]["y1"] - S["n11"]["y0"])
-    ret = [(-a, 0), (a, 0), (a, b), (-a, b), (-a, 0)]
-    ret = [(x * 0.62 + ox, y * 1.6 + oy) for x, y in ret]
-    ax.plot(*zip(*ret), color=VERM, lw=LW, solid_joinstyle="miter")
-    gx, gy = ret[3]
-    ax.plot([gx, gx + 7], [gy, gy - 7], color=VERM, lw=LW)
-    ax.plot([gx + 1.5, gx + 8.5], [gy, gy - 7], color=VERM, lw=LW)
-    arco(ax, (gx, gy), (1, -1), (1, 0), 6, "135°", VERM, dx=2, dy=6)
-    cota(ax, ret[0], ret[1], "93", lado=-1, desl=4)
-    cota(ax, ret[1], ret[2], "9", lado=1, desl=-4, ha="left")
-    ax.text(ox, oy - 12, "N11 · Ø 8 c/15\nestribo da mesa", ha="center", va="top", fontsize=FS, color=VERM, linespacing=1.05)
-    ax.set_xlim(-2, 336)
+    # ---------- N11: estribo da mesa, desce pela mísula superior, ramos cruzados na alma ----------
+    ox, oy = 312, 22
+    k11 = 0.62                                   # escala do desenho (cm por unidade)
+    y11 = min(y for _x, y in S["n11"])
+    n11 = [(x * k11 + ox, (y - y11) * k11 + oy) for x, y in S["n11"]]
+    ax.plot(*zip(*n11), color=VERM, lw=LW, solid_joinstyle="miter")
+    cota(ax, n11[3], n11[4], "93,2", lado=1, desl=-4)
+    ax.text(n11[3][0] + 2, (n11[2][1] + n11[3][1]) / 2, "10,5", ha="left", va="center", fontsize=FS, color=CINZ)
+    ax.text((n11[1][0] + n11[2][0]) / 2 + 3, (n11[1][1] + n11[2][1]) / 2 - 4, "60,0", ha="left", va="center", fontsize=FS, color=CINZ)
+    ax.text(n11[7][0] + 2, (n11[6][1] + n11[7][1]) / 2, "10", ha="left", va="center", fontsize=FS, color=CINZ)
+    ax.text(n11[1][0] - 2, n11[1][1] - 9, "118°", ha="right", va="center", fontsize=FS, color=VERM)
+    ax.text(ox, 4, "N11 · Ø 8 · 254 cm\npela mísula superior", ha="center", va="top", fontsize=FS, color=VERM, linespacing=1.05)
+    ax.set_xlim(-2, 354)
     ax.set_ylim(-14, 124)
     ax.set_aspect("equal")
     ax.axis("off")

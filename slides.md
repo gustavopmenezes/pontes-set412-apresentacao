@@ -344,7 +344,7 @@ mostrar: "de passagem: N7, N8 e N11 desenhados soltos, com os trechos e os ângu
 <div class="g" style="grid-template-rows: 310px auto auto; align-content: space-evenly; gap: 10px;">
   <div class="fig"><img src="/img/s-e4-estribos-soltos.png" alt="Estribos N7, N8 e N11 desenhados soltos, com os trechos cotados em centímetros e os ângulos dos ganchos"></div>
   <p class="leg">Medidas pelos eixos, em cm. No N8, 146° é o ângulo interno da dobra, entre o ramo inclinado e a ponta: a barra gira 34°. Na referência da Aula 12 são 136°, porque o ângulo acompanha a inclinação da mísula. Pontas de 10 cm, pino de 3 Ø.</p>
-  <p class="destaque-min" style="margin:0; font-size:18px;"><b>Costura mesa-alma com armadura mínima</b> (1,5 cm²/m) em 70% do vão, de 2,90 a 18,95 m; só junto dos apoios o cálculo passa disso, até 4,69 cm²/m em P2 (<Link to="ap-bf-d">Apêndice</Link>). A mísula superior foi corrigida depois da apresentação: o N11 desce e cruza na alma (<Link to="ap-misula">Apêndice</Link>).</p>
+  <p class="destaque-min" style="margin:0; font-size:18px;"><b>Costura mesa-alma com armadura mínima</b> (1,5 cm²/m) em 70% do vão, de 2,90 a 18,95 m; só junto dos apoios o cálculo passa disso, até 4,69 cm²/m em P2 (<Link to="ap-bf-d">Apêndice</Link>). Na mísula superior, o N11 desce e cruza na alma, com 2 Ø 10 junto de cada face (<Link to="ap-misula">Apêndice</Link>).</p>
 </div>
 
 <!--
@@ -367,11 +367,11 @@ mostrar: "nos cortes, as barras do apoio ao meio do vão; no detalhe, o N7 em J 
 
 <div class="g" style="grid-template-columns: 470px minmax(0,1fr); gap: 16px;">
   <div class="fig">
-    <img src="/img/s-e4-secoes.png" alt="Cortes A-A, B-B e C-C da longarina, com os estribos corrigidos">
+    <img src="/img/s-e4-secoes.png" alt="Cortes A-A, B-B e C-C da longarina, com os estribos">
     <p class="leg">18 Ø 25 no meio do vão · 16 em B-B · 10 no apoio</p>
   </div>
   <div class="fig">
-    <img src="/img/s-e4-estribo.png" alt="Estribos corrigidos: N7 em J, duas barras por posição, e N8 acompanhando a mísula">
+    <img src="/img/s-e4-estribo.png" alt="Estribos: N7 em J, duas barras por posição, N8 acompanhando a mísula inferior e N11 pela mísula superior">
     <p class="leg">N7: 269 cm, ponta de 17,5 cm na laje · N8: 233 cm, ganchos de 146°</p>
   </div>
 </div>
@@ -381,7 +381,7 @@ mostrar: "nos cortes, as barras do apoio ao meio do vão; no detalhe, o N7 em J 
 
 **Quem fala: João Victor** · tempo 0:27 · acumulado 4:34
 
-Na armação corrigida, o estribo da alma é aberto: duas barras em J, com as pontas entrando 17,5 centímetros na laje. O do talão acompanha a mísula, com ganchos de 146 graus. Nos cortes, são 18 barras de 25 no meio do vão, 16 em B-B e 10 no apoio. O Gustavo mostra as taxas e o custo.
+Na armação, o estribo da alma é aberto: duas barras em J, com as pontas entrando 17,5 centímetros na laje. O do talão acompanha a mísula, com ganchos de 146 graus. Nos cortes, são 18 barras de 25 no meio do vão, 16 em B-B e 10 no apoio. O Gustavo mostra as taxas e o custo.
 
 **Deixa:** passa para o Gustavo. Ao ouvir "as taxas e o custo", o Gustavo avança o slide e começa.
 -->
@@ -396,17 +396,17 @@ mostrar: "os três números grandes; embaixo, a régua com a L1 entre os outros 
 
 <div class="g s9" style="grid-template-rows: auto minmax(0,1fr) auto; gap: 12px;">
   <div class="nums" style="grid-template-columns: repeat(3, 1fr); gap: 8px 22px;">
-    <div class="n g3"><div class="v">189 <small>kg/m³</small></div><div class="r">3.313 kg ÷ 17,5 m³ de viga, com 15% de folga</div></div>
+    <div class="n g3"><div class="v">194 <small>kg/m³</small></div><div class="r">3.402 kg ÷ 17,5 m³ de viga, com 15% de folga</div></div>
     <div class="n g3"><div class="v">63,4 <small>cm</small></div><div class="r">espessura média: concreto de um tramo ÷ área do tabuleiro, uma laje maciça equivalente</div></div>
-    <div class="n g3"><div class="v">57 <small>kg/m²</small></div><div class="r">aço das 6 longarinas ÷ área de tabuleiro</div></div>
+    <div class="n g3"><div class="v">59 <small>kg/m²</small></div><div class="r">aço das 6 longarinas ÷ área de tabuleiro</div></div>
   </div>
   <div class="g" style="grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); gap: 26px; align-content: center;">
     <div>
-      <div class="tit2">Aço de uma longarina: 2.881 kg sem folga</div>
+      <div class="tit2">Aço de uma longarina: 2.958 kg sem folga</div>
       <div class="comp">
-        <div>Barras Ø 25 de flexão</div><div class="barra"><i style="width:100%"></i></div><div class="q">1.343 kg · 47%</div>
-        <div>Estribos Ø 10, N7 e N8</div><div class="barra"><i style="width:59.1%"></i></div><div class="q">794 kg · 28%</div>
-        <div>Peças de detalhamento</div><div class="barra"><i style="width:23.5%"></i></div><div class="q">316 kg · 11%</div>
+        <div>Barras Ø 25 de flexão</div><div class="barra"><i style="width:100%"></i></div><div class="q">1.343 kg · 45%</div>
+        <div>Estribos Ø 10, N7 e N8</div><div class="barra"><i style="width:59.1%"></i></div><div class="q">794 kg · 27%</div>
+        <div>Peças de detalhamento</div><div class="barra"><i style="width:29.3%"></i></div><div class="q">393 kg · 13%</div>
         <div>Armadura de pele Ø 10</div><div class="barra"><i style="width:21.0%"></i></div><div class="q">283 kg · 10%</div>
         <div>Armadura superior 4 Ø 16</div><div class="barra"><i style="width:10.8%"></i></div><div class="q">145 kg · 5%</div>
       </div>
@@ -429,11 +429,11 @@ mostrar: "os três números grandes; embaixo, a régua com a L1 entre os outros 
       <div class="marca" style="left:65.9%;"></div><div class="rot ano n0" style="left:65.9%;">238 (2018)</div>
       <div class="marca" style="left:48.6%;"></div><div class="rot ano n0" style="left:49.0%;">191 (2026)</div>
       <div class="marca" style="left:94.4%;"></div><div class="rot ano n0 dir" style="right:5.6%;">315 (Viaduto 1)</div>
-      <div class="marca nossa" style="left:42.2%;"></div><div class="rot topo nossa dir" style="right:58.4%;">174 (L1, mesma base)</div>
-      <div class="marca nossa" style="left:47.8%;"></div><div class="rot topo nossa" style="left:48.4%;">189 (L1, com 15% de folga)</div>
+      <div class="marca nossa" style="left:43.7%;"></div><div class="rot topo nossa dir" style="right:56.9%;">178 (L1, mesma base)</div>
+      <div class="marca nossa" style="left:49.6%;"></div><div class="rot topo nossa" style="left:50.2%;">194 (L1, com 15% de folga)</div>
       <div class="tick faixa-v" style="left:16.6%;">80 a 130 (protendidas)</div>
     </div>
-    <p class="mini">Entre parênteses: o ano da equipe anterior ou o projeto. Todos sem folga e com traspasses, como o 174 da L1; o 189 é a taxa do roteiro, com 15% de folga. O 191 (2026) é da outra equipe deste ano (191,3 kg/m³), base não conferida. Faixa cinza: protendidas de 20 m, só a armadura passiva, sem as cordoalhas (Coelho, 2023).</p>
+    <p class="mini">Entre parênteses: o ano da equipe anterior ou o projeto. Todos sem folga e com traspasses, como o 178 da L1; o 194 é a taxa do roteiro, com 15% de folga. O 191 (2026) é da outra equipe deste ano (191,3 kg/m³), base não conferida. Faixa cinza: protendidas de 20 m, só a armadura passiva, sem as cordoalhas (Coelho, 2023).</p>
   </div>
 </div>
 
@@ -442,7 +442,7 @@ mostrar: "os três números grandes; embaixo, a régua com a L1 entre os outros 
 
 **Quem fala: Gustavo** · tempo 0:26 · acumulado 5:00
 
-Uma longarina leva 3.313 quilos de aço com a folga de 15%: 189 quilos por metro cúbico. A espessura média é de 63,4 centímetros, e são 57 quilos por metro quadrado. Na mesma base dos outros projetos, sem folga, a L1 fica em 174, abaixo dos 315 do Viaduto 1.
+Uma longarina leva 3.402 quilos de aço com a folga de 15%: 194 quilos por metro cúbico. A espessura média é de 63,4 centímetros, e são 59 quilos por metro quadrado. Na mesma base dos outros projetos, sem folga, a L1 fica em 178, abaixo dos 315 do Viaduto 1.
 
 **Deixa:** continua o Gustavo. Ao dizer "315 do Viaduto 1", avance para o custo.
 -->
@@ -464,21 +464,21 @@ mostrar: "a linha do total; depois a longarina e os números da direita"
       <tbody>
         <tr><td>Aço CA-50 Ø 25</td><td class="d">1.545 kg</td><td class="d">R$ 8,71</td><td class="d">R$ 13,5 mil <span class="pct">(28%)</span></td><td><div class="barra"><i style="width:28%"></i></div></td></tr>
         <tr><td>Aço CA-50 Ø 16</td><td class="d">166 kg</td><td class="d">R$ 7,92</td><td class="d">R$ 1,3 mil <span class="pct">(3%)</span></td><td><div class="barra"><i style="width:3%"></i></div></td></tr>
-        <tr><td>Aço CA-50 Ø 10</td><td class="d">1.435 kg</td><td class="d">R$ 10,1</td><td class="d">R$ 14,5 mil <span class="pct">(30%)</span></td><td><div class="barra"><i style="width:30%"></i></div></td></tr>
-        <tr><td>Aço CA-50 Ø 8</td><td class="d">168 kg</td><td class="d">R$ 11,6</td><td class="d">R$ 2,0 mil <span class="pct">(4%)</span></td><td><div class="barra"><i style="width:4%"></i></div></td></tr>
+        <tr><td>Aço CA-50 Ø 10</td><td class="d">1.500 kg</td><td class="d">R$ 10,1</td><td class="d">R$ 15,1 mil <span class="pct">(31%)</span></td><td><div class="barra"><i style="width:31%"></i></div></td></tr>
+        <tr><td>Aço CA-50 Ø 8</td><td class="d">191 kg</td><td class="d">R$ 11,6</td><td class="d">R$ 2,2 mil <span class="pct">(5%)</span></td><td><div class="barra"><i style="width:5%"></i></div></td></tr>
         <tr><td>Concreto C40 lançado</td><td class="d">17,5 m³</td><td class="d">R$ 665</td><td class="d">R$ 11,6 mil <span class="pct">(24%)</span></td><td><div class="barra"><i style="width:24%"></i></div></td></tr>
-        <tr><td>Fôrma metálica</td><td class="d">119 m²</td><td class="d">R$ 43,2</td><td class="d">R$ 5,1 mil <span class="pct">(11%)</span></td><td><div class="barra"><i style="width:11%"></i></div></td></tr>
-        <tr class="gov"><td>Custo direto de uma longarina</td><td class="d"></td><td class="d"></td><td class="d">R$ 48,0 mil</td><td></td></tr>
+        <tr><td>Fôrma metálica</td><td class="d">119 m²</td><td class="d">R$ 43,2</td><td class="d">R$ 5,1 mil <span class="pct">(10%)</span></td><td><div class="barra"><i style="width:10%"></i></div></td></tr>
+        <tr class="gov"><td>Custo direto de uma longarina</td><td class="d"></td><td class="d"></td><td class="d">R$ 48,9 mil</td><td></td></tr>
       </tbody>
     </table>
-    <div class="aviso"><b>Custo direto estimado da longarina pronta no canteiro.</b> Aço: 65% do custo. Preços de São Paulo, sem desoneração: SINAPI de 10/2026 e, na fôrma, SICRO de 07/2026. Material: 84%. Mão de obra: 16%. <b>BDI:</b> de 21% (TCU, Acórdão 2622/2013, média) a 30% (DNIT, obras de arte especiais), ou de R$ 58 mil a R$ 62 mil por longarina.</div>
+    <div class="aviso"><b>Custo direto estimado da longarina pronta no canteiro.</b> Aço: 66% do custo. Preços de São Paulo, sem desoneração: SINAPI de 10/2026 e, na fôrma, SICRO de 07/2026. Material: 84%. Mão de obra: 16%. <b>BDI:</b> de 21% (TCU, Acórdão 2622/2013, média) a 30% (DNIT, obras de arte especiais), ou de R$ 59 mil a R$ 64 mil por longarina.</div>
   </div>
   <div class="col">
     <div class="fig3d" style="flex: 1 1 0;"><VigaArmada /></div>
     <div class="nums" style="grid-template-columns: 1fr; gap: 6px;">
-      <div class="n destaque"><div class="v">R$ 2,1 mil <small>por metro</small></div><div class="r">de longarina; R$ 2,5 a 2,7 mil com BDI</div></div>
-      <div class="n"><div class="v">R$ 826 <small>por m²</small></div><div class="r">de tabuleiro; R$ 1.000 a 1.074 com BDI</div></div>
-      <div class="n"><div class="v">R$ 58 a 62 mil</div><div class="r">por longarina com BDI de 21% (TCU) a 30% (DNIT)</div></div>
+      <div class="n destaque"><div class="v">R$ 2,1 mil <small>por metro</small></div><div class="r">de longarina; R$ 2,6 a 2,8 mil com BDI</div></div>
+      <div class="n"><div class="v">R$ 842 <small>por m²</small></div><div class="r">de tabuleiro; R$ 1.019 a 1.095 com BDI</div></div>
+      <div class="n"><div class="v">R$ 59 a 64 mil</div><div class="r">por longarina com BDI de 21% (TCU) a 30% (DNIT)</div></div>
     </div>
   </div>
 </div>
@@ -488,7 +488,7 @@ mostrar: "a linha do total; depois a longarina e os números da direita"
 
 **Quem fala: Gustavo** · tempo 0:26 · acumulado 5:26
 
-Pelo SINAPI de outubro, uma longarina custa cerca de 48 mil reais de custo direto, e 65% disso é aço. Dá 2,1 mil reais por metro de viga e 826 por metro quadrado de tabuleiro. Com o BDI, de 58 mil pelo TCU a 62 mil pelo DNIT.
+Pelo SINAPI de outubro, uma longarina custa cerca de 49 mil reais de custo direto, e 66% disso é aço. Dá 2,1 mil reais por metro de viga e 842 por metro quadrado de tabuleiro. Com o BDI, de 59 mil pelo TCU a 64 mil pelo DNIT.
 
 **Deixa:** continua o Gustavo. Há um clique neste slide, que mostra o preço com BDI. Fontes: DNIT, BDI de referência do SICRO para obras de arte especiais, médio porte, 30%; TCU, Acórdão 2622/2013, rodovias e ferrovias, média de 21% (endereços no PRECOS.md). Ao dizer "com o do TCU, 58 mil", avance para a análise crítica.
 -->
@@ -582,19 +582,19 @@ mostrar: "a tabela calculado e estimado; embaixo, em destaque, o total com BDI; 
   <table class="tab custo-ponte">
     <thead><tr><th>Parcela, dois tabuleiros de 92 m</th><th>Origem</th><th class="d">Custo direto</th><th class="d">% do total</th><th style="width:24%;"></th></tr></thead>
     <tbody>
-      <tr><td>48 longarinas de R$ 48 mil</td><td>calculado</td><td class="d">R$ 2,30 milhões</td><td class="d pct">49 a 60%</td><td class="pb"><div class="barra"><i style="width:49%"></i><i class="ext" style="left:49%; width:11%"></i></div></td></tr>
+      <tr><td>48 longarinas de R$ 49 mil</td><td>calculado</td><td class="d">R$ 2,35 milhões</td><td class="d pct">49 a 60%</td><td class="pb"><div class="barra"><i style="width:49%"></i><i class="ext" style="left:49%; width:11%"></i></div></td></tr>
       <tr><td>Laje e transversinas</td><td>estimado</td><td class="d">R$ 0,73 milhão</td><td class="d pct">15 a 19%</td><td class="pb"><div class="barra"><i style="width:15%"></i><i class="ext" style="left:15%; width:4%"></i></div></td></tr>
       <tr><td>Montagem: lançamento e aparelhos</td><td>estimado</td><td class="d">R$ 0,44 milhão</td><td class="d pct">9 a 11%</td><td class="pb"><div class="barra"><i style="width:9%"></i><i class="ext" style="left:9%; width:2%"></i></div></td></tr>
       <tr><td>Infraestrutura</td><td>estimado</td><td class="d">R$ 0,39 a 1,27 milhão</td><td class="d pct">10 a 27%</td><td class="pb"><div class="barra"><i style="width:10%"></i><i class="ext" style="left:10%; width:17%"></i></div></td></tr>
     </tbody>
   </table>
   <div class="total-ponte">
-    <div class="lado"><b>R$ 3,9 a 4,7 milhões</b><span>custo direto</span></div>
-    <div class="centro"><div class="v">R$ 5 a 6 milhões · ≈ 5 meses</div><div class="r">a ponte com BDI de 30% (DNIT), R$ 5,0 a 6,2 milhões; prazo estimado de 22 semanas</div></div>
+    <div class="lado"><b>R$ 3,9 a 4,8 milhões</b><span>custo direto</span></div>
+    <div class="centro"><div class="v">R$ 5 a 6 milhões · ≈ 5 meses</div><div class="r">a ponte com BDI de 30% (DNIT), R$ 5,1 a 6,2 milhões; prazo estimado de 22 semanas</div></div>
     <div class="lado"><b>R$ 1,8 a 2,2 mil</b><span>por m² de tabuleiro, com BDI</span></div>
   </div>
   <div class="frase grande">É o capital para 2 a 3 famílias de 4 pessoas viverem de renda no padrão do DIEESE.</div>
-  <p class="mini">Com o BDI de 21% (TCU), R$ 4,7 a 5,7 milhões. Salário mínimo necessário (DIEESE, maio de 2026): R$ 8,0 mil por mês, R$ 96 mil por ano; com retirada real de 4% ao ano, cerca de R$ 2,4 milhões por família. Estimados: volumes da Entrega 1 e preços SINAPI e SICRO, como no estudo paramétrico. Para comparar (OpenBridges, contratos no PNCP em 2026): o contrato mediano do DNIT com obra de arte especial é de R$ 6,9 milhões (169 contratos, entre construção, recuperação e projeto); entre os 905 contratos de OAE de todas as esferas, a mediana é R$ 0,9 milhão.</p>
+  <p class="mini">Com o BDI de 21% (TCU), R$ 4,7 a 5,8 milhões. Salário mínimo necessário (DIEESE, maio de 2026): R$ 8,0 mil por mês, R$ 96 mil por ano; com retirada real de 4% ao ano, cerca de R$ 2,4 milhões por família. Estimados: volumes da Entrega 1 e preços SINAPI e SICRO, como no estudo paramétrico. Para comparar (OpenBridges, contratos no PNCP em 2026): o contrato mediano do DNIT com obra de arte especial é de R$ 6,9 milhões (169 contratos, entre construção, recuperação e projeto); entre os 905 contratos de OAE de todas as esferas, a mediana é R$ 0,9 milhão.</p>
 </div>
 
 <!--
@@ -748,7 +748,7 @@ quem: Gustavo
       <li><b>2 a 4 · Concepção:</b> <Link to="ap-planta">planta</Link> · <Link to="ap-leonhardt">esbeltez L/h</Link> · <Link to="ap-secao-i">por que seção I</Link> · <Link to="ap-continuidade">viga ou laje contínua</Link></li>
       <li><b>5 · Método:</b> <Link to="ap-etapas3d">etapas em 3D</Link> · <Link to="ap-prazo">pelos dois lados e custo do desvio</Link></li>
       <li><b>6 a 8 · Cargas e verificações:</b> <Link to="ap-verificacoes">Tabela 19</Link> · <Link to="ap-bf-d">bf e d por trecho</Link> · <Link to="ap-fadiga">fadiga das barras</Link> · <Link to="ap-aparelho">aparelho e forças horizontais</Link></li>
-      <li><b>9 a 11 · Detalhamento:</b> <Link to="ap-estribos">estribos ao longo da viga</Link> · <Link to="ap-misula">mísula superior corrigida</Link> · <Link to="ap-emendas">escalonamento e emendas</Link> · <Link to="ap-documentos">relatório e folhas com zoom</Link></li>
+      <li><b>9 a 11 · Detalhamento:</b> <Link to="ap-estribos">estribos ao longo da viga</Link> · <Link to="ap-misula">mísula superior</Link> · <Link to="ap-emendas">escalonamento e emendas</Link> · <Link to="ap-documentos">relatório e folhas com zoom</Link></li>
       <li><b>12 a 16 · Taxas e custo:</b> <Link to="ap-minimo23">mínimo em 23 m</Link> · <Link to="ap-altura">altura × custo</Link> · <Link to="ap-menos-aco">aço no limite</Link> · <Link to="ap-alternativas">alternativas</Link> · <Link to="ap-openbridges">OpenBridges</Link></li>
       <li><b>Material:</b> <Link to="ap-material">links</Link> · <Link to="ap-ia">quanto custou a IA</Link></li>
     </ul>
@@ -790,20 +790,20 @@ Os estribos ao longo da viga, com a altura exagerada para caber. Em cima, o nece
 
 ---
 olho: Apêndice · 6 · Detalhamento
-title: "Mísula superior: a tração e a correção do N11"
+title: "Mísula superior: a tração e a armadura"
 apoio: true
 routeAlias: ap-misula
 quem: João Victor
 ---
 
 <div class="g" style="grid-template-columns: minmax(0,1.25fr) minmax(0,0.72fr) minmax(0,0.85fr); gap: 14px; height: 100%; align-items: stretch;">
-  <div class="fig"><img src="/figs-complemento/misula_superior.png" alt="Em cima, a mísula superior como está na Entrega 4, com a tração na face, a compressão na outra face e as fissuras no canto reentrante; embaixo, o N11 corrigido descendo pela mísula com os ramos cruzados na alma e 2 barras de 10 mm em cada face"></div>
+  <div class="fig"><img src="/figs-complemento/misula_superior.png" alt="Em cima, a mísula superior com o estribo da mesa fechado só na mesa: a tração na face, a compressão na outra face e as fissuras no canto reentrante; embaixo, a armadura adotada, com o N11 descendo pela mísula, os ramos cruzados na alma e 2 barras de 10 mm em cada face"></div>
   <div class="fig"><img src="/figs-complemento/n11_montagem.png" alt="Barras para a montagem: N11 de 8 mm com 93,2 no topo, verticais de 10,5, inclinados de 60,0 e pontas de 10, 254 cm de corte; N12 de 10 mm da mísula superior em pedaços de 520, 1200 e 720 cm, com traspasse de 75 cm"></div>
   <div class="col" style="font-size:15.5px; line-height:1.28; align-self:center;">
-    <p><b>O problema, apontado pelo professor durante a apresentação em sala:</b> o N11 fechava só na mesa, e a face da mísula ficava com cerca de 20 cm de concreto sem barra.</p>
+    <p><b>Toda face precisa de barra junto dela.</b> Com o estribo da mesa fechado só na mesa, a face da mísula ficaria com cerca de 20 cm de concreto sem barra.</p>
     <p><b>Quem traciona é o momento da laje</b> que chega à viga (desbalanceado na viga de borda), somado à retração. No canto reentrante essa tração se concentra e o concreto fendilha.</p>
-    <p class="destaque-min"><b>Corrigido:</b> o N11 desce pela mísula e cruza na alma, como o N8 no talão, e entram 4 N12 Ø 10 nas faces. Já está na Folha 1/2 (rev. 1) do relatório final.</p>
-    <p class="mini">+76,9 kg por longarina (2,7% do aço), cerca de R$ 808 por viga e R$ 38,8 mil nas 48 (SINAPI). Relatório final, item 6.1.</p>
+    <p class="destaque-min"><b>Adotado:</b> o N11 desce pela mísula e cruza na alma, como o N8 no talão, e há 2 N12 Ø 10 junto de cada face (Folha 1/2).</p>
+    <p class="mini">N11: 254 cm de corte, 154 por viga. N12: em pedaços de 520, 1200 e 720 cm, com traspasse de 75 cm (má aderência). Entrega 4, item 9.6.</p>
   </div>
 </div>
 
@@ -812,7 +812,7 @@ quem: João Victor
 
 **Slide do Apêndice** · quem responde: João Victor
 
-O professor apontou que a mísula superior ficava só de concreto e ia fissurar. A correção é o estribo da mesa descer pela mísula e cruzar na alma, como o N8 faz embaixo.
+A face da mísula superior não pode ficar só de concreto: o momento da laje e a retração a tracionam, e o canto reentrante fissuraria. Por isso o estribo da mesa desce pela mísula e cruza na alma, como o N8 faz embaixo, com duas barras de 10 em cada face.
 -->
 
 ---
@@ -1127,7 +1127,7 @@ quem: Gustavo
   <ul>
     <li>Custo direto por longarina; BDI de 30% (DNIT, obras de arte especiais). Mínimos de norma e folga de 15% mantidos em todos os degraus.</li>
     <li>O teto teórico usa a armadura igual à necessária em cada seção, sem barras nem espaçamentos comerciais.</li>
-    <li>Valores do estudo paramétrico. O projeto final tem 189 kg/m³ e custa R$ 48 mil, ou R$ 62 mil com BDI.</li>
+    <li>Valores do estudo paramétrico. O projeto final tem 194 kg/m³ e custa R$ 49 mil, ou R$ 64 mil com BDI.</li>
   </ul>
 </div>
 

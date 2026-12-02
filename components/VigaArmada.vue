@@ -139,7 +139,7 @@ function texturaFace() {
   const AZUL = '#1846b8'
   linha(S.n8, AZUL, 9)
   for (const n7 of S.n7) linha(n7, VERM, 9)
-  linha([[-S.n11.x, S.n11.y0], [S.n11.x, S.n11.y0], [S.n11.x, S.n11.y1], [-S.n11.x, S.n11.y1], [-S.n11.x, S.n11.y0]], VERM, 6)
+  linha(S.n11, VERM, 6)
   const bola = (x: number, y: number, d: number, cheio = true) => {
     g.beginPath()
     g.arc(X(x), Y(y), Math.max(d / 2 * px, 5), 0, 2 * Math.PI)
@@ -236,7 +236,7 @@ function cria() {
   }
   const eN7 = estribos(S.n7)
   const eN8 = estribos([S.n8])
-  const eN11 = estribos([[[-S.n11.x, S.n11.y0], [S.n11.x, S.n11.y0], [S.n11.x, S.n11.y1], [-S.n11.x, S.n11.y1], [-S.n11.x, S.n11.y0]]])
+  const eN11 = estribos([S.n11])
   // ordem de colocação: barras Ø 25 do talão; estribos N8 e N7 com as barras da mísula; pele; mesa (barras de cima e N11)
   grupos.splice(0, grupos.length, [b25], [eN8, eN7, bMis], [bPele], [bTopo, eN11])
 

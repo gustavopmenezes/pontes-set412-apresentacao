@@ -11,7 +11,8 @@ import sys
 
 from comum import AZUL, CINZ, CONCR, FILLB, FS, LAJE, PUENTES, VERM, br, estilo, nova, salva
 
-sys.path.insert(0, str(PUENTES / "entrega-4" / "rev3-desenhos" / "scripts"))
+# motor do detalhamento final (cópia da rev3 com o estribo da mesa pela mísula superior e 2 Ø 10 por face)
+sys.path.insert(0, str(PUENTES / "entrega-final" / "scripts" / "e4_prancha"))
 with contextlib.redirect_stdout(io.StringIO()):
     import dimensionamento as D  # noqa: E402
     import params as P  # noqa: E402
@@ -335,9 +336,11 @@ def fig_estribo_detalhe():
             if y < corte0 - 3 or y > corte1 + 3:
                 ax.add_patch(patches.Circle((sx * F.X_PELE, T(y)), D.PHI_PELE / 2 + 0.4, facecolor="white",
                                             edgecolor="#4A4A4A", lw=0.9, zorder=3))
-    ym0, ym1 = F.Y_EST_MESA
-    ax.add_patch(patches.Rectangle((-F.X_EST_MESA, T(ym0)), 2 * F.X_EST_MESA, ym1 - ym0, fill=False,
-                                   edgecolor="#4A4A4A", lw=1.0))
+    f11 = D.forma_n11_misula()                              # N11 pela mísula superior, ramos cruzados na alma
+    ax.plot([p[0] for p in f11], [T(p[1]) for p in f11], color="#4A4A4A", lw=1.0, solid_joinstyle="miter")
+    for x, y in D.barras_misula_sup():
+        for sx in (-1, 1):
+            ax.add_patch(patches.Circle((sx * x, T(y)), D.PHI_MISULA / 2 + 0.4, facecolor="#4A4A4A", edgecolor="none", zorder=3))
     # N8 primeiro, N7 por cima
     kw = dict(lw=2.4, solid_joinstyle="miter", solid_capstyle="butt", zorder=6)
     p8 = D.forma_n8()
